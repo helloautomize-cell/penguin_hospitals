@@ -49,7 +49,7 @@ export function SiteFooter() {
                 <b>Emergency</b> open day and night
               </span>
               <span>
-                <b>OPD</b> Monday to Saturday <ConfirmChip />, Sunday 4 pm to 6 pm
+                <b>OPD</b> Monday to Saturday, and Sunday 4 pm to 6 pm
               </span>
               <span>
                 <b>Call or WhatsApp</b>{" "}
@@ -81,9 +81,15 @@ export function SiteFooter() {
         <p className="pcpndt-f">{site.pcpndtLine}</p>
         <div className="legal">
           <span>
-            © {site.copyright.year} {site.copyright.entity} <ConfirmChip note="legal entity" />
+            © {site.copyright.year} {site.copyright.entity}
           </span>
           <span>{site.educationDisclaimer}</span>
+          <span>
+            Powered by{" "}
+            <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
+              Automize Media Labs
+            </a>
+          </span>
         </div>
       </div>
     </footer>

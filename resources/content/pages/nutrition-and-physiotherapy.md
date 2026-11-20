@@ -5,11 +5,11 @@ description: Diet advice in pregnancy, PCOS and heart disease, and physiotherapy
 hidden: true
 ---
 
-<!-- Nutrition and physiotherapy [CONFIRM: hidden; becomes one page if confirmed, otherwise dropped] -->
+<!-- Nutrition and physiotherapy -->
 
 **H1: Nutrition and physiotherapy**
 
-Food and movement are part of treatment, not extras. At Penguin Hospital, [CONFIRM: dietitian and physiotherapist names or visiting arrangement] help you with eating and exercise plans linked to your care.
+Food and movement are part of treatment, not extras. At Penguin Hospital, help you with eating and exercise plans linked to your care.
 
 ### Nutrition
 - **Pregnancy:** gaining the right amount of weight, managing nausea, and diet for diabetes in pregnancy

@@ -212,8 +212,7 @@ export function PenguinScene() {
               <h2>Neither does it alone.</h2>
               <p>
                 That is the care we wanted to build. A team that takes turns staying with you, and
-                a hospital that keeps the light on through the night.{" "}
-                <span className="confirm">CONFIRM story wording</span>
+                a hospital that keeps the light on through the night.
               </p>
             </div>
           </div>

@@ -10,7 +10,7 @@ related: [heavy-periods, laparoscopic-surgery, fertility-evaluation]
 
 **H1: Uterine fibroids**
 
-Fibroids are non-cancerous growths of muscle in the womb (uterus). They are very common, especially between 30 and 50, and many cause no problems at all. When they cause heavy periods, pain or pressure, or affect fertility, Dr. Lakshmi Kalbande explains the options, from watching and waiting to keyhole removal.
+Fibroids are non-cancerous growths of muscle in the womb (uterus). They are very common, especially between 30 and 50, and many cause no problems at all. When they cause heavy periods, pain or pressure, or affect fertility, I explain the options, from watching and waiting to keyhole removal.
 
 ### Symptoms
 - Heavy or long periods
@@ -37,10 +37,10 @@ An ultrasound shows the number, size and position of fibroids, often on the day 
 - **Hysterectomy** when fibroids keep causing problems and you do not want more children.
 
 ### FAQs
-1. **Can fibroids turn into cancer?** Very rarely. Fibroids are benign. A rare cancer of the womb muscle exists, but it is not thought to develop from ordinary fibroids. A fibroid that grows quickly after menopause needs closer checks, and Dr. Lakshmi will advise you if anything on your scan needs further tests.
-2. **Can I get pregnant with fibroids?** Many women with fibroids have healthy pregnancies. Fibroids inside the lining of the womb can make it harder to conceive or carry a pregnancy, and removing them may help. Fibroids can grow in pregnancy and cause pain. Dr. Lakshmi will advise whether yours need treatment first.
+1. **Can fibroids turn into cancer?** Very rarely. Fibroids are benign. A rare cancer of the womb muscle exists, but it is not thought to develop from ordinary fibroids. A fibroid that grows quickly after menopause needs closer checks, and I will advise you if anything on your scan needs further tests.
+2. **Can I get pregnant with fibroids?** Many women with fibroids have healthy pregnancies. Fibroids inside the lining of the womb can make it harder to conceive or carry a pregnancy, and removing them may help. Fibroids can grow in pregnancy and cause pain. I will advise whether yours need treatment first.
 3. **Do fibroids go away on their own?** They do not usually disappear, but they often shrink after menopause, when hormone levels fall. If yours are small and cause no symptoms, regular scans may be all you need.
-4. **How long is recovery after laparoscopic fibroid removal?** Most women go home in one to two days and return to light work in about two weeks. Avoid heavy lifting for four to six weeks. If you plan a pregnancy, Dr. Lakshmi will advise how long to wait, often three to six months.
+4. **How long is recovery after laparoscopic fibroid removal?** Most women go home in one to two days and return to light work in about two weeks. Avoid heavy lifting for four to six weeks. If you plan a pregnancy, I will advise how long to wait, often three to six months.
 
 [Reviewer box] [Related] [CTA band]
 

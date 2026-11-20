@@ -39,10 +39,10 @@ Many cysts cause none and are found on a scan done for another reason. Others ca
 **When to get help straight away.** Sudden, severe pain on one side of the tummy, especially with vomiting, fever or fainting. A cyst can twist the ovary (torsion) or burst, which needs urgent surgery. Call 108 or 112, or come to our emergency entrance.
 
 ### FAQs
-1. **Will my cyst go away on its own?** Most simple cysts in women who still have periods disappear within two to three months. Dr. Lakshmi usually repeats the scan to make sure. Cysts that stay, grow, look complex on the scan or cause pain may need removal.
+1. **Will my cyst go away on its own?** Most simple cysts in women who still have periods disappear within two to three months. I usually repeat the scan to make sure. Cysts that stay, grow, look complex on the scan or cause pain may need removal.
 2. **Can an ovarian cyst affect fertility?** Most cysts do not. Endometriomas, linked to endometriosis, and some large cysts can affect the ovary. When surgery is needed, keyhole removal that keeps as much healthy ovary as possible protects your chance of pregnancy.
-3. **Is my cyst cancer?** The vast majority of cysts, especially in younger women, are not cancer. Features on ultrasound and some blood tests help tell the difference. Dr. Lakshmi uses an international scoring method (IOTA) to assess cysts and will explain clearly if further tests are needed.
-4. **Can I exercise with an ovarian cyst?** Usually yes. With a large cyst, Dr. Lakshmi may advise avoiding very strenuous or twisting activity until it is treated, to lower the small risk of the ovary twisting. Sudden severe pain during or after exercise needs urgent care.
+3. **Is my cyst cancer?** The vast majority of cysts, especially in younger women, are not cancer. Features on ultrasound and some blood tests help tell the difference. I use an international scoring method (IOTA) to assess cysts and will explain clearly if further tests are needed.
+4. **Can I exercise with an ovarian cyst?** Usually yes. With a large cyst, I may advise avoiding very strenuous or twisting activity until it is treated, to lower the small risk of the ovary twisting. Sudden severe pain during or after exercise needs urgent care.
 
 [Reviewer box] [Related] [CTA band]
 

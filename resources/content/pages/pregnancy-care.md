@@ -10,7 +10,7 @@ related: [high-risk-pregnancy, pregnancy-week-by-week, normal-delivery, painless
 
 **H1: Pregnancy care (antenatal care)**
 
-Antenatal care means the check-ups, scans and tests that keep you and your baby well through pregnancy. At Penguin Hospital, Dr. Lakshmi Kalbande sees you from the first positive test to the birth, with scans, the labour room and the theatre in the same building.
+Antenatal care means the check-ups, scans and tests that keep you and your baby well through pregnancy. At Penguin Hospital, I see you from the first positive test to the birth, with scans, the labour room and the theatre in the same building.
 
 ### Who it is for
 - Anyone with a positive pregnancy test
@@ -19,7 +19,7 @@ Antenatal care means the check-ups, scans and tests that keep you and your baby 
 - Pregnant women who want a second opinion on their care
 
 ### What happens at Penguin Hospital
-**First visit (ideally at 6 to 8 weeks).** We confirm the pregnancy, take your history, check your weight and blood pressure, and arrange your booking blood tests: blood group, haemoglobin, sugar, thyroid, and infection screening. Dr. Lakshmi explains which supplements to take and what to avoid.
+**First visit (ideally at 6 to 8 weeks).** We confirm the pregnancy, take your history, check your weight and blood pressure, and arrange your booking blood tests: blood group, haemoglobin, sugar, thyroid, and infection screening. I explain which supplements to take and what to avoid.
 
 **First trimester (up to 13 weeks).** A dating scan confirms your due date and checks how many babies there are. Around 11 to 14 weeks, the NT scan and screening blood test look at the risk of some chromosomal conditions.
 
@@ -27,7 +27,7 @@ Antenatal care means the check-ups, scans and tests that keep you and your baby 
 
 **Third trimester (28 weeks to birth).** Visits every two weeks, then every week from 36 weeks. We check the baby's growth and position, talk about your birth plan, painless delivery and feeding, and explain the signs of labour.
 
-Your own schedule may differ. If your pregnancy needs closer watching, Dr. Lakshmi will see you more often.
+Your own schedule may differ. If your pregnancy needs closer watching, I will see you more often.
 
 ### How to prepare
 - Note the first day of your last period.
@@ -49,11 +49,11 @@ You leave each visit with your next date, the tests due, and any changes to your
 Fine print: Sex determination of the foetus is a crime under the PCPNDT Act. We do not disclose the sex of the baby.
 
 ### FAQs
-1. **How often will I see the doctor during pregnancy?** For most healthy pregnancies, about once a month until 28 weeks, every two weeks until 36 weeks, and every week until birth. That is around 10 to 14 visits. If you have twins, diabetes, high blood pressure or another risk, Dr. Lakshmi will see you more often.
+1. **How often will I see the doctor during pregnancy?** For most healthy pregnancies, about once a month until 28 weeks, every two weeks until 36 weeks, and every week until birth. That is around 10 to 14 visits. If you have twins, diabetes, high blood pressure or another risk, I will see you more often.
 2. **Which scans will I need?** Usually a dating scan in early pregnancy, the NT scan around 11 to 14 weeks, and the anomaly scan around 18 to 22 weeks. A growth scan later is advised when needed. Many scans are done in our own ultrasound room during your visit.
 3. **Can I continue working while pregnant?** Most women can work through pregnancy, with breaks, water and the chance to sit or walk. Heavy lifting, long standing, night shifts and exposure to chemicals may need changes. Tell Dr. Lakshmi about your work at the first visit so she can advise you.
 4. **Is it safe to travel during pregnancy?** Travel is usually fine for healthy pregnancies, especially in the second trimester. Avoid long road journeys on bad roads, carry your pregnancy file, and check before booking flights late in pregnancy. Ask Dr. Lakshmi before any long trip, particularly after 32 weeks.
-5. **What should I eat in pregnancy?** You do not need to eat for two. Aim for regular balanced meals with protein, vegetables, fruit, whole grains and dairy, and drink plenty of water. Avoid raw papaya in large amounts, unpasteurised milk and undercooked meat or eggs. Dr. Lakshmi will advise on iron, calcium and other supplements.
+5. **What should I eat in pregnancy?** You do not need to eat for two. Aim for regular balanced meals with protein, vegetables, fruit, whole grains and dairy, and drink plenty of water. Avoid raw papaya in large amounts, unpasteurised milk and undercooked meat or eggs. I will advise on iron, calcium and other supplements.
 6. **When should I come in without an appointment?** Come straight in for bleeding, leaking fluid, a severe headache, blurred vision, sudden swelling, fever, severe tummy pain, or if your baby is moving less than usual. The labour and emergency team is here day and night.
 
 [Reviewer box] [Related] [CTA band]

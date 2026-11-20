@@ -19,7 +19,6 @@ Thoracic surgery treats conditions of the lungs, the lining around them (pleura)
 - **Lung damage after tuberculosis:** some damaged areas need removal
 - **Chest injuries:** rib fractures, bleeding into the chest
 - **Growths in the middle of the chest (mediastinum)**
-[CONFIRM: operations Dr. Ashish performs]
 
 ### Approaches
 - **Chest drain:** a tube to remove air, fluid or pus
@@ -35,9 +34,9 @@ Thoracic surgery treats conditions of the lungs, the lining around them (pleura)
 **When to get help straight away.** Sudden breathlessness or sharp chest pain, coughing up blood, or a chest injury with difficulty breathing. Call 108 or 112.
 
 ### FAQs
-1. **My chest X-ray shows a spot on the lung. Is it cancer?** Not necessarily. Lung spots can be old infection scars, tuberculosis, benign growths or, sometimes, cancer. A CT scan and sometimes a biopsy help find out. Dr. Ashish will explain the findings and whether the spot needs watching, testing or removal.
+1. **My chest X-ray shows a spot on the lung. Is it cancer?** Not necessarily. Lung spots can be old infection scars, tuberculosis, benign growths or, sometimes, cancer. A CT scan and sometimes a biopsy help find out. I will explain the findings and whether the spot needs watching, testing or removal.
 2. **Why does fluid keep building up around my lung?** Common causes include tuberculosis, pneumonia, heart failure and, sometimes, cancer. Draining the fluid gives relief, and testing it helps find the cause. If it is thick or keeps coming back, keyhole surgery to clean the space may be needed.
 3. **Will I be able to breathe normally after lung surgery?** Most people breathe comfortably after recovery, though removing part of a lung may reduce stamina a little. Breathing tests before surgery help predict this. Breathing exercises and walking after surgery make a big difference.
-4. **Is keyhole lung surgery possible for me?** Many lung and pleural operations can be done by VATS, with less pain and quicker recovery. Some need an open approach for safety. Dr. Ashish will decide based on your scans and condition.
+4. **Is keyhole lung surgery possible for me?** Many lung and pleural operations can be done by VATS, with less pain and quicker recovery. Some need an open approach for safety. I will decide based on your scans and condition.
 
 [Reviewer box] [Related] [CTA band]

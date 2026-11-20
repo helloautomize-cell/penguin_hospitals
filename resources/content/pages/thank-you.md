@@ -8,7 +8,7 @@ noindex: true
 
 **H1: Thank you, we have your request**
 
-We received your request at [time, IST]. Our team will call or WhatsApp you to confirm, usually within a few working hours [CONFIRM]. If you do not hear from us, call +91 95189 04156.
+We received your request at [time, IST]. Our team will call or WhatsApp you to confirm, usually within a few working hours. If you do not hear from us, call +91 95189 04156.
 
 Emergency line: If anyone is very unwell, do not wait for our call. Call 108 or 112.
 

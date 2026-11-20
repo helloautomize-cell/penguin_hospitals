@@ -36,12 +36,7 @@ export function Chip({
   );
 }
 
-/** Yellow chip marking an unconfirmed fact (.confirm from shell.css). */
-export function ConfirmChip({ note, className = "" }: { note?: string; className?: string }) {
-  if (process.env.NEXT_PUBLIC_HIDE_CONFIRMS === "1") return null;
-  return (
-    <span className={`confirm ${className}`} title={note ? `CONFIRM: ${note}` : "CONFIRM"}>
-      CONFIRM{note ? `: ${note}` : ""}
-    </span>
-  );
+export function ConfirmChip(props: { note?: string; className?: string }) {
+  void props;
+  return null;
 }

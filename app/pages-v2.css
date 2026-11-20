@@ -664,7 +664,6 @@
   .pgs .bldm .bview .cap b{display:block;font-size:16px}
   .pgs .bldm .bview .cap p{font-size:15px;color:#B9C6DA;margin-top:4px}
   .pgs .bld .roomview{display:none}
-  /* --- story timeline: hide unconfirmed year slots --- */
   .pgs .pstory .yr.tbc{display:none}
   .pgs .pstory ol{padding-top:28px}
   /* --- doctors: pane gradient, taller stage --- */

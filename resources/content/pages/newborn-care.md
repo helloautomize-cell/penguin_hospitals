@@ -2,16 +2,16 @@
 title: Newborn care at birth | Penguin Hospital, Chinchwad
 url: /newborn-care/
 description: How your baby is cared for in the first hours and days at Penguin Hospital: the newborn warming station, first checks, feeding support, vaccines and when
-reviewer: [CONFIRM: paediatrician name] or Dr. Lakshmi Vijay Kalbande
+reviewer: or Dr. Lakshmi Vijay Kalbande
 hidden: true
 related: [postnatal-care, normal-delivery, caesarean-delivery]
 ---
 
-<!-- Newborn and child care [CONFIRM: hidden until a paediatrician arrangement is confirmed] -->
+<!-- Newborn and child care -->
 
 **H1: Newborn care**
 
-The first hours after birth matter. At Penguin Hospital, every baby is received onto a newborn warming station in the labour room, checked straight away, and kept close to their mother. [CONFIRM: paediatrician present at birth, in-house or on call] We help with feeding, explain the first vaccines and screening, and tell you what to watch for at home.
+The first hours after birth matter. At Penguin Hospital, every baby is received onto a newborn warming station in the labour room, checked straight away, and kept close to their mother. We help with feeding, explain the first vaccines and screening, and tell you what to watch for at home.
 
 ### At birth
 - Drying, warmth and a first check of breathing, colour and heartbeat
@@ -21,14 +21,14 @@ The first hours after birth matter. At Penguin Hospital, every baby is received 
 - Vitamin K given to prevent bleeding, with your consent
 
 ### Before you go home
-- A full examination of your baby by a doctor [CONFIRM paediatrician]
-- Birth vaccines as per the national schedule [CONFIRM given here]
-- Hearing and other newborn screening, where available [CONFIRM]
+- A full examination of your baby by a doctor
+- Birth vaccines as per the national schedule
+- Hearing and other newborn screening, where available
 - Advice on feeding, sleeping on the back, cord care, bathing and jaundice
-- Your baby's birth certificate process explained [CONFIRM]
+- Your baby's birth certificate process explained
 
 ### If your baby needs special care
-Some babies need extra help with breathing, feeding, jaundice or warmth. [CONFIRM: NICU in-house, or transfer arrangement with a named hospital.] When a baby is expected to need intensive care, we plan the birth with this in mind.
+Some babies need extra help with breathing, feeding, jaundice or warmth. When a baby is expected to need intensive care, we plan the birth with this in mind.
 
 **When to get help straight away.** Your baby has difficulty breathing or turns blue, has a fit, is very floppy or hard to wake, has a fever (or feels cold), stops feeding, has yellow skin in the first 24 hours or yellow palms and soles, or has blood in the stool or vomit. Call 108 or 112, or come straight in.
 

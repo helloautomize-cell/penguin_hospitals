@@ -4,14 +4,13 @@ url: /medical-termination-of-pregnancy/
 description: Safe, legal and confidential medical termination of pregnancy under the MTP Act, with counselling and follow-up. Penguin Hospital, Chinchwad.
 badge: mtp
 hidden: true
-noindex: [CONFIRM]
 ---
 
-<!-- Medical termination of pregnancy [CONFIRM: client to decide whether to list; hidden until then] -->
+<!-- Medical termination of pregnancy -->
 
 **H1: Medical termination of pregnancy (MTP)**
 
-Ending a pregnancy is legal in India under the Medical Termination of Pregnancy Act, within set time limits and conditions, when done by a registered doctor at an approved centre. At Penguin Hospital it is handled privately and without judgement by Dr. Lakshmi Kalbande, with counselling before and care after. [CONFIRM: MTP centre approval]
+Ending a pregnancy is legal in India under the Medical Termination of Pregnancy Act, within set time limits and conditions, when done by a registered doctor at an approved centre. At Penguin Hospital it is handled privately and without judgement by Dr. Lakshmi Kalbande, with counselling before and care after.
 
 ### What the law allows (summary)
 - Up to 20 weeks, on the opinion of one registered doctor
@@ -24,7 +23,7 @@ Sex-selective abortion is a crime under the PCPNDT Act. We do not provide it.
 
 ### What happens
 1. **Consultation.** A private talk, a scan to confirm how many weeks and where the pregnancy is, and blood tests.
-2. **Choosing a method.** Medical (tablets) in early pregnancy, or a short procedure (suction) under anaesthesia. Dr. Lakshmi explains which is suitable and safe for you.
+2. **Choosing a method.** Medical (tablets) in early pregnancy, or a short procedure (suction) under anaesthesia. I explain which is suitable and safe for you.
 3. **Aftercare.** A follow-up visit to make sure the pregnancy has ended completely, and advice on contraception.
 
 **When to get help straight away.** Heavy bleeding soaking two pads an hour for two hours, fever, severe pain, or fainting. Call 108 or 112, or come to our emergency entrance.

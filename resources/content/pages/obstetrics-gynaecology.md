@@ -33,20 +33,20 @@ Obstetrics is care in pregnancy and birth. Gynaecology is care for a woman's rep
 
 ### What your care includes (step tracker)
 1. **Book.** Online, by phone or WhatsApp.
-2. **Talk.** Dr. Lakshmi listens to your history and concerns, with your family if you wish.
+2. **Talk.** I listen to your history and concerns, with your family if you wish.
 3. **Examine and scan.** Often in the same visit, in the ultrasound room next door.
 4. **Your plan.** Written down: what is happening, what to do, what to watch for.
 5. **Treatment.** Medicines, a procedure, or surgery when needed.
-6. **Follow-up.** In person or on WhatsApp for simple questions. [CONFIRM]
+6. **Follow-up.** In person or on WhatsApp for simple questions.
 
 ### Facts strip
 In-house ultrasound · Labour room with newborn warming station · Operation theatre for caesarean and keyhole surgery · Emergency open day and night
 
 ### FAQs
-1. **Do I need to be pregnant to see an obstetrician-gynaecologist?** No. Dr. Lakshmi sees women at every age for periods, pain, discharge, PCOS, fibroids, cysts, contraception advice, screening and menopause. Pregnancy is one part of her work. You can book for any women's health concern, and you do not need a referral.
+1. **Do I need to be pregnant to see an obstetrician-gynaecologist?** No. I see women at every age for periods, pain, discharge, PCOS, fibroids, cysts, contraception advice, screening and menopause. Pregnancy is one part of her work. You can book for any women's health concern, and you do not need a referral.
 2. **At what age should a girl first see a gynaecologist?** There is no fixed age. A visit makes sense if periods have not started by 15, if they are very painful, very heavy or very irregular, or if there are signs such as excess hair or acne that worry the family. A mother can come with her daughter.
-3. **Is an internal examination always done?** No. Many visits need only a talk, an abdominal examination and an ultrasound. If an internal examination would help, Dr. Lakshmi explains why and asks your permission first. You can ask for a female attendant to be present.
-4. **Can I get a scan on the same day as my consultation?** Often, yes. Our ultrasound room is next to the consultation room, and Dr. Lakshmi is trained in gynaecological and obstetric ultrasound. Some scans need a full bladder or a particular week of pregnancy, and we will tell you when.
+3. **Is an internal examination always done?** No. Many visits need only a talk, an abdominal examination and an ultrasound. If an internal examination would help, I explain why and ask your permission first. You can ask for a female attendant to be present.
+4. **Can I get a scan on the same day as my consultation?** Often, yes. Our ultrasound room is next to the consultation room, and I am trained in gynaecological and obstetric ultrasound. Some scans need a full bladder or a particular week of pregnancy, and we will tell you when.
 
 [Reviewer box] [CTA band]
 
