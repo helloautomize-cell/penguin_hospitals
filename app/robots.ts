@@ -2,10 +2,40 @@ import type { MetadataRoute } from "next";
 
 const INDEXABLE = process.env.SITE_INDEXABLE === "true";
 
-// Bots we welcome at launch: search + AI answer engines.
+// Search engines, AI assistants and link-preview crawlers are all welcome.
 const ALLOWED_BOTS = [
-  "Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
-  "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Applebot-Extended",
+  "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-Video",
+  "Google-Extended",
+  "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckDuckBot",
+  "DuckAssistBot",
+  "YandexBot",
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Meta-ExternalAgent",
+  "Meta-ExternalFetcher",
+  "Amazonbot",
+  "MistralAI-User",
+  "cohere-ai",
+  "YouBot",
+  "CCBot",
+  "DiffBot",
+  "Bytespider",
+  "facebookexternalhit",
+  "WhatsApp",
+  "LinkedInBot",
+  "Twitterbot",
 ];
 
 export default function robots(): MetadataRoute.Robots {
@@ -14,8 +44,8 @@ export default function robots(): MetadataRoute.Robots {
   }
   return {
     rules: [
-      ...ALLOWED_BOTS.map((bot) => ({ userAgent: bot, allow: "/" })),
-      { userAgent: "*", allow: "/", disallow: ["/dev", "/styleguide", "/thank-you"] },
+      { userAgent: ALLOWED_BOTS, allow: "/", disallow: ["/thank-you", "/api/"] },
+      { userAgent: "*", allow: "/", disallow: ["/thank-you", "/api/"] },
     ],
     sitemap: "https://penguinhospitals.com/sitemap.xml",
   };

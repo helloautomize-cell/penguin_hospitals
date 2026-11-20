@@ -141,12 +141,6 @@ export function BuildingTour() {
                   <b>{room.n}</b>
                   <p>
                     {room.t}
-                    {room.c && (
-                      <>
-                        {" "}
-                        <span className="confirm">CONFIRM room types, beds</span>
-                      </>
-                    )}
                   </p>
                 </div>
               </div>
@@ -170,14 +164,11 @@ export function BuildingTour() {
             <b>{r.n}</b>
             <p>
               {r.t}
-              {r.c ? " " : ""}
-              {r.c && <span className="confirm">CONFIRM room types, beds</span>}
             </p>
           </div>
         </div>
         <p className="rooms-note">
-          Illustration, not a floor plan.{" "}
-          <span className="confirm">CONFIRM floor order, ICU or HDU, NICU, lab, lift, parking</span>
+          Illustration, not a floor plan.
         </p>
       </div>
     </div>

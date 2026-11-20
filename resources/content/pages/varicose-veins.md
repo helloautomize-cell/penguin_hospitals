@@ -10,7 +10,7 @@ related: [peripheral-artery-disease, heart-check-up]
 
 **H1: Varicose veins**
 
-Varicose veins are swollen, twisted veins, usually in the legs, caused by weak valves inside the veins that let blood pool. They are very common, especially in people who stand for long hours, after pregnancy, and with age. Many cause only cosmetic concern, but some lead to aching, swelling, skin damage and ulcers. Dr. Ashish Baviskar, a vascular surgeon, assesses them and explains the options, including laser treatment. [CONFIRM laser in-house]
+Varicose veins are swollen, twisted veins, usually in the legs, caused by weak valves inside the veins that let blood pool. They are very common, especially in people who stand for long hours, after pregnancy, and with age. Many cause only cosmetic concern, but some lead to aching, swelling, skin damage and ulcers. Dr. Ashish Baviskar, a vascular surgeon, assesses them and explains the options, including laser treatment.
 
 ### Symptoms
 - Bulging, rope-like blue or purple veins
@@ -28,7 +28,7 @@ Varicose veins are swollen, twisted veins, usually in the legs, caused by weak v
 
 ### What happens at Penguin Hospital
 - An examination standing and lying down
-- A venous Doppler scan, an ultrasound of the veins, to find the faulty valves [CONFIRM in-house]
+- A venous Doppler scan, an ultrasound of the veins, to find the faulty valves
 - A plan based on your symptoms and the scan
 
 ### Treatment options

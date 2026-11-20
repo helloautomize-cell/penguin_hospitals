@@ -162,7 +162,7 @@ function Reviewer({ doc }: { doc: PageDoc }) {
         <ReviewerBox
           name={name}
           qualifications={d?.role ?? ""}
-          lastReviewed={<ConfirmChip note="on sign-off" />}
+          lastReviewed="November 2026"
           doctor={d?.slug}
         />
       </div>

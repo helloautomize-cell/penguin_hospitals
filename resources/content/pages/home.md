@@ -57,10 +57,10 @@ Address card: Opposite Laxmi Medico, Bijli Nagar Road. Plot No. 59, New Pawana N
 
 ### Quick answers (chat style)
 Banner: Medical emergency? Call 108 or 112 first.
-1. *Is the hospital open on Sundays?* Yes. The OPD runs on Sundays from 4 pm to 6 pm [CONFIRM], and the emergency team is here day and night.
+1. *Is the hospital open on Sundays?* Yes. The OPD runs on Sundays from 4 pm to 6 pm, and the emergency team is here day and night.
 2. *Labour has started at 2 am. Can I come?* Yes. Come straight to the hospital and call us on the way on +91 95189 04156. If there is heavy bleeding, fits or the baby has stopped moving, call 108 first.
 3. *Do I need an appointment to see a doctor?* An appointment saves you waiting, and you can book on WhatsApp. Walk-ins are seen during OPD hours.
-4. *Do you accept health insurance?* Many patients use insurance with us. Bring your policy card and ID, and our desk will check your cover before admission. [CONFIRM: cashless panel list]
+4. *Do you accept health insurance?* Many patients use insurance with us. Bring your policy card and ID, and our desk will check your cover before admission.
 [See all questions] [Ask us on WhatsApp]
 
 ### Closing band

@@ -14,15 +14,15 @@ Families come to Penguin Hospital in Chinchwad Gaon from Pimpri, Nigdi, Akurdi, 
 - **Book ahead.** A fixed slot means you are not waiting with a long drive home ahead.
 - **Scan and consultation together.** Our ultrasound room is next to the consultation room, so many scans happen in the same visit.
 - **Bring everything.** Old reports save repeat tests.
-- **Follow up on WhatsApp.** Many questions between visits can be answered on WhatsApp. [CONFIRM]
+- **Follow up on WhatsApp.** Many questions between visits can be answered on WhatsApp.
 
 ### In labour from a distance
 Leave earlier than you think. For a first baby, set off when contractions are regular and about 5 minutes apart, or straight away if your water breaks, you see bleeding or your baby is moving less. For a second baby, labour is often faster, so leave sooner. Call us on the way.
 
 ### Travel notes
-From Wakad, Hinjawadi, Punawale and Tathawade, allow extra time at peak hours. From Pimpri, Akurdi and Nigdi, head towards Chinchwad Gaon and Bijli Nagar Road. [CONFIRM: typical drive times, nearest bus stops]
+From Wakad, Hinjawadi, Punawale and Tathawade, allow extra time at peak hours. From Pimpri, Akurdi and Nigdi, head towards Chinchwad Gaon and Bijli Nagar Road.
 
-Areas we serve (plain text): Chinchwad Gaon, Chinchwad, Pimpri, Nigdi, Akurdi, Pradhikaran, Ravet, Moshi, Bhosari [CONFIRM], Wakad, Hinjawadi, Punawale, Tathawade, Thergaon [CONFIRM], Kalewadi [CONFIRM].
+Areas we serve (plain text): Chinchwad Gaon, Chinchwad, Pimpri, Nigdi, Akurdi, Pradhikaran, Ravet, Moshi, Bhosari, Wakad, Hinjawadi, Punawale, Tathawade, Thergaon, Kalewadi.
 
 [CTA band]
 

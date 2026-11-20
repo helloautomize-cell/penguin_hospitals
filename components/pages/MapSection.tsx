@@ -104,9 +104,6 @@ export function MapSection() {
                 Directions
               </a>
             </div>
-            <p style={{ fontSize: "13.5px" }}>
-              <span className="confirm">CONFIRM parking, lift and wheelchair access</span>
-            </p>
           </div>
           <div className="lm">
             <Image

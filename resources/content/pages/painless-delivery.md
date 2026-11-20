@@ -10,7 +10,7 @@ related: [normal-delivery, caesarean-delivery, pregnancy-care]
 
 **H1: Painless delivery (epidural pain relief in labour)**
 
-"Painless delivery" is the everyday name for a normal delivery with an epidural: a pain-relief medicine given through a thin tube in your lower back. It does not remove every sensation, but it takes away most of the pain of contractions while you stay awake and able to push. At Penguin Hospital it is given by an anaesthetist [CONFIRM: in-house or on call] and supervised by Dr. Lakshmi Kalbande.
+"Painless delivery" is the everyday name for a normal delivery with an epidural: a pain-relief medicine given through a thin tube in your lower back. It does not remove every sensation, but it takes away most of the pain of contractions while you stay awake and able to push. At Penguin Hospital it is given by an anaesthetist and supervised by Dr. Lakshmi Kalbande.
 
 ### Who can have it
 Most women in labour can, including first-time mothers and women having their second or third baby. It may not be suitable if you have:

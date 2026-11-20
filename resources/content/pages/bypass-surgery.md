@@ -10,7 +10,7 @@ related: [heart-check-up, keyhole-heart-surgery, heart-valve-surgery]
 
 **H1: Bypass surgery (CABG)**
 
-Coronary artery bypass grafting (CABG) creates new routes for blood to reach the heart muscle, going around narrowed or blocked coronary arteries. The new routes are made with blood vessels taken from your chest, arm or leg. Dr. Ashish Baviskar performs bypass surgery both on the heart-lung machine and on a beating heart, and discusses with you whether bypass, stenting or medicines is the right choice.
+Coronary artery bypass grafting (CABG) creates new routes for blood to reach the heart muscle, going around narrowed or blocked coronary arteries. The new routes are made with blood vessels taken from your chest, arm or leg. I perform bypass surgery both on the heart-lung machine and on a beating heart, and discuss with you whether bypass, stenting or medicines is the right choice.
 
 ### When bypass surgery is advised
 - Blockages in several heart arteries
@@ -40,7 +40,7 @@ A bypass treats the blockages but not the disease that caused them. Stopping smo
 1. **Bypass or stent: which is better?** It depends on how many arteries are blocked, where, and on your other conditions, especially diabetes and heart pump strength. For blockages in several arteries, bypass often gives better long-term results. For a single blockage, a stent may be enough. A heart team, cardiologist and surgeon, should decide with you.
 2. **How long does a bypass last?** Arterial grafts often stay open for 15 to 20 years or more. Vein grafts tend to last a little less. Not smoking and controlling cholesterol, sugar and blood pressure make a big difference to how long grafts last.
 3. **When can I go back to normal life?** Most people walk around the house in the first week, return to desk work in 6 to 8 weeks, and resume most activities, including intimacy, by 2 to 3 months. Driving usually waits about 6 weeks, until the breastbone has healed.
-4. **Is bypass surgery risky?** All heart surgery carries risks, including bleeding, infection, irregular heartbeat, stroke and kidney problems. For most planned bypass operations, the risk is low, but it is higher in older people and those with other illnesses. Dr. Ashish will explain your personal risk before you decide.
+4. **Is bypass surgery risky?** All heart surgery carries risks, including bleeding, infection, irregular heartbeat, stroke and kidney problems. For most planned bypass operations, the risk is low, but it is higher in older people and those with other illnesses. I will explain your personal risk before you decide.
 
 [Reviewer box] [Related] [CTA band]
 

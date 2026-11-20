@@ -45,7 +45,7 @@ That is why a menopause visit at Penguin Hospital also looks at your heart. When
 **When to see us soon.** Any bleeding after menopause should be checked, even a single spot. It is usually not serious, but it must be examined.
 
 ### FAQs
-1. **Is hormone therapy safe?** For many healthy women under 60, or within 10 years of their last period, the benefits of hormone therapy for symptoms and bones outweigh the risks. It is not right for everyone, for example after some cancers or blood clots. Dr. Lakshmi will check your history and explain the risks for you personally.
+1. **Is hormone therapy safe?** For many healthy women under 60, or within 10 years of their last period, the benefits of hormone therapy for symptoms and bones outweigh the risks. It is not right for everyone, for example after some cancers or blood clots. I will check your history and explain the risks for you personally.
 2. **I am 42 and my periods have become irregular. Is this menopause?** It may be perimenopause, the transition years before periods stop, which can start in the early forties. Other causes, such as thyroid problems, also need ruling out. If periods stop before 40, see a doctor, as early menopause needs specific care.
 3. **What can I do about hot flushes without medicines?** Dress in layers, keep your room cool, avoid spicy food, caffeine and alcohol in the evening, and exercise regularly. Slow breathing during a flush helps some women. If flushes still disturb your sleep or work, talk to Dr. Lakshmi about treatment.
 4. **Do I still need Pap smears after menopause?** Yes, until about 65, if your past results have been normal, following your doctor's advice. Screening for cervical cancer, breast cancer and bone health is part of good care after menopause.

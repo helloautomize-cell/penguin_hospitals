@@ -11,8 +11,8 @@ url: /appointment-policy/
 2. **Arriving.** Please arrive 15 minutes early for registration.
 3. **Delays.** Emergencies and deliveries can delay OPD. We will tell you if your doctor is running late, and offer a new time if you prefer.
 4. **Cancelling or changing.** Please tell us as early as you can, by phone or WhatsApp.
-5. **Fees.** [CONFIRM: whether any advance payment is taken online. If none: "We do not take payment online. Consultation fees are paid at the hospital."]
-6. **Refunds.** [CONFIRM: refund rules for advance payments, deposits and planned procedures.]
+5. **Fees.**
+6. **Refunds.**
 7. **Planned admissions.** An estimate is given before admission. Final bills depend on the actual stay and treatment.
 
 ---
