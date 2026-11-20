@@ -10,7 +10,7 @@ related: [pcos, heavy-periods, menopause-care]
 
 **H1: Irregular periods**
 
-A period is called irregular when the gap between periods keeps changing a lot, is shorter than 21 days or longer than 35 days, or when periods stop for three months or more. Irregular periods are common and often have a simple cause, but they can be a sign of a hormone problem. Dr. Lakshmi Kalbande finds the reason and explains what can help.
+A period is called irregular when the gap between periods keeps changing a lot, is shorter than 21 days or longer than 35 days, or when periods stop for three months or more. Irregular periods are common and often have a simple cause, but they can be a sign of a hormone problem. I find the reason and explain what can help.
 
 ### Common causes
 - **Puberty and the years before menopause**, when cycles are naturally less regular

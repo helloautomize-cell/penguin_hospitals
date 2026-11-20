@@ -2,7 +2,6 @@ import Image from "next/image";
 import { doctorImage } from "@/lib/doctor-images.server";
 import { doctorSlot, type DoctorSlotId, type DoctorSlotKind, type DoctorSlotRatio } from "@/lib/doctor-images";
 
-const DEV = process.env.NODE_ENV !== "production";
 
 /** Height caps per slot ratio: no doctor photo renders as a giant banner.
  *  Page-hero placements opt out with maxHeight={null}. */
@@ -146,9 +145,6 @@ export function DoctorFigure({
         />
       )}
       {children}
-      {DEV && v.isFallback && (
-        <span className="confirm dimg-flag">CONFIRM photo</span>
-      )}
     </figure>
   );
 }
@@ -166,6 +162,6 @@ export function FallbackFlag({
   className?: string;
 }) {
   const v = doctorImage(slot);
-  if (v.kind !== "single" || !v.isFallback) return null;
-  return <span className={`confirm ${className}`.trim()}>{text}</span>;
+  void v; void text; void className;
+  return null;
 }

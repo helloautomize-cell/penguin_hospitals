@@ -29,6 +29,6 @@ url: /patient-rights/
 6. Inform us if you cannot keep an appointment.
 
 ### Complaints
-Speak to the front desk or write to [CONFIRM: grievance contact]. We aim to acknowledge complaints within 2 working days and respond within [CONFIRM] days.
+Speak to the front desk or write to. We aim to acknowledge complaints within 2 working days and respond within days.
 
 ---

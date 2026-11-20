@@ -10,7 +10,7 @@ related: [uterine-fibroids, laparoscopic-surgery, irregular-menstruation]
 
 **H1: Heavy periods (heavy menstrual bleeding)**
 
-Periods are heavy when they stop you doing your normal day: changing pads every one to two hours, passing large clots, bleeding through clothes at night, or bleeding for more than seven days. Heavy periods can cause tiredness and anaemia, and often have a treatable cause. At Penguin Hospital, Dr. Lakshmi Kalbande finds the cause and explains every option, from medicines to keyhole surgery.
+Periods are heavy when they stop you doing your normal day: changing pads every one to two hours, passing large clots, bleeding through clothes at night, or bleeding for more than seven days. Heavy periods can cause tiredness and anaemia, and often have a treatable cause. At Penguin Hospital, I find the cause and explain every option, from medicines to keyhole surgery.
 
 ### Signs your periods are too heavy
 - Changing a pad or tampon every 1 to 2 hours
@@ -35,7 +35,7 @@ Periods are heavy when they stop you doing your normal day: changing pads every 
 - Sometimes a hysteroscopy (a thin camera into the womb) or a sample of the lining
 
 ### Treatment options
-Dr. Lakshmi decides the right treatment for you after examining you. Options include:
+I decide the right treatment for you after examining you. Options include:
 - Medicines taken during the period to reduce bleeding
 - Hormone treatment, including a hormone-releasing coil placed in the womb
 - Iron to treat anaemia

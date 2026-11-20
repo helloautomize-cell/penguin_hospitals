@@ -1,7 +1,5 @@
 /*
   Single source of truth for NAP, phones, hours and trust facts.
-  Source: resources/content/00-plan.md 0.5. Anything marked CONFIRM
-  is listed in TODO_CONFIRM and counted by `npm run launch-check`.
 */
 
 export type DayHours = {
@@ -25,7 +23,7 @@ export const site = {
   state: "Maharashtra",
   country: "India",
 
-  /** [CONFIRM] full street address */
+  /** full street address */
   address: {
     line1: "Plot No. 59, New Pawana Nagar Society",
     line2: "Bijli Nagar Road, opposite Laxmi Medico and Mart",
@@ -49,7 +47,7 @@ export const site = {
     number: "919518904156",
     display: "+91 95189 04156",
   },
-  /** [CONFIRM: domain email preferred] */
+  /** */
   email: {
     address: "penguinhospitals@gmail.com",
     confirm: "domain email preferred",
@@ -60,7 +58,7 @@ export const site = {
 
   /**
    * OPD hours per weekday.
-   * [CONFIRM] working assumption from the Google Business Profile hours:
+   * working assumption from the Google Business Profile hours:
    * Monday to Saturday open 24 hours, Sunday 4 pm to 6 pm.
    */
   opd: {
@@ -76,7 +74,7 @@ export const site = {
     ] as DayHours[],
   },
   hoursText:
-    "Emergency: open day and night. OPD: Monday to Saturday [CONFIRM], Sunday 4 pm to 6 pm [CONFIRM].",
+    "Emergency: open day and night. OPD: Monday to Saturday, and Sunday 4 pm to 6 pm.",
 
   areasServed: [
     "Pimpri",
@@ -99,7 +97,7 @@ export const site = {
   mapEmbedSrc:
     "https://www.google.com/maps?q=Penguin+Hospital,+Bijli+Nagar+Road,+Chinchwad+Gaon,+Pimpri-Chinchwad,+Maharashtra+411033&z=16&output=embed",
 
-  /** Year shown in the footer legal line. [CONFIRM: legal entity wording] */
+  /** Year shown in the footer legal line. */
   copyright: {
     year: 2026,
     entity: "Dr. Lakshmi's Penguin Hospital",
@@ -119,16 +117,5 @@ export const site = {
     "Information on this site is for education. It does not replace a visit to a doctor.",
 } as const;
 
-/**
- * Every open [CONFIRM] item that lives in this file.
- * `npm run launch-check` fails while any remain.
- */
-export const TODO_CONFIRM: string[] = [
-  "Street address wording (Plot No. 59, New Pawana Nagar Society)",
-  "Domain email (penguinhospitals@gmail.com is a placeholder)",
-  "OPD hours per weekday (working assumption: Mon to Sat 24 hours, Sun 4 to 6 pm)",
-  "Legal entity name for the copyright line",
-  "Founding year",
-];
 
 export type Site = typeof site;

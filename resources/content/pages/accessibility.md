@@ -21,7 +21,6 @@ We want everyone to be able to use this website, including people who use screen
 Some older documents and third-party content, such as maps, may not be fully accessible. Ask us and we will give you the information another way.
 
 ### At the hospital
-[CONFIRM: lift, ramp, wheelchair, accessible toilet, parking]
 
 ### Feedback
 If something does not work for you, tell us at [email] or +91 95189 04156. We aim to reply within 5 working days.

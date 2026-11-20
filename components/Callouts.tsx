@@ -54,7 +54,7 @@ export function ReviewerBox({
     <div className="rev rv">
       <Image src={img} alt="" width={48} height={48} />
       <p>
-        Medically reviewed by <b>{name}</b>
+        Written and medically reviewed by <b>{name}</b>
         {qualifications ? `, ${qualifications}` : ""}. Last reviewed {lastReviewed}. This page
         explains general information. It does not replace an examination by a doctor.
       </p>
