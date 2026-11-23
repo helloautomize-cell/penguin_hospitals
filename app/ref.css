@@ -391,7 +391,7 @@ button,input,select,textarea{font-family:inherit}
 
 /* book */
 .bookg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:20px;align-items:start}
-.form{padding:clamp(24px,4vw,44px);border-radius:36px;background:#fff;border:1px solid var(--line);box-shadow:var(--sh)}
+.form{min-width:0;padding:clamp(24px,4vw,44px);border-radius:36px;background:#fff;border:1px solid var(--line);box-shadow:var(--sh)}
 .form h2{font:700 28px/1.15 var(--sans);letter-spacing:-.03em;color:var(--navy);margin-bottom:6px}
 .form>p{color:var(--ink-2);font-size:15px;margin-bottom:26px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:16px 16px}
@@ -876,7 +876,9 @@ button,input,select,textarea{font-family:inherit}
   .form[data-cur="1"] .fui[data-step="1"],
   .form[data-cur="2"] .fui[data-step="2"]{display:block}
   .form [data-step].grid{display:none}
-  .form[data-cur="1"] [data-step="1"].grid{display:grid}
+  .form[data-cur="1"] [data-step="1"].grid,
+  .form[data-cur="2"] [data-step="2"].grid,
+  .form[data-cur="3"] [data-step="3"].grid{display:grid}
   .form [data-fsel]{display:none!important}
   .form .altd [data-fsel="date"]{display:block!important}
   .fbarw{padding:4px 0 18px}
