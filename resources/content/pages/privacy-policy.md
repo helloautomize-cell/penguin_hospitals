@@ -19,6 +19,8 @@ This policy explains how ("Penguin Hospital", "we") handles personal data collec
 - **When you book or contact us:** name, mobile number, age, the doctor and reason you choose, preferred date, city, and, for minors, a guardian's name.
 - **When you message us on WhatsApp or call:** your number and what you tell us.
 - **When you visit the website:** basic technical data (device type, pages visited) only if you accept analytics cookies.
+
+Appointment and contact requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice's WhatsApp number. The website itself does not store or email them.
 We ask you not to send detailed medical information through website forms.
 
 ### 3. Why we use it
@@ -33,7 +35,7 @@ We process your data with your consent, given when you tick the consent box or c
 
 ### 5. Who we share it with
 - Our hospital staff who need it to help you
-- Service providers who run our website, email and forms, under contract and only for these purposes
+- Service providers who run our website, under contract and only for these purposes
 - Authorities, when the law requires it
 
 ### 6. How long we keep it

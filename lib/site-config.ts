@@ -18,6 +18,7 @@ export const site = {
   name: "Dr. Lakshmi's Penguin Hospital",
   shortName: "Penguin Hospital",
   tagline: "Together through life.",
+  domain: "penguinhospitals.com",
   area: "Chinchwad Gaon",
   city: "Pimpri-Chinchwad",
   state: "Maharashtra",
