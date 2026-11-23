@@ -4,8 +4,7 @@
   Reads resources/images/_source/, writes public/images/.
   - Never upscales.
   - Real photos: crop, light brightness/contrast, colour-cast fix only.
-  - AI photos: copied verbatim so C2PA content credentials survive.
-    (Re-encoding a JPEG drops the JUMBF box; keep originals byte-for-byte.)
+  - Concept photos: copied verbatim (no re-encode, so pixels stay byte-for-byte).
   - Logo: transparent padding trimmed.
   - Strips EXIF/GPS from re-encoded outputs; keeps sRGB.
   Run: npm run images
@@ -41,47 +40,47 @@ const jobs = [
     out: "brand/logo-penguin-hospital.png",
     run: (s) => s.trim({ threshold: 10 }).png(),
   },
-  /* ---------------- AI photos (placeholders, keep C2PA -> copy verbatim) ---------------- */
-  { src: "ai-photos/hero-mother-newborn.jpg", out: "hero/hero-mother-newborn.jpg", copy: true },
-  { src: "ai-photos/hero-first-look.jpg", out: "hero/hero-first-look.jpg", copy: true },
-  { src: "ai-photos/heart-walk.jpg", out: "hero/heart-walk.jpg", copy: true },
-  { src: "ai-photos/night-corridor.jpg", out: "hero/night-corridor.jpg", copy: true },
-  { src: "ai-photos/pregnant-window.jpg", out: "services/pregnant-window.jpg", copy: true },
-  { src: "ai-photos/newborn-hand.jpg", out: "services/newborn-hand.jpg", copy: true },
-  { src: "ai-photos/heart-grandfather.jpg", out: "services/heart-grandfather.jpg", copy: true },
+  /* ---------------- concept photos (copied verbatim) ---------------- */
+  { src: "concept-photos/hero-mother-newborn.jpg", out: "hero/hero-mother-newborn.jpg", copy: true },
+  { src: "concept-photos/hero-first-look.jpg", out: "hero/hero-first-look.jpg", copy: true },
+  { src: "concept-photos/heart-walk.jpg", out: "hero/heart-walk.jpg", copy: true },
+  { src: "concept-photos/night-corridor.jpg", out: "hero/night-corridor.jpg", copy: true },
+  { src: "concept-photos/pregnant-window.jpg", out: "services/pregnant-window.jpg", copy: true },
+  { src: "concept-photos/newborn-hand.jpg", out: "services/newborn-hand.jpg", copy: true },
+  { src: "concept-photos/heart-grandfather.jpg", out: "services/heart-grandfather.jpg", copy: true },
   /* -------- treatment-page heroes (lib/treatment-heroes.ts) -------- */
-  { src: "ai-photos/hub-obg.jpg", out: "services/hub-obg.jpg", copy: true },
-  { src: "ai-photos/pregnancy-care.jpg", out: "services/pregnancy-care.jpg", copy: true },
-  { src: "ai-photos/high-risk-pregnancy.jpg", out: "services/high-risk-pregnancy.jpg", copy: true },
-  { src: "ai-photos/preeclampsia.jpg", out: "services/preeclampsia.jpg", copy: true },
-  { src: "ai-photos/normal-delivery.jpg", out: "services/normal-delivery.jpg", copy: true },
-  { src: "ai-photos/painless-delivery.jpg", out: "services/painless-delivery.jpg", copy: true },
-  { src: "ai-photos/caesarean-delivery.jpg", out: "services/caesarean-delivery.jpg", copy: true },
-  { src: "ai-photos/postnatal-care.jpg", out: "services/postnatal-care.jpg", copy: true },
-  { src: "ai-photos/pcos.jpg", out: "services/pcos.jpg", copy: true },
-  { src: "ai-photos/irregular-periods.jpg", out: "services/irregular-periods.jpg", copy: true },
-  { src: "ai-photos/heavy-periods.jpg", out: "services/heavy-periods.jpg", copy: true },
-  { src: "ai-photos/fibroids.jpg", out: "services/fibroids.jpg", copy: true },
-  { src: "ai-photos/ovarian-cysts.jpg", out: "services/ovarian-cysts.jpg", copy: true },
-  { src: "ai-photos/endometriosis.jpg", out: "services/endometriosis.jpg", copy: true },
-  { src: "ai-photos/menopause-care.jpg", out: "services/menopause-care.jpg", copy: true },
-  { src: "ai-photos/laparoscopic-surgery.jpg", out: "services/laparoscopic-surgery.jpg", copy: true },
-  { src: "ai-photos/fertility-evaluation.jpg", out: "services/fertility-evaluation.jpg", copy: true },
-  { src: "ai-photos/pap-smear.jpg", out: "services/pap-smear.jpg", copy: true },
-  { src: "ai-photos/newborn-care.jpg", out: "services/newborn-care.jpg", copy: true },
-  { src: "ai-photos/heart-check-up.jpg", out: "services/heart-check-up.jpg", copy: true },
-  { src: "ai-photos/keyhole-heart-surgery.jpg", out: "services/keyhole-heart-surgery.jpg", copy: true },
-  { src: "ai-photos/bypass-surgery.jpg", out: "services/bypass-surgery.jpg", copy: true },
-  { src: "ai-photos/heart-valve-surgery.jpg", out: "services/heart-valve-surgery.jpg", copy: true },
-  { src: "ai-photos/varicose-veins.jpg", out: "services/varicose-veins.jpg", copy: true },
-  { src: "ai-photos/peripheral-artery-disease.jpg", out: "services/peripheral-artery-disease.jpg", copy: true },
-  { src: "ai-photos/av-fistula.jpg", out: "services/av-fistula.jpg", copy: true },
-  { src: "ai-photos/lung-and-chest-surgery.jpg", out: "services/lung-and-chest-surgery.jpg", copy: true },
-  /* -------- doctor slot fallbacks (DOCTOR-IMAGES.md; AI photos, keep C2PA) -------- */
-  { src: "ai-photos/step-3-consultation.jpg", out: "doctors/fallbacks/step-3-consultation.jpg", copy: true },
-  { src: "ai-photos/pregnancy-care.jpg", out: "doctors/fallbacks/pregnancy-care.jpg", copy: true },
-  { src: "ai-photos/heart-check-up.jpg", out: "doctors/fallbacks/heart-check-up.jpg", copy: true },
-  { src: "ai-photos/keyhole-heart-surgery.jpg", out: "doctors/fallbacks/keyhole-heart-surgery.jpg", copy: true },
+  { src: "concept-photos/hub-obg.jpg", out: "services/hub-obg.jpg", copy: true },
+  { src: "concept-photos/pregnancy-care.jpg", out: "services/pregnancy-care.jpg", copy: true },
+  { src: "concept-photos/high-risk-pregnancy.jpg", out: "services/high-risk-pregnancy.jpg", copy: true },
+  { src: "concept-photos/preeclampsia.jpg", out: "services/preeclampsia.jpg", copy: true },
+  { src: "concept-photos/normal-delivery.jpg", out: "services/normal-delivery.jpg", copy: true },
+  { src: "concept-photos/painless-delivery.jpg", out: "services/painless-delivery.jpg", copy: true },
+  { src: "concept-photos/caesarean-delivery.jpg", out: "services/caesarean-delivery.jpg", copy: true },
+  { src: "concept-photos/postnatal-care.jpg", out: "services/postnatal-care.jpg", copy: true },
+  { src: "concept-photos/pcos.jpg", out: "services/pcos.jpg", copy: true },
+  { src: "concept-photos/irregular-periods.jpg", out: "services/irregular-periods.jpg", copy: true },
+  { src: "concept-photos/heavy-periods.jpg", out: "services/heavy-periods.jpg", copy: true },
+  { src: "concept-photos/fibroids.jpg", out: "services/fibroids.jpg", copy: true },
+  { src: "concept-photos/ovarian-cysts.jpg", out: "services/ovarian-cysts.jpg", copy: true },
+  { src: "concept-photos/endometriosis.jpg", out: "services/endometriosis.jpg", copy: true },
+  { src: "concept-photos/menopause-care.jpg", out: "services/menopause-care.jpg", copy: true },
+  { src: "concept-photos/laparoscopic-surgery.jpg", out: "services/laparoscopic-surgery.jpg", copy: true },
+  { src: "concept-photos/fertility-evaluation.jpg", out: "services/fertility-evaluation.jpg", copy: true },
+  { src: "concept-photos/pap-smear.jpg", out: "services/pap-smear.jpg", copy: true },
+  { src: "concept-photos/newborn-care.jpg", out: "services/newborn-care.jpg", copy: true },
+  { src: "concept-photos/heart-check-up.jpg", out: "services/heart-check-up.jpg", copy: true },
+  { src: "concept-photos/keyhole-heart-surgery.jpg", out: "services/keyhole-heart-surgery.jpg", copy: true },
+  { src: "concept-photos/bypass-surgery.jpg", out: "services/bypass-surgery.jpg", copy: true },
+  { src: "concept-photos/heart-valve-surgery.jpg", out: "services/heart-valve-surgery.jpg", copy: true },
+  { src: "concept-photos/varicose-veins.jpg", out: "services/varicose-veins.jpg", copy: true },
+  { src: "concept-photos/peripheral-artery-disease.jpg", out: "services/peripheral-artery-disease.jpg", copy: true },
+  { src: "concept-photos/av-fistula.jpg", out: "services/av-fistula.jpg", copy: true },
+  { src: "concept-photos/lung-and-chest-surgery.jpg", out: "services/lung-and-chest-surgery.jpg", copy: true },
+  /* -------- doctor slot fallbacks (DOCTOR-IMAGES.md) -------- */
+  { src: "concept-photos/step-3-consultation.jpg", out: "doctors/fallbacks/step-3-consultation.jpg", copy: true },
+  { src: "concept-photos/pregnancy-care.jpg", out: "doctors/fallbacks/pregnancy-care.jpg", copy: true },
+  { src: "concept-photos/heart-check-up.jpg", out: "doctors/fallbacks/heart-check-up.jpg", copy: true },
+  { src: "concept-photos/keyhole-heart-surgery.jpg", out: "doctors/fallbacks/keyhole-heart-surgery.jpg", copy: true },
   /* ---------------- real photos (corrections only, never upscale) ---------------- */
   {
     // Remove the door edge on the right, correct the cyan cast.
@@ -190,7 +189,7 @@ async function main() {
     await mkdir(path.dirname(out), { recursive: true });
     if (job.copy) {
       await copyFile(src, out);
-      results.push(`${job.out}  (copied, C2PA preserved)`);
+      results.push(`${job.out}  (copied)`);
       continue;
     }
     const base = sharp(src).rotate(); // honour EXIF orientation before stripping
