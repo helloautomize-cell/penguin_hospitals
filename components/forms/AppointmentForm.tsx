@@ -1,12 +1,14 @@
 "use client";
 
-import { useActionState, useEffect, useRef, useState } from "react";
+import { useActionState, useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { Phone, ChevronLeft, ChevronRight, CalendarDays } from "lucide-react";
+import { ChevronLeft, ChevronRight, CalendarDays } from "lucide-react";
 import { submitForm, type FormState } from "@/app/actions";
 import { site } from "@/lib/site-config";
 import { doctors } from "@/lib/doctors";
-import { whatsappLink } from "@/lib/whatsapp";
+import { bookingWhatsappUrl, contactWhatsappUrl } from "@/lib/whatsapp";
+import { validateBooking, validateContact } from "@/lib/booking";
+import { trackEvent } from "@/lib/analytics";
 import { WhatsAppIcon } from "@/components/icons";
 
 const input = "";
@@ -75,7 +77,11 @@ export function AppointmentForm({
   const [state, action, pending] = useActionState<FormState, FormData>(submitForm, {});
   const [renderedAt] = useState(() => Date.now());
   const [age, setAge] = useState("");
-  const errs = state.errors ?? {};
+  const [localErrs, setLocalErrs] = useState<Record<string, string[]>>({});
+  const errs = { ...(state.errors ?? {}), ...localErrs };
+  const [sent, setSent] = useState(false);
+  const [waUrl, setWaUrl] = useState("");
+  const sentHeadRef = useRef<HTMLElement>(null);
   const ageN = parseInt(age, 10);
   const underAge = !isNaN(ageN) && ageN < 18;
   const isAppt = type === "appointment";
@@ -106,8 +112,63 @@ export function AppointmentForm({
     setStep((s) => Math.min(3, s + 1));
   };
 
+  useEffect(() => {
+    if (sent) sentHeadRef.current?.focus();
+  }, [sent]);
+
+  /* Form requests open WhatsApp (app on touch, new tab on desktop).
+     preventDefault keeps the Server Action from running; the action stays
+     as the no-JS fallback and redirects to the same wa.me URL. */
+  const submitWhatsApp = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const raw = Object.fromEntries(new FormData(e.currentTarget).entries()) as Record<string, string>;
+    let url: string;
+    if (isAppt) {
+      const r = validateBooking(raw);
+      if (!r.ok) {
+        if (!r.spam) {
+          setLocalErrs(r.errors ?? {});
+          setSent(false);
+        }
+        return;
+      }
+      url = bookingWhatsappUrl(r.data);
+    } else {
+      const r = validateContact(raw);
+      if (!r.ok) {
+        if (!r.spam) {
+          setLocalErrs(r.errors ?? {});
+          setSent(false);
+        }
+        return;
+      }
+      url = contactWhatsappUrl(r.data);
+    }
+    setLocalErrs({});
+    setWaUrl(url);
+    trackEvent("whatsapp_click", { placement: "booking_form" });
+    trackEvent("generate_lead", { form_type: "booking_whatsapp" });
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+    } else {
+      // "noopener" in windowFeatures makes open() return null and would look
+      // like a blocked popup, so clear the opener ourselves instead.
+      const w = window.open(url, "_blank");
+      if (w) {
+        try {
+          w.opener = null;
+        } catch {
+          /* cross-origin */
+        }
+      } else {
+        window.location.href = url;
+      }
+    }
+    setSent(true);
+  };
+
   return (
-    <form ref={formRef} action={action} className={`form${isAppt ? " steps" : ""}`} data-cur={step} noValidate={false}>
+    <form ref={formRef} action={action} onSubmit={submitWhatsApp} className="form" data-cur={step} noValidate={false}>
       <input type="hidden" name="form_type" value={type} />
       <input type="hidden" name="form_t" value={renderedAt} />
       <input type="hidden" name="source" value={source} />
@@ -132,23 +193,7 @@ export function AppointmentForm({
           </ol>
         </div>
       )}
-      {state.errors && <ErrorSummary errors={errs} />}
-
-      {state.serverError && (
-        <div role="alert" className="callem">
-          <p className="text-[15px] font-semibold text-alert">
-            We could not send your request just now. Your details are still here.
-          </p>
-          <div className="mt-3 flex gap-3">
-            <a href={`tel:${site.phone.tel}`} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-navy px-5 text-[15px] font-semibold text-white no-underline">
-              <Phone className="size-4" /> Call
-            </a>
-            <a href={whatsappLink("my appointment request")} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-wa px-5 text-[15px] font-semibold text-white no-underline">
-              <WhatsAppIcon className="size-4" /> WhatsApp
-            </a>
-          </div>
-        </div>
-      )}
+      {Object.keys(errs).length > 0 && <ErrorSummary errors={errs} />}
 
       {/* step 1: who (doctor cards + reason chips) */}
       {isAppt && (
@@ -347,16 +392,58 @@ export function AppointmentForm({
         {errs.consent && <p className="-mt-3 text-[14px] font-medium text-alert">{errs.consent[0]}</p>}
         {errs.form && <p className="text-[14px] font-medium text-alert">{errs.form[0]}</p>}
 
-        <button
-          type="submit"
-          disabled={pending}
-          className="fsubmit min-h-14 justify-self-start rounded-full bg-[image:var(--grad-brand)] px-8 text-[16px] font-semibold text-white shadow-card disabled:opacity-60"
-        >
-          {pending ? "Sending…" : isAppt ? "Request an appointment" : "Send message"}
-        </button>
-        <p className="t-fine text-ink-2">
-          Please do not include detailed medical information. For urgent symptoms call us or come in.
-        </p>
+        {sent ? (
+          <div className="askcard" role="status" aria-live="polite">
+            <b ref={sentHeadRef} tabIndex={-1} className="text-[18px] font-semibold text-navy outline-none">
+              Your message is ready in WhatsApp
+            </b>
+            <p>{isAppt
+              ? `Press Send in WhatsApp to request your appointment. ${site.shortName}'s team will confirm your time by WhatsApp or phone.`
+              : `Press Send in WhatsApp to send your message. ${site.shortName}'s team will reply by WhatsApp or phone.`}</p>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={waUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center gap-2 rounded-full bg-wa px-5 text-[15px] font-semibold text-white no-underline"
+              >
+                <WhatsAppIcon className="size-4" /> Open WhatsApp again
+              </a>
+              <button
+                type="button"
+                onClick={() => setSent(false)}
+                className="text-[15px] font-semibold text-blue underline"
+              >
+                Edit details
+              </button>
+              <a href={`tel:${site.phone.tel}`} className="text-[15px] font-semibold text-blue underline">
+                No WhatsApp? Call {site.phone.display}
+              </a>
+            </div>
+          </div>
+        ) : (
+          <>
+            <button
+              type="submit"
+              disabled={pending}
+              className="fsubmit inline-flex min-h-14 items-center gap-2 justify-self-start rounded-full bg-[image:var(--grad-brand)] px-8 text-[16px] font-semibold text-white shadow-card disabled:opacity-60"
+            >
+              {pending ? (
+                "Sending…"
+              ) : (
+                <>
+                  <WhatsAppIcon className="size-5" /> Send on WhatsApp
+                </>
+              )}
+            </button>
+            <p className="t-fine text-ink-2">
+              WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.
+            </p>
+            <p className="t-fine text-ink-2">
+              Please do not include detailed medical information. For urgent symptoms call us or come in.
+            </p>
+          </>
+        )}
       </div>
 
       {isAppt && (

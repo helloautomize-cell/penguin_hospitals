@@ -4,18 +4,19 @@ const INDEXABLE = process.env.SITE_INDEXABLE === "true";
 
 const CSP = [
   "default-src 'self'",
-  // Next inline hydration + GA4 + Vercel Speed Insights + Turnstile, all consent-gated in code
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://va.vercel-scripts.com https://challenges.cloudflare.com",
+  // Next inline hydration + GA4 + Vercel Speed Insights, all consent-gated in code
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://va.vercel-scripts.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
   "font-src 'self' data:",
   "media-src 'self'",
-  // Google Maps (click-to-load embed), YouTube-nocookie, Turnstile
-  "frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com https://challenges.cloudflare.com",
-  "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://va.vercel-scripts.com https://vitals.vercel-insights.com https://challenges.cloudflare.com",
+  // Google Maps (click-to-load embed), YouTube-nocookie
+  "frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com",
+  "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://va.vercel-scripts.com https://vitals.vercel-insights.com",
   "object-src 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  // wa.me: no-JS booking submit lands on the prefilled WhatsApp link
+  "form-action 'self' https://wa.me",
   "frame-ancestors 'self'",
 ].join("; ");
 
