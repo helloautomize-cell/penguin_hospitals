@@ -4,8 +4,7 @@
   Reads resources/images/_source/, writes public/images/.
   - Never upscales.
   - Real photos: crop, light brightness/contrast, colour-cast fix only.
-  - AI photos: copied verbatim so C2PA content credentials survive.
-    (Re-encoding a JPEG drops the JUMBF box; keep originals byte-for-byte.)
+  - Concept photos: copied verbatim (no re-encode, so pixels stay byte-for-byte).
   - Logo: transparent padding trimmed.
   - Strips EXIF/GPS from re-encoded outputs; keeps sRGB.
   Run: npm run images
@@ -41,7 +40,7 @@ const jobs = [
     out: "brand/logo-penguin-hospital.png",
     run: (s) => s.trim({ threshold: 10 }).png(),
   },
-  /* ---------------- AI photos (placeholders, keep C2PA -> copy verbatim) ---------------- */
+  /* ---------------- concept photos (copied verbatim) ---------------- */
   { src: "concept-photos/hero-mother-newborn.jpg", out: "hero/hero-mother-newborn.jpg", copy: true },
   { src: "concept-photos/hero-first-look.jpg", out: "hero/hero-first-look.jpg", copy: true },
   { src: "concept-photos/heart-walk.jpg", out: "hero/heart-walk.jpg", copy: true },
@@ -77,7 +76,7 @@ const jobs = [
   { src: "concept-photos/peripheral-artery-disease.jpg", out: "services/peripheral-artery-disease.jpg", copy: true },
   { src: "concept-photos/av-fistula.jpg", out: "services/av-fistula.jpg", copy: true },
   { src: "concept-photos/lung-and-chest-surgery.jpg", out: "services/lung-and-chest-surgery.jpg", copy: true },
-  /* -------- doctor slot fallbacks (DOCTOR-IMAGES.md; AI photos, keep C2PA) -------- */
+  /* -------- doctor slot fallbacks (DOCTOR-IMAGES.md) -------- */
   { src: "concept-photos/step-3-consultation.jpg", out: "doctors/fallbacks/step-3-consultation.jpg", copy: true },
   { src: "concept-photos/pregnancy-care.jpg", out: "doctors/fallbacks/pregnancy-care.jpg", copy: true },
   { src: "concept-photos/heart-check-up.jpg", out: "doctors/fallbacks/heart-check-up.jpg", copy: true },
@@ -190,7 +189,7 @@ async function main() {
     await mkdir(path.dirname(out), { recursive: true });
     if (job.copy) {
       await copyFile(src, out);
-      results.push(`${job.out}  (copied, C2PA preserved)`);
+      results.push(`${job.out}  (copied)`);
       continue;
     }
     const base = sharp(src).rotate(); // honour EXIF orientation before stripping
