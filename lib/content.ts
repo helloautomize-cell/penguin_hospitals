@@ -25,7 +25,8 @@ export type Frontmatter = z.infer<typeof frontmatterSchema>;
 export type PageDoc = Frontmatter & { body: string; file: string };
 
 function parse(file: string, dir: string): PageDoc {
-  const raw = readFileSync(path.join(dir, file), "utf8");
+  // normalize CRLF so Windows checkouts (core.autocrlf) parse the same as LF
+  const raw = readFileSync(path.join(dir, file), "utf8").replace(/\r\n/g, "\n");
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) throw new Error(`No frontmatter in ${file}`);
   const yaml: Record<string, unknown> = {};
