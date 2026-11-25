@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getPage, templateFor } from "@/lib/content";
+import { allPages, getPage, templateFor } from "@/lib/content";
 import { allPageSlugs } from "@/lib/nav";
 import {
   PageTemplate,
@@ -23,7 +23,8 @@ import { VisitPage } from "@/components/pages/VisitPage";
 const PROD = process.env.VERCEL_ENV === "production" || process.env.NODE_ENV === "production";
 
 export function generateStaticParams() {
-  return allPageSlugs.filter((p) => !["/", "/health-library/", "/pregnancy-week-by-week/"].includes(p)).map((p) => ({ slug: p.split("/").filter(Boolean) }));
+  const answers = allPages().filter((p) => p.url.startsWith("/answers/") && p.url !== "/answers/").map((p) => p.url);
+  return [...allPageSlugs.filter((p) => !["/", "/health-library/", "/pregnancy-week-by-week/"].includes(p)), ...answers].map((p) => ({ slug: p.split("/").filter(Boolean) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {

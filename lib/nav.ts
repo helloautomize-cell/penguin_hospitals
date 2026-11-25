@@ -70,6 +70,7 @@ export const headerMenu: (NavLink & { mega?: "women" | "heart" })[] = [
   { label: "Women and pregnancy", href: "/obstetrics-gynaecology/", mega: "women" },
   { label: "Heart and vessels", href: "/heart-and-vascular-surgery/", mega: "heart" },
   { label: "Doctors", href: "/doctors/" },
+  { label: "Answers", href: "/answers/" },
   { label: "About", href: "/about/" },
   { label: "Plan your visit", href: "/plan-your-visit/" },
 ];
@@ -77,6 +78,7 @@ export const headerMenu: (NavLink & { mega?: "women" | "heart" })[] = [
 /** Mobile sheet solo links (approved preview). */
 export const sheetSoloLinks: NavLink[] = [
   { label: "Doctors", href: "/doctors/" },
+  { label: "Patient answers", href: "/answers/" },
   { label: "Health library", href: "/health-library/" },
   { label: "About", href: "/about/" },
   { label: "Plan your visit", href: "/plan-your-visit/" },
@@ -116,6 +118,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Book a visit", href: "/book/" },
       { label: "Emergency", href: "/emergency/" },
       { label: "About us", href: "/about/" },
+      { label: "Patient answers", href: "/answers/" },
       { label: "Questions and answers", href: "/faqs/" },
       { label: "Health library", href: "/health-library/" },
       { label: "Privacy policy", href: "/privacy-policy/" },
