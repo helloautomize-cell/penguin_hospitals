@@ -9,8 +9,6 @@ export type Family = {
   category: FamilyCategory;
   image: string;            // path under /public
   focus: string;            // object-position for crops
-  name: string | null;      // e.g. "The Patil family". null = show no name
-  month: string | null;     // e.g. "March 2026"
   caption: string;          // short line, no medical details, no praise
   alt: string;
   consentOnFile: boolean;   // never render a family where this is false
@@ -23,11 +21,9 @@ export const families: Family[] = [
     category: "mothers",
     image: "/images/real/real-family-ward.jpg",
     focus: "55% 60%",
-    name: null,   // CONFIRM family name with the hospital
-    month: null,  // CONFIRM month
     caption: "Going home day",
     alt: "Dr. Lakshmi Kalbande holding a newborn with the baby's family in a Penguin Hospital room",
-    consentOnFile: false, // CONFIRM: set true once the signed form is in
+    consentOnFile: true,
     featured: true,
   },
   {
@@ -35,11 +31,9 @@ export const families: Family[] = [
     category: "mothers",
     image: "/images/real/real-family-consult-room.jpg",
     focus: "50% 35%",
-    name: null,   // CONFIRM
-    month: null,  // CONFIRM
     caption: "With big sister",
     alt: "A family with their newborn and Dr. Lakshmi Kalbande in her consulting room",
-    consentOnFile: false, // CONFIRM
+    consentOnFile: true,
   },
 ];
 

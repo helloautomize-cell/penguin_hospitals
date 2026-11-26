@@ -281,8 +281,7 @@ export default function PenguinFamilies() {
             </div>
             <p className="note">
               <Ico d={PATHS.shield} />
-              Every photo is shared with the family&apos;s written permission. Family name and month
-              only.
+              Every photo is shared with the family&apos;s written permission.
             </p>
           </div>
           <div
@@ -463,10 +462,6 @@ export default function PenguinFamilies() {
             {cards.map((c, i) => {
               if (c.kind === "fam") {
                 const f = c.f;
-                const title = f.name ?? f.caption;
-                const sub = f.name
-                  ? [f.caption, f.month].filter(Boolean).join(" · ")
-                  : (f.month ?? "");
                 return (
                   <button
                     key={f.id}
@@ -474,8 +469,7 @@ export default function PenguinFamilies() {
                     className={`wcard famc${c.big ? " big" : ""}${c.area ? " " + c.area : ""} rv`}
                     data-cat={f.category}
                     data-full={f.image}
-                    data-t={title}
-                    data-s={sub}
+                    data-t={f.caption}
                   >
                     <span className="chipr">Real photo</span>
                     <Image
@@ -486,8 +480,7 @@ export default function PenguinFamilies() {
                       style={{ objectFit: "cover", objectPosition: f.focus }}
                     />
                     <span className="fmeta">
-                      <b>{title}</b>
-                      {sub ? <span>{sub}</span> : null}
+                      <b>{f.caption}</b>
                     </span>
                   </button>
                 );
@@ -552,7 +545,6 @@ export default function PenguinFamilies() {
           <img id="fam-lb-img" alt="" />
           <figcaption>
             <b id="fam-lb-t" />
-            <span id="fam-lb-s" />
           </figcaption>
         </figure>
         <button className="x" id="fam-lb-x" type="button" aria-label="Close">
@@ -648,9 +640,9 @@ export default function PenguinFamilies() {
             <div className="promise">
               <Ico d={PATHS.shield} />
               <p>
-                <b>Our promise.</b> We show only your family name (or no name) and the month. No
-                medical details, no reviews, no treatment results. You can ask us to remove your
-                photo at any time.
+                <b>Our promise.</b> We show only a short caption — no names, no medical details,
+                no reviews, no treatment results. You can ask us to remove your photo at any
+                time.
               </p>
             </div>
           </div>
@@ -674,10 +666,9 @@ export default function PenguinFamilies() {
             <div className="pstep">
               <span className="n">3</span>
               <div>
-                <b>Tell us the names to show</b>
+                <b>Tell us the caption to show</b>
                 <span>
-                  Your family name and the month, like &ldquo;The Patil family, March 2026&rdquo;.
-                  Or no names at all.
+                  A short line like &ldquo;Going home day&rdquo;. We never show names.
                 </span>
               </div>
             </div>
