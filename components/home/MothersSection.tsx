@@ -13,6 +13,7 @@ import {
   useRef,
   useState,
 } from "react";
+import Link from "next/link";
 import { fruitForWeek } from "@/lib/pregnancy-weeks";
 import { FruitSvg } from "@/components/fruits";
 import { lmpCalc, type LmpState } from "@/app/actions";
@@ -464,6 +465,9 @@ export function MothersSection() {
               ))}
             </div>
           </div>
+          <p className="famlink">
+            <Link href="/penguin-families/">Meet our Penguin families →</Link>
+          </p>
         </div>
       </div>
     </section>
