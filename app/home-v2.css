@@ -445,3 +445,8 @@
   .home .hm .itx{display:none}
   .home .hm .it{display:grid;min-height:56px}
 }
+
+/* Penguin families link under the milestone timeline */
+.home .mo .famlink{margin:22px 0 0;text-align:center}
+.home .mo .famlink a{font:600 15px var(--sans);color:var(--blue);text-decoration:none}
+.home .mo .famlink a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}

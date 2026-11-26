@@ -131,6 +131,12 @@ const jobs = [
   { src: "real-photos/real-pharmacy.jpg", out: "real/real-pharmacy.jpg", run: (s) => s.jpeg(JPEG) },
   { src: "real-photos/real-reception.jpg", out: "real/real-reception.jpg", run: (s) => s.jpeg(JPEG) },
   { src: "real-photos/real-ultrasound.jpg", out: "real/real-ultrasound.jpg", run: (s) => s.jpeg(JPEG) },
+  /* -------- penguin-families drop: no retouch, EXIF/GPS strip only -------- */
+  { src: "real-photos/real-family-ward.jpg", out: "real/real-family-ward.jpg", run: (s) => s.jpeg(JPEG) },
+  { src: "real-photos/real-family-consult-room.jpg", out: "real/real-family-consult-room.jpg", run: (s) => s.jpeg(JPEG) },
+  { src: "real-photos/real-doctors-together.jpg", out: "real/real-doctors-together.jpg", run: (s) => s.jpeg(JPEG) },
+  { src: "real-photos/real-scan-early-pregnancy.jpg", out: "real/real-scan-early-pregnancy.jpg", run: (s) => s.jpeg(JPEG) },
+  { src: "real-photos/real-scan-3d-baby-hello.jpg", out: "real/real-scan-3d-baby-hello.jpg", run: (s) => s.jpeg(JPEG) },
 ];
 
 const alt = {
@@ -179,6 +185,11 @@ const alt = {
   "real/real-pharmacy.jpg": "Penguin Pharmacy counter and waiting seats",
   "real/real-reception.jpg": "The Penguin Hospital reception desk with the hospital logo",
   "real/real-ultrasound.jpg": "The ultrasound room next to the consultation room",
+  "real/real-family-ward.jpg": "Dr. Lakshmi Kalbande holding a newborn with the baby's family in a Penguin Hospital room",
+  "real/real-family-consult-room.jpg": "A family with their newborn and Dr. Lakshmi Kalbande in her consulting room",
+  "real/real-doctors-together.jpg": "Dr. Ashish Baviskar and Dr. Lakshmi Kalbande celebrating Doctor's Day in her consulting room",
+  "real/real-scan-early-pregnancy.jpg": "3D ultrasound of an early pregnancy showing the fetus and yolk sac",
+  "real/real-scan-3d-baby-hello.jpg": "3D ultrasound of a baby's face with the word Hello",
 };
 
 async function main() {

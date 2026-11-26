@@ -8,7 +8,7 @@ const SKIP = new Set(["/blog-post-title", "/thank-you/"]);
 export default function sitemap(): MetadataRoute.Sitemap {
   const docs = new Map(allPages().map((p) => [p.url, p]));
   const answers = allPages().filter((p) => p.url.startsWith("/answers/")).map((p) => p.url);
-  const urls = new Set<string>([...allPageSlugs, "/answers/", ...answers, ...allPosts().map((p) => p.url)]);
+  const urls = new Set<string>([...allPageSlugs, "/answers/", "/penguin-families/", ...answers, ...allPosts().map((p) => p.url)]);
   return [...urls]
     .filter((u) => u.startsWith("/") && !SKIP.has(u) && !docs.get(u)?.hidden)
     .map((u) => ({

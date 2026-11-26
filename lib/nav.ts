@@ -72,6 +72,7 @@ export const headerMenu: (NavLink & { mega?: "women" | "heart" })[] = [
   { label: "Doctors", href: "/doctors/" },
   { label: "Answers", href: "/answers/" },
   { label: "About", href: "/about/" },
+  { label: "Penguin Families", href: "/penguin-families/" },
   { label: "Plan your visit", href: "/plan-your-visit/" },
 ];
 
@@ -81,6 +82,7 @@ export const sheetSoloLinks: NavLink[] = [
   { label: "Patient answers", href: "/answers/" },
   { label: "Health library", href: "/health-library/" },
   { label: "About", href: "/about/" },
+  { label: "Penguin families", href: "/penguin-families/" },
   { label: "Plan your visit", href: "/plan-your-visit/" },
 ];
 
@@ -118,6 +120,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Book a visit", href: "/book/" },
       { label: "Emergency", href: "/emergency/" },
       { label: "About us", href: "/about/" },
+      { label: "Penguin families", href: "/penguin-families/" },
       { label: "Patient answers", href: "/answers/" },
       { label: "Questions and answers", href: "/faqs/" },
       { label: "Health library", href: "/health-library/" },
@@ -192,4 +195,4 @@ export const allPageSlugs: string[] = [
 ];
 
 /** Routes whose hero sits on --night: header starts glass-on-dark there. */
-export const darkHeroRoutes = new Set(["/", "/obstetrics-gynaecology/", "/heart-and-vascular-surgery/"]);
+export const darkHeroRoutes = new Set(["/", "/obstetrics-gynaecology/", "/heart-and-vascular-surgery/", "/penguin-families/"]);

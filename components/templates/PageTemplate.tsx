@@ -373,6 +373,9 @@ function Prose({ blocks }: { blocks: Block[] }) {
 
 /* ================= templates ================= */
 
+/** Delivery-path pages that get the "See families" line before the CTA band. */
+const FAMILIES_LINK = new Set(["/postnatal-care/", "/normal-delivery/"]);
+
 /** Service page (.chero + .art/.toc/.prose + .faqg + related + .cta). */
 export function PageTemplate({ doc }: { doc: PageDoc }) {
   const { intro, blocks, faqs, h1 } = renderBlocks(doc.body);
@@ -419,6 +422,15 @@ export function PageTemplate({ doc }: { doc: PageDoc }) {
       {isPreg ? null : null}
       {doc.related ? <RelatedCards related={doc.related} doc={doc} /> : null}
       <Reviewer doc={doc} />
+      {FAMILIES_LINK.has(doc.url) ? (
+        <div className="wrap">
+          <p className="famx">
+            <Link href="/penguin-families/">
+              See families who went home from Penguin Hospital →
+            </Link>
+          </p>
+        </div>
+      ) : null}
       <CtaBand />
     </article>
   );
