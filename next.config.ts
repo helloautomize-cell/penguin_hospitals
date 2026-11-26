@@ -21,7 +21,10 @@ const CSP = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
-  experimental: { optimizePackageImports: ["lucide-react", "@radix-ui/react-navigation-menu", "@radix-ui/react-accordion"] },
+  experimental: {
+    agentUpgrade: "security",
+    optimizePackageImports: ["lucide-react", "@radix-ui/react-navigation-menu", "@radix-ui/react-accordion"],
+  },
   trailingSlash: true,
   poweredByHeader: false,
   devIndicators: false,
