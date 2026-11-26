@@ -147,7 +147,6 @@ export function FamiliesFx() {
       if (lb) {
         const img = lb.querySelector<HTMLImageElement>("#fam-lb-img")!;
         const t = lb.querySelector<HTMLElement>("#fam-lb-t")!;
-        const s = lb.querySelector<HTMLElement>("#fam-lb-s")!;
         const openers = Array.from(grid.querySelectorAll<HTMLElement>(".wcard.famc"));
         const onOpen = (e: Event) => {
           const c = e.currentTarget as HTMLElement;
@@ -155,7 +154,6 @@ export function FamiliesFx() {
           img.src = c.dataset.full!;
           img.alt = cardImg?.alt ?? "";
           t.textContent = c.dataset.t ?? "";
-          s.textContent = c.dataset.s ?? "";
           if (lb.showModal) lb.showModal();
         };
         openers.forEach((c) => c.addEventListener("click", onOpen));
