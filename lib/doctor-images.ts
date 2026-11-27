@@ -1,4 +1,4 @@
-// Doctor image slots (resources/docs/DOCTOR-IMAGES.md). Pure data: safe for
+// Doctor image slots. Pure data: safe for
 // client bundles. Resolution against public/images/doctors/ lives in
 // lib/doctor-images.server.ts (node fs). When the real photos arrive they are
 // dropped into public/images/doctors/ under `file` and every slot switches
