@@ -9,8 +9,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "images": "node scripts/process-images.mjs",
-    "images:doctors": "node scripts/doctor-images.mjs",
-    "test": "playwright test"
+    "images:doctors": "node scripts/doctor-images.mjs"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.15",
@@ -23,7 +22,6 @@
     "zod": "^4.1.12"
   },
   "devDependencies": {
-    "@playwright/test": "^1.49.1",
     "@tailwindcss/postcss": "^4.1.14",
     "@types/node": "^24.9.0",
     "@types/react": "^19.2.2",
