@@ -36,7 +36,7 @@ export default function ReviewsPage() {
   const lakshmi = !allowed("lakshmiProfileRating") ? "hide" : needsConfirm("lakshmiProfileRating") ? "confirm" : "show";
 
   return (
-    <div className="rvw">
+    <div className="rvw rvw-page">
       <ReviewsRoot reviews={reviews} tags={data.tags}>
         <section className="rw-chorus rw-night rw-band" id="rw-voices" aria-labelledby="rw-ch-h">
           <div className="wrap">

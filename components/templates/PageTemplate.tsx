@@ -12,6 +12,7 @@ import { EmergencyCallout, ReviewerBox, CtaBand, PcpndtLine, DocBand } from "@/c
 import { BigDocCard, DoctorCard } from "@/components/DoctorCard";
 import { StepTracker } from "@/components/StepTracker";
 import { doctors } from "@/lib/doctors";
+import { DoctorReviews } from "@/components/reviews/DoctorReviews";
 import { DoctorImg, DoctorFigure, FallbackFlag } from "@/components/DoctorImage";
 import { site } from "@/lib/site-config";
 import { doctorFor } from "@/lib/booking-context";
@@ -604,6 +605,7 @@ export function DoctorTemplate({ doc }: { doc: PageDoc }) {
           </div>
         </div>
       </section>
+      <DoctorReviews who={d.slug} />
       <FaqSection faqs={faqs} />
       <CtaBand title={`Book with ${d.name} ${d.nameSoft}.`} />
     </article>

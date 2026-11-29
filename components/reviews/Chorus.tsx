@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { DOC_META, fmtDate, type ChorusBar } from "@/lib/reviews/shared";
 import { RichText, Stars } from "./ui";
@@ -13,7 +13,18 @@ import { useReviews } from "./ReviewsRoot";
  * wave is on screen. Canvas, redrawn on resize. Reduced-motion: no grow-in,
  * no auto-read.
  */
-export function Chorus({ bars, low, total }: { bars: ChorusBar[]; low: number; total: number }) {
+export function Chorus({
+  bars,
+  low,
+  total,
+  readHref,
+}: {
+  bars: ChorusBar[];
+  low: number;
+  total: number;
+  /** When set (home page), "Read in full" links here instead of opening the sheet. */
+  readHref?: string;
+}) {
   const { byId, open } = useReviews();
   const cv = useRef<HTMLCanvasElement>(null);
   const grow = useRef(1);
@@ -171,6 +182,16 @@ export function Chorus({ bars, low, total }: { bars: ChorusBar[]; low: number; t
     setSel(Math.max(0, Math.min(bars.length - 1, Math.floor(((clientX - r.left) / r.width) * bars.length))));
   };
 
+  /* year labels need more room on a phone-width wave */
+  const narrow = useSyncExternalStore(
+    (cb) => {
+      const m = matchMedia("(max-width: 640px)");
+      m.addEventListener("change", cb);
+      return () => m.removeEventListener("change", cb);
+    },
+    () => matchMedia("(max-width: 640px)").matches,
+    () => false,
+  );
   const axis = useMemo(() => {
     const out: { x: number; label: string }[] = [];
     let last = "";
@@ -180,11 +201,11 @@ export function Chorus({ bars, low, total }: { bars: ChorusBar[]; low: number; t
       last = y;
       const x = (i / bars.length) * 100;
       const prev = out[out.length - 1];
-      if (prev && x - prev.x < 6) prev.label += `–${y.slice(2)}`;
+      if (prev && x - prev.x < (narrow ? 18 : 6)) prev.label = `${prev.label.slice(0, 4)}–${y.slice(2)}`;
       else out.push({ x, label: y });
     });
     return out;
-  }, [bars]);
+  }, [bars, narrow]);
 
   const b = bars[sel];
   const d = DOC_META[b[1]];
@@ -263,11 +284,16 @@ export function Chorus({ bars, low, total }: { bars: ChorusBar[]; low: number; t
             {auto ? <Pause className="rw-ico" aria-hidden="true" /> : <Play className="rw-ico" aria-hidden="true" />}
             {auto ? "Pause" : "Auto-read"}
           </button>
-          {r && (
-            <button className="rw-btn rw-btn-coral" onClick={() => open(r.id)}>
-              Read in full <ArrowRight className="rw-ico" aria-hidden="true" />
-            </button>
-          )}
+          {r &&
+            (readHref ? (
+              <a className="rw-btn rw-btn-coral" href={readHref}>
+                Read every review <ArrowRight className="rw-ico" aria-hidden="true" />
+              </a>
+            ) : (
+              <button className="rw-btn rw-btn-coral" onClick={() => open(r.id)}>
+                Read in full <ArrowRight className="rw-ico" aria-hidden="true" />
+              </button>
+            ))}
         </div>
       </div>
       <div className="rw-legend">

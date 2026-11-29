@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import { Star } from "lucide-react";
+import type { Review } from "@/lib/reviews/shared";
 
 /** Five stars, gold for the rating, grey for the rest. */
 export function Stars({ n }: { n: number }) {
@@ -119,5 +120,26 @@ export function Confirm({ show, children }: { show?: boolean; children: ReactNod
     <p className="rw-confirm-note">
       <span className="rw-confirm">Confirm</span> {children}
     </p>
+  );
+}
+
+/** A window of a review around the first match of `re`, with the match marked. */
+export function Snippet({ r, re }: { r: Review; re: RegExp }) {
+  const src = r.lang && r.lang !== "en" && r.en ? r.en : r.t;
+  const t = src.replace(/\s+/g, " ");
+  const m = t.match(re);
+  if (!m || m.index === undefined) return <RichText text={t.slice(0, 140)} breaks={false} />;
+  const i = m.index;
+  const a = Math.max(0, t.lastIndexOf(" ", Math.max(0, i - 80)));
+  const endSpace = t.indexOf(" ", i + m[0].length + 90);
+  const b = endSpace < 0 ? t.length : endSpace + 1;
+  return (
+    <>
+      {a > 0 && "…"}
+      <RichText text={t.slice(a, i).trimStart()} breaks={false} />
+      <mark>{m[0]}</mark>
+      <RichText text={t.slice(i + m[0].length, b)} breaks={false} />
+      {b < t.length && "…"}
+    </>
   );
 }
