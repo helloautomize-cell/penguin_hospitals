@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { allPages, allPosts } from "@/lib/content";
 import { allPageSlugs } from "@/lib/nav";
+import { SIGNOFF } from "@/lib/reviews/signoff";
 
 const ORIGIN = "https://penguinhospitals.com";
 const SKIP = new Set(["/blog-post-title", "/thank-you/"]);
@@ -8,7 +9,7 @@ const SKIP = new Set(["/blog-post-title", "/thank-you/"]);
 export default function sitemap(): MetadataRoute.Sitemap {
   const docs = new Map(allPages().map((p) => [p.url, p]));
   const answers = allPages().filter((p) => p.url.startsWith("/answers/")).map((p) => p.url);
-  const urls = new Set<string>([...allPageSlugs, "/answers/", "/penguin-families/", ...answers, ...allPosts().map((p) => p.url)]);
+  const urls = new Set<string>([...allPageSlugs, "/answers/", "/penguin-families/", ...(SIGNOFF.publishReviews ? ["/reviews/"] : []), ...answers, ...allPosts().map((p) => p.url)]);
   return [...urls]
     .filter((u) => u.startsWith("/") && !SKIP.has(u) && !docs.get(u)?.hidden)
     .map((u) => ({
