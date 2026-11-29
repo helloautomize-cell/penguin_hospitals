@@ -16,7 +16,7 @@ import {
   type Theme,
   type Video,
 } from "@/lib/reviews/shared";
-import { Confirm, RichText, Stars } from "./ui";
+import { Confirm, RichText, Snippet, Stars } from "./ui";
 import { useReviews } from "./ReviewsRoot";
 import { VideoPoster } from "./VideoPoster";
 
@@ -26,25 +26,6 @@ type Counts = Record<"lakshmi" | "ashish" | "hospital", { all: number; starsOnly
 const fullText = (r: Review) => r.t + (r.en ? ` ${r.en}` : "");
 const byFeaturedThenNew = (x: Review, y: Review) => (y.f ? 1 : 0) - (x.f ? 1 : 0) || y.dt.localeCompare(x.dt);
 
-function Snippet({ r, re }: { r: Review; re: RegExp }) {
-  const src = r.lang && r.lang !== "en" && r.en ? r.en : r.t;
-  const t = src.replace(/\s+/g, " ");
-  const m = t.match(re);
-  if (!m || m.index === undefined) return <RichText text={t.slice(0, 140)} breaks={false} />;
-  const i = m.index;
-  const a = Math.max(0, t.lastIndexOf(" ", Math.max(0, i - 80)));
-  const endSpace = t.indexOf(" ", i + m[0].length + 90);
-  const b = endSpace < 0 ? t.length : endSpace + 1;
-  return (
-    <>
-      {a > 0 && "…"}
-      <RichText text={t.slice(a, i).trimStart()} breaks={false} />
-      <mark>{m[0]}</mark>
-      <RichText text={t.slice(i + m[0].length, b)} breaks={false} />
-      {b < t.length && "…"}
-    </>
-  );
-}
 
 export function DoctorVoices({
   reviews,
@@ -72,9 +53,13 @@ export function DoctorVoices({
   const T = tags[d.key] ?? {};
 
   /* hash: #ashish / #lakshmi */
+  /* /reviews/#lakshmi or #ashish (linked from the doctor pages) opens that doctor */
   useEffect(() => {
     const id = requestAnimationFrame(() => {
-      if (location.hash.slice(1) === "ashish") setDoc("a");
+      const h = location.hash.slice(1);
+      if (h !== "ashish" && h !== "lakshmi") return;
+      if (h === "ashish") setDoc("a");
+      requestAnimationFrame(() => document.getElementById("rw-doctors")?.scrollIntoView());
     });
     return () => cancelAnimationFrame(id);
   }, []);
