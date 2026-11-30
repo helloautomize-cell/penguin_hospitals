@@ -8,6 +8,7 @@ import { HeartMap } from "@/components/home/HeartMap";
 import { SurgeonStrip } from "@/components/home/SurgeonStrip";
 import { Visit } from "@/components/home/Visit";
 import { CloseBand } from "@/components/home/CloseBand";
+import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { DoctorCard } from "@/components/DoctorCard";
 import { DoctorFigure } from "@/components/DoctorImage";
 import { ChatFaq } from "@/components/ChatFaq";
@@ -129,6 +130,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <HomeReviews />
 
       <Visit />
 

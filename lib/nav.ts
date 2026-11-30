@@ -6,6 +6,11 @@
   /pap-smear-colposcopy/, /medical-termination-of-pregnancy/.
 */
 
+import { SIGNOFF } from "./reviews/signoff";
+
+/** /reviews/ is linked only once the doctors approve publishing reviews. */
+const reviewsLink: NavLink[] = SIGNOFF.publishReviews ? [{ label: "Patient reviews", href: "/reviews/" }] : [];
+
 export type NavLink = { label: string; href: string };
 export type NavGroup = { label: string; links: NavLink[] };
 
@@ -83,6 +88,7 @@ export const sheetSoloLinks: NavLink[] = [
   { label: "Health library", href: "/health-library/" },
   { label: "About", href: "/about/" },
   { label: "Penguin families", href: "/penguin-families/" },
+  ...reviewsLink,
   { label: "Plan your visit", href: "/plan-your-visit/" },
 ];
 
@@ -121,6 +127,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Emergency", href: "/emergency/" },
       { label: "About us", href: "/about/" },
       { label: "Penguin families", href: "/penguin-families/" },
+      ...reviewsLink,
       { label: "Patient answers", href: "/answers/" },
       { label: "Questions and answers", href: "/faqs/" },
       { label: "Health library", href: "/health-library/" },
@@ -195,4 +202,4 @@ export const allPageSlugs: string[] = [
 ];
 
 /** Routes whose hero sits on --night: header starts glass-on-dark there. */
-export const darkHeroRoutes = new Set(["/", "/obstetrics-gynaecology/", "/heart-and-vascular-surgery/", "/penguin-families/"]);
+export const darkHeroRoutes = new Set(["/", "/obstetrics-gynaecology/", "/heart-and-vascular-surgery/", "/penguin-families/", "/reviews/"]);
