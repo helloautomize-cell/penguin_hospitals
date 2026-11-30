@@ -1,6 +1,5 @@
 /*
-  Navigation model, from resources/docs/site-plan.md section 8 and
-  design-development-plan.md section 3.
+  Navigation model.
   Pages marked hidden: true in content NEVER appear here:
   /newborn-care/, /lab-and-scans/, /nutrition-and-physiotherapy/,
   /pap-smear-colposcopy/, /medical-termination-of-pregnancy/.
@@ -147,8 +146,7 @@ export const legalLinks: NavLink[] = [
 ];
 
 /**
- * Every public route. Used by placeholder catch-all routes.
- * Hidden pages are deliberately absent.
+ * Every public route. Hidden pages are deliberately absent.
  */
 export const allPageSlugs: string[] = [
   "/",

@@ -1,5 +1,5 @@
 // npm run images:doctors
-// Reports every doctor image slot (resources/docs/DOCTOR-IMAGES.md): whether
+// Reports every doctor image slot: whether
 // the file exists in public/images/doctors/, its pixel size, and whether its
 // aspect ratio matches the slot (mismatch over 3% is flagged).
 import { existsSync, statSync } from "node:fs";

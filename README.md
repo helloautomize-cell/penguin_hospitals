@@ -10,8 +10,6 @@ Pimpri-Chinchwad. Next.js App Router, static-first, deployed on Vercel.
 | `npm run dev` | Local dev server |
 | `npm run build` / `npm start` | Production build / serve |
 | `npm run lint` | ESLint |
-| `npm test` | Playwright |
-| `node scripts/link-crawl.mjs` | Crawl for broken links (set `BASE`) |
 | `node scripts/indexnow.mjs` | IndexNow ping (launch only) |
 
 ## Layout

@@ -1,4 +1,4 @@
-// Weeks 4 to 40. General and true, matching 02a-women-pregnancy.md guidance.
+// Weeks 4 to 40. General and true.
 // [size, at Penguin Hospital, you might feel]. Gap weeks fall back to the
 // nearest earlier entry so every week 4..40 has an answer.
 const W: [number, string, string, string][] = [

@@ -54,4 +54,4 @@ Only these files may be used on the site. Process them with `scripts/process-ima
 | doctors-reference-only | dr-*-desk.png | 600 x 401 | NEVER on the site (patient photo collage behind the doctors). Reference for who is who only | Placeholder portrait + CONFIRM chip until the shoot |
 | reference-screens | gbp-hours-screenshot.png, old-site-facilities-section-screenshot.jpg | | Background only (hours as listed on Google, old site) | Not for the site |
 
-The hero photos are 1672 px wide. They are fine for 1x screens; the client will supply 2x versions later. Every image not listed here (H1 heart hub, C1, C4, S4 use the real photos or the shoot; doctor portraits) is still to come. Service badges are drawn in code, not images. For anything still missing: use a tinted placeholder showing the image code in development and list it in `public/images/_todo.md`.
+The hero photos are 1672 px wide. They are fine for 1x screens; the client will supply 2x versions later. Every image not listed here (H1 heart hub, C1, C4, S4 use the real photos or the shoot; doctor portraits) is still to come. Service badges are drawn in code, not images.

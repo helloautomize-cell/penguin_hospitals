@@ -1,4 +1,4 @@
-// Shared doctor data. Facts come from resources/content/01-core.md.
+// Shared doctor data.
 // `confirm` fields render a ConfirmChip in dev and preview.
 
 export type Doctor = {
@@ -34,7 +34,7 @@ export const doctors: Doctor[] = [
       { label: "Fellowship", value: "Gynaecological and Obstetric Ultrasound, FOGSI recognised" },
       { label: "Registration", value: "2013/04/1086", confirm: "council" },
       { label: "Memberships", value: "Indian Menopause Society · IOTA group" },
-      { label: "Languages", value: "", confirm: "languages" },
+      { label: "Languages", value: "English, Hindi, Marathi" },
     ],
     principles: [
       "Every high-risk pregnancy gets its own plan",
@@ -56,8 +56,8 @@ export const doctors: Doctor[] = [
     facts: [
       { label: "Qualifications", value: "MBBS, MS (General Surgery), MCh (CTVS)" },
       { label: "Experience", value: "More than 15 years, in hospitals across India" },
-      { label: "Registration", value: "", confirm: "registration number" },
-      { label: "Languages", value: "", confirm: "languages" },
+      { label: "Registration", value: "Maharashtra Medical Council · 2007/05/1665" },
+      { label: "Languages", value: "English, Hindi, Marathi" },
     ],
     principles: [
       "Tests and a clear explanation before any decision",
