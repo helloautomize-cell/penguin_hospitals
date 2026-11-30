@@ -25,7 +25,9 @@ export function clinicNode() {
     "@type": ["Hospital", "MedicalClinic"],
     "@id": IDS.clinic,
     name: site.name,
+    legalName: "Penguin Hospitals",
     alternateName: site.shortName,
+    foundingDate: "2024",
     url: `${ORIGIN}/`,
     logo: `${ORIGIN}/icon.png`,
     image: `${ORIGIN}/images/real/real-facade.jpg`,
@@ -61,10 +63,15 @@ export function clinicNode() {
       telephone: site.phone.tel,
       contactType: "appointments",
       areaServed: site.areasServed,
-      availableLanguage: ["en-IN", "hi", "mr"],
+      availableLanguage: ["en-IN", "hi", "mr", "te"],
     },
     medicalSpecialty: ["Obstetric", "Gynecologic", "Cardiovascular", "Surgical"],
-    department: { "@type": "MedicalClinic", name: "In-house pharmacy", parentOrganization: { "@id": IDS.clinic } },
+    department: {
+      "@type": "MedicalClinic",
+      name: "In-house pharmacy",
+      openingHours: "Mo-Su 00:00-23:59",
+      parentOrganization: { "@id": IDS.clinic },
+    },
     areaServed: [
       ...site.areasServed.map((n) => ({ "@type": "Place", name: n })),
       {
@@ -108,14 +115,21 @@ export function physicianNode(d: Doctor) {
     hasCredential: lakshmi
       ? [
           { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MBBS" },
+          { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "DGO" },
           { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "DNB Obstetrics and Gynaecology" },
+          { "@type": "EducationalOccupationalCredential", credentialCategory: "credential", name: "MRCOG" },
+          { "@type": "EducationalOccupationalCredential", credentialCategory: "license", name: "Maharashtra Medical Council registration MMC-2013/04/1086, registered 2013" },
           { "@type": "EducationalOccupationalCredential", credentialCategory: "certificate", name: "Ultrasound fellowship" },
         ]
       : [
           { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MBBS" },
           { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MS General Surgery" },
           { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MCh CTVS" },
+          { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "DNB CTh" },
+          { "@type": "EducationalOccupationalCredential", credentialCategory: "credential", name: "MNAMS CTh" },
+          { "@type": "EducationalOccupationalCredential", credentialCategory: "license", name: "Maharashtra Medical Council registration 2007/05/1665, registered 2007" },
         ],
+    knowsLanguage: lakshmi ? ["en-IN", "hi", "te", "mr"] : ["en-IN", "hi", "mr"],
     memberOf: lakshmi ? [{ "@type": "Organization", name: "Indian Menopause Society" }, { "@type": "Organization", name: "IOTA group" }] : undefined,
     knowsAbout: lakshmi
       ? ["Pregnancy care", "High-risk pregnancy", "Caesarean delivery", "Laparoscopic surgery", "Menopause care", "PCOS"]

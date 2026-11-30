@@ -1,6 +1,7 @@
 ---
 title: Medical disclaimer | Penguin Hospital
 url: /medical-disclaimer/
+lastReviewed: 2026-11-20
 ---
 
 <!-- Medical disclaimer -->

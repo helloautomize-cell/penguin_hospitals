@@ -1,6 +1,7 @@
 ---
 title: Penguin Hospital, Chinchwad | Pregnancy, women's health and heart surgery
 url: /
+lastReviewed: 2026-11-20
 description: Dr. Lakshmi's Penguin Hospital in Chinchwad Gaon, PCMC. Pregnancy and delivery, gynaecology and laparoscopy, and heart and vascular surgery.
 ---
 
@@ -47,8 +48,8 @@ Beyond the heart: Varicose veins · Leg artery disease · AV fistula for dialysi
 ### Meet your doctors
 H2: Two names on the door. The same two in the room.
 Lede: You see your specialist yourself, from the first visit to the follow-up.
-- **Dr. Lakshmi Vijay Kalbande.** Obstetrician and gynaecologist, laparoscopic surgeon, founder. MBBS, DNB (Obstetrics and Gynaecology), Fellowship in Gynaecological and Obstetric Ultrasound. Margin note: *Our founder.* Three principles: Every high-risk pregnancy gets its own plan. Normal and painless birth discussed first, when safe. Keyhole surgery only when it is the right step. [Book with Dr. Lakshmi]
-- **Dr. Ashish A. Baviskar.** Cardiothoracic and vascular surgeon. MBBS, MS (General Surgery), MCh (CTVS). More than 15 years of surgical practice in hospitals across India. Margin note: *does keyhole heart surgery.* Three principles: Tests and a clear explanation before any decision. Keyhole surgery offered when it suits you. Your family is part of every conversation. [Book with Dr. Ashish]
+- **Dr. Lakshmi Vijay Kalbande.** Obstetrician and gynaecologist, laparoscopic surgeon, founder. MBBS, DGO, DNB (Obstetrics and Gynaecology), MRCOG, Fellowship in Gynaecological and Obstetric Ultrasound. Practising since 2015. Margin note: *Our founder.* Three principles: Every high-risk pregnancy gets its own plan. Normal and painless birth discussed first, when safe. Keyhole surgery only when it is the right step. [Book with Dr. Lakshmi]
+- **Dr. Ashish A. Baviskar.** Cardiothoracic and vascular surgeon. MBBS, MS (General Surgery), MCh (CTVS), DNB (CTh), MNAMS (CTh). 18 years of surgical practice in hospitals across India. Margin note: *does keyhole heart surgery.* Three principles: Tests and a clear explanation before any decision. Keyhole surgery offered when it suits you. Your family is part of every conversation. [Book with Dr. Ashish]
 
 ### Visit
 H2: Open when you need us. Which is any hour.
@@ -57,7 +58,7 @@ Address card: Opposite Laxmi Medico, Bijli Nagar Road. Plot No. 59, New Pawana N
 
 ### Quick answers (chat style)
 Banner: Medical emergency? Call 108 or 112 first.
-1. *Is the hospital open on Sundays?* Yes. The OPD runs on Sundays from 4 pm to 6 pm, and the emergency team is here day and night.
+1. *Is the hospital open on Sundays?* Yes. The OPD is open 24 hours every day, including Sundays, and the emergency team is here day and night.
 2. *Labour has started at 2 am. Can I come?* Yes. Come straight to the hospital and call us on the way on +91 95189 04156. If there is heavy bleeding, fits or the baby has stopped moving, call 108 first.
 3. *Do I need an appointment to see a doctor?* An appointment saves you waiting, and you can book on WhatsApp. Walk-ins are seen during OPD hours.
 4. *Do you accept health insurance?* Many patients use insurance with us. Bring your policy card and ID, and our desk will check your cover before admission.

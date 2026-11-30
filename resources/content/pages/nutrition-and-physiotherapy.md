@@ -1,6 +1,7 @@
 ---
 title: Nutrition and physiotherapy | Penguin Hospital, Chinchwad
 url: /nutrition-and-physiotherapy/
+lastReviewed: 2026-11-20
 description: Diet advice in pregnancy, PCOS and heart disease, and physiotherapy after delivery and heart surgery at Penguin Hospital, Chinchwad.
 hidden: true
 ---

@@ -3,7 +3,6 @@ import Image from "next/image";
 import { footerColumns } from "@/lib/nav";
 import { site } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
-import { ConfirmChip } from "@/components/Tag";
 import { MapPin, Phone, ChevronDown } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons";
 import { Button } from "@/components/Button";
@@ -49,7 +48,7 @@ export function SiteFooter() {
                 <b>Emergency</b> open day and night
               </span>
               <span>
-                <b>OPD</b> Monday to Saturday, and Sunday 4 pm to 6 pm
+                <b>OPD</b> Open 24 hours, every day
               </span>
               <span>
                 <b>Call or WhatsApp</b>{" "}

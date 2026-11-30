@@ -1,6 +1,7 @@
 ---
 title: Dr. Lakshmi Kalbande, gynaecologist | Penguin Hospital
 url: /doctors/dr-lakshmi-vijay-kalbande/
+lastReviewed: 2026-11-20
 description: Dr. Lakshmi Vijay Kalbande, obstetrician, gynaecologist and laparoscopic surgeon at Penguin Hospital, Chinchwad.
 reviewer: Dr. Lakshmi Vijay Kalbande
 ---
@@ -11,13 +12,15 @@ reviewer: Dr. Lakshmi Vijay Kalbande
 Obstetrician and gynaecologist · Laparoscopic surgeon · Founder, Penguin Hospital
 
 **Key facts (glass card)**
-- Qualifications: MBBS; DNB (Obstetrics and Gynaecology); Fellowship in Gynaecological and Obstetric Ultrasound (FOGSI recognised), Bangalore
-- Registration: 2013/04/1086
+- Qualifications: MBBS; DGO; DNB (Obstetrics and Gynaecology); MRCOG; Fellowship in Gynaecological and Obstetric Ultrasound (FOGSI recognised), Bangalore
+- Registration: Maharashtra Medical Council · MMC-2013/04/1086 · registered 2013
+- Experience: practising since 2015
+- Languages: English, Hindi, Telugu, Marathi
 
 ### About Dr. Lakshmi
 I am Dr. Lakshmi Vijay Kalbande, the obstetrician and gynaecologist who founded Penguin Hospital, and the "Lakshmi" in its name. I look after women from their first period problems through pregnancy, birth and menopause, and I perform laparoscopic (keyhole) and hysteroscopic surgery.
 
-My training includes a DNB in obstetrics and gynaecology and a fellowship in gynaecological and obstetric ultrasound, so I read many scans myself and can explain what they show during the same visit. Before founding Penguin Hospital I worked as a consultant gynaecologist at Amrutha Multi-specialty Hospital in Telangana.
+My training includes a DGO, a DNB in obstetrics and gynaecology, MRCOG and a fellowship in gynaecological and obstetric ultrasound, so I read many scans myself and can explain what they show during the same visit. I have been practising since 2015. Before founding Penguin Hospital, I practised in Pune, including at Cloudnine Hospital in Pimple Saudagar, and worked as a consultant gynaecologist at Amrutha Multi-specialty Hospital in Telangana.
 
 I have a particular interest in high-risk pregnancy: twins, diabetes or high blood pressure in pregnancy, placenta previa, and women who have lost a pregnancy before. Each of these pregnancies gets its own plan, with closer visits and a clear sense of what to watch for at home.
 
@@ -28,11 +31,11 @@ I have a particular interest in high-risk pregnancy: twins, diabetes or high blo
 - **Questions are part of the visit.** Bring your list. Bring your husband or mother. Nothing is decided until you understand it.
 
 ### Education and training (timeline)
-- MBBS
-- DNB, Obstetrics and Gynaecology
-- Fellowship in Gynaecological and Obstetric Ultrasound, FOGSI recognised, Bangalore
-- Consultant gynaecologist, Amrutha Multi-specialty Hospital, Telangana
-- Founder, Penguin Hospital, Chinchwad
+- MBBS, Maharashtra University of Health Sciences, Nashik, 2013
+- DGO, Netaji Subhash Chandra Bose Medical College, Jabalpur, 2017
+- DNB, Obstetrics and Gynaecology, National Board of Examinations, New Delhi, 2019
+- MRCOG and ultrasound fellowship, Royal College of Obstetricians and Gynaecologists; FOGSI recognised, Bangalore
+- Founder, Penguin Hospital, Chinchwad, 2024
 
 ### Memberships
 - Indian Menopause Society (IMS)

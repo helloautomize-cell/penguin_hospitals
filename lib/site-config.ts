@@ -57,15 +57,10 @@ export const site = {
   emergencyLine: "Medical emergency? Call 108 or 112",
   emergencyOpen: "Emergency open day and night",
 
-  /**
-   * OPD hours per weekday.
-   * working assumption from the Google Business Profile hours:
-   * Monday to Saturday open 24 hours, Sunday 4 pm to 6 pm.
-   */
+  /** OPD hours per weekday: open 24 hours every day. */
   opd: {
-    confirm: "OPD hours per weekday; GBP shows Mon to Sat 24 hours, Sun 4 pm to 6 pm",
     days: [
-      { day: 0, opens: 16, closes: 18, label: "4 pm to 6 pm" },
+      { day: 0, opens: 0, closes: 24, allDay: true, label: "Open 24 hours" },
       { day: 1, opens: 0, closes: 24, allDay: true, label: "Open 24 hours" },
       { day: 2, opens: 0, closes: 24, allDay: true, label: "Open 24 hours" },
       { day: 3, opens: 0, closes: 24, allDay: true, label: "Open 24 hours" },
@@ -74,8 +69,7 @@ export const site = {
       { day: 6, opens: 0, closes: 24, allDay: true, label: "Open 24 hours" },
     ] as DayHours[],
   },
-  hoursText:
-    "Emergency: open day and night. OPD: Monday to Saturday, and Sunday 4 pm to 6 pm.",
+  hoursText: "Emergency and OPD: open 24 hours, every day.",
 
   areasServed: [
     "Pimpri",
@@ -101,8 +95,7 @@ export const site = {
   /** Year shown in the footer legal line. */
   copyright: {
     year: 2026,
-    entity: "Dr. Lakshmi's Penguin Hospital",
-    confirm: "legal entity",
+    entity: "Penguin Hospitals",
   },
 
   /** ISO date used by the 7 legal pages' "Last updated" line */

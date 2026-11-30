@@ -1,6 +1,7 @@
 ---
 title: Heart check-up in Chinchwad | Penguin Hospital
 url: /heart-check-up/
+lastReviewed: 2026-11-20
 description: A heart check-up with ECG, 2D echo and stress test (TMT), reviewed by a heart specialist. Who needs one and what to expect. Penguin Hospital, Chinchwad.
 badge: heart-check
 related: [bypass-surgery, heart-valve-surgery, keyhole-heart-surgery]

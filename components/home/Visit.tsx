@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { MapPin } from "lucide-react";
 import { site } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
@@ -10,7 +10,7 @@ import { ConfirmChip } from "@/components/Tag";
 const NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const FULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const ORDER = [1, 2, 3, 4, 5, 6, 0];
-const OPD: Record<number, [number, number]> = { 0: [16, 18], 1: [0, 24], 2: [0, 24], 3: [0, 24], 4: [0, 24], 5: [0, 24], 6: [0, 24] };
+const OPD: Record<number, [number, number]> = { 0: [0, 24], 1: [0, 24], 2: [0, 24], 3: [0, 24], 4: [0, 24], 5: [0, 24], 6: [0, 24] };
 
 const a24 = (hh: number, rad: number) => {
   const a = (hh / 24) * Math.PI * 2 - Math.PI / 2;
@@ -52,11 +52,16 @@ export function Visit() {
   const [sel, setSel] = useState(0);
 
   useEffect(() => {
-    const n = ist();
-    setNow(n);
-    setSel(n.d);
+    const frame = requestAnimationFrame(() => {
+      const n = ist();
+      setNow(n);
+      setSel(n.d);
+    });
     const id = setInterval(() => setNow(ist()), 30000);
-    return () => clearInterval(id);
+    return () => {
+      cancelAnimationFrame(frame);
+      clearInterval(id);
+    };
   }, []);
 
   const o = OPD[sel];
@@ -138,7 +143,7 @@ export function Visit() {
                       {NAMES[sel]}
                     </text>
                     <text className="cs" x="210" y="244" fill="#77869C">
-                      {o[1] - o[0] === 24 ? "OPD 24 hours" : "OPD 4 to 6 pm"}
+                      OPD 24 hours
                     </text>
                   </>
                 )}
@@ -149,7 +154,7 @@ export function Visit() {
                 <i style={{ background: "var(--coral)" }}></i>Emergency
               </span>
               <span>
-                <i style={{ background: "var(--navy)" }}></i>OPD <ConfirmChip />
+                <i style={{ background: "var(--navy)" }}></i>OPD
               </span>
             </div>
             <p
@@ -165,9 +170,7 @@ export function Visit() {
                 whiteSpace: "nowrap",
               }}
             >
-              {`${FULL[sel]}: emergency open all day; ${
-                o[1] - o[0] === 24 ? "OPD all day" : "OPD 4 pm to 6 pm"
-              }`}
+              {`${FULL[sel]}: emergency and OPD open all day`}
             </p>
           </div>
           <div className="addr rv" style={{ "--d": ".1s" } as React.CSSProperties}>

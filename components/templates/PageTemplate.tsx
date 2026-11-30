@@ -154,6 +154,27 @@ function RelatedCards({ related, doc }: { related: string[]; doc: PageDoc }) {
   );
 }
 
+const REVIEW_MONTHS = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+function formatReviewed(value?: string) {
+  const m = value?.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return value ?? "20 November 2026";
+  return `${Number(m[3])} ${REVIEW_MONTHS[Number(m[2]) - 1]} ${m[1]}`;
+}
+
 function Reviewer({ doc }: { doc: PageDoc }) {
   if (doc.reviewer === null) return null;
   const docSlug = doctorFor(doc.url);
@@ -165,7 +186,7 @@ function Reviewer({ doc }: { doc: PageDoc }) {
         <ReviewerBox
           name={name}
           qualifications={d?.role ?? ""}
-          lastReviewed="November 2026"
+          lastReviewed={formatReviewed(doc.lastReviewed)}
           doctor={d?.slug}
         />
       </div>

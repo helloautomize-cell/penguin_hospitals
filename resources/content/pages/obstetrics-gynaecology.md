@@ -1,6 +1,7 @@
 ---
 title: Obstetrics and gynaecology | Penguin Hospital
 url: /obstetrics-gynaecology/
+lastReviewed: 2026-11-20
 description: Pregnancy care, delivery, high-risk pregnancy, PCOS, period problems, fibroids, menopause and keyhole surgery with Dr.
 badge: obg
 ---

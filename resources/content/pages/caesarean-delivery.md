@@ -1,6 +1,7 @@
 ---
 title: Caesarean delivery in Chinchwad | Penguin Hospital
 url: /caesarean-delivery/
+lastReviewed: 2026-11-20
 description: When a caesarean is advised, what happens before, during and after, and how recovery goes. Planned and emergency C-sections at Penguin Hospital, Chinchwad.
 badge: caesarean
 related: [normal-delivery, painless-delivery, postnatal-care, high-risk-pregnancy]

@@ -1,6 +1,7 @@
 ---
 title: Lab tests and ultrasound in Chinchwad | Penguin Hospital
 url: /lab-and-scans/
+lastReviewed: 2026-11-20
 description: Ultrasound scans for pregnancy and gynaecology, and blood tests at Penguin Hospital, Chinchwad. How to prepare and when reports are ready.
 hidden: true
 ---

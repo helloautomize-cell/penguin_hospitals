@@ -16,7 +16,7 @@ const ROOMS: Room[] = [
   { k: "ot", n: "Operation theatre", img: "real-operation-theatre", t: "For caesarean births, laparoscopic surgery and other planned and emergency operations." },
   { k: "labour", n: "Labour room", img: "real-labour-room", t: "With a newborn warming station, so your baby is checked and kept warm the moment they are born." },
   { k: "scan", n: "Consultation and ultrasound", img: "real-ultrasound", t: "The scan room sits next to the consultation room, for pregnancy and gynaecology scans in the same visit." },
-  { k: "pharm", n: "Penguin Pharmacy", img: "real-pharmacy", t: "Collect your medicines before you leave, with seating while you wait." },
+  { k: "pharm", n: "Penguin Pharmacy", img: "real-pharmacy", t: "Open 24 hours every day. Collect your medicines before you leave, with seating while you wait." },
   { k: "er", n: "Reception and emergency", img: "real-reception", t: "The front desk is where every visit starts. Emergency is open day and night: walk in, or call ahead on +91 95189 04156." },
 ];
 

@@ -1,6 +1,7 @@
 ---
 title: Lung and chest surgery | Penguin Hospital
 url: /lung-and-chest-surgery/
+lastReviewed: 2026-11-20
 description: Surgery for lung growths, fluid or pus around the lung, air leaks, and chest injuries. Thoracic surgeon Dr. Ashish Baviskar at Penguin Hospital, Chinchwad.
 badge: lungs
 related: [heart-check-up, keyhole-heart-surgery]

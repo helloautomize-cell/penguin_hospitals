@@ -71,8 +71,6 @@ export function HeroFilm({ whoImgs }: { whoImgs?: [string, string] }) {
     return () => ro.disconnect();
   }, []);
 
-  const OPD: Record<number, [number, number]> = { 0: [16, 18], 1: [0, 24], 2: [0, 24], 3: [0, 24], 4: [0, 24], 5: [0, 24], 6: [0, 24] };
-
   useEffect(() => {
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) {
@@ -103,10 +101,9 @@ export function HeroFilm({ whoImgs }: { whoImgs?: [string, string] }) {
     const tick = () => {
       const d = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
       const h = d.getHours(),
-        m = d.getMinutes(),
-        o = OPD[d.getDay()];
+        m = d.getMinutes();
       setClock(`${h % 12 || 12}:${m < 10 ? "0" : ""}${m} ${h < 12 ? "AM" : "PM"}`);
-      setOpd(h >= o[0] && h < o[1] ? "Emergency and OPD" : `Emergency only, OPD at ${o[0] % 12 || 12}${o[0] < 12 ? " am" : " pm"}`);
+      setOpd("Emergency and OPD");
     };
     tick();
     const id = setInterval(tick, 20000);
@@ -133,7 +130,6 @@ export function HeroFilm({ whoImgs }: { whoImgs?: [string, string] }) {
       removeEventListener("scroll", onScroll);
       document.removeEventListener("visibilitychange", onVis);
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const show = (i: number) => {

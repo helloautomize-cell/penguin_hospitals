@@ -1,6 +1,7 @@
 ---
 title: Questions and answers | Penguin Hospital, Chinchwad
 url: /faqs/
+lastReviewed: 2026-11-20
 description: Answers to common questions about appointments, hours, emergencies, pregnancy care, delivery, insurance and heart surgery at Penguin Hospital, Chinchwad.
 ---
 
@@ -13,7 +14,7 @@ The questions families ask us most, in one place. If yours is not here, ask us o
 Groups (each answer 40 to 80 words; pulled from the pages above plus these):
 
 **Visiting and booking**
-- *What are your OPD hours?* Monday to Saturday, Sunday 4 pm to 6 pm. Emergency care is open day and night, every day. Each doctor's OPD timings are shown on their profile and confirmed when you book.
+- *What are your OPD hours?* The OPD is open 24 hours, every day. Emergency care is open day and night, every day. Each doctor's OPD timings are shown on their profile and confirmed when you book.
 - *How do I book?* Use the online form, call +91 95189 04156, or message us on WhatsApp. We confirm your slot by call or message. Tell us the reason for your visit so we give you the right doctor and enough time.
 - *Is there parking?*
 - *Do you accept insurance?* (as Home)

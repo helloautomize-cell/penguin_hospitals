@@ -1,6 +1,7 @@
 ---
 title: Book an appointment | Penguin Hospital, Chinchwad
 url: /book/
+lastReviewed: 2026-11-20
 description: Book a visit with Dr. Lakshmi Kalbande or Dr. Ashish Baviskar at Penguin Hospital, Chinchwad. Online form, phone or WhatsApp.
 ---
 
@@ -17,6 +18,6 @@ Emergency banner: This form is not for emergencies. If you or someone with you i
 Side cards:
 - **What happens next.** We confirm your slot by call or WhatsApp, usually within a few working hours. You get the date, time and doctor in writing.
 - **What to bring.** Previous reports and scans, a list of your medicines, your ID and insurance card if you have one. If you are pregnant, bring your pregnancy file.
-- **Sunday visits.** The OPD runs on Sunday from 4 pm to 6 pm. Emergency care is open every day and night.
+- **Sunday visits.** The OPD is open 24 hours every day, including Sundays. Emergency care is open every day and night.
 
 ---

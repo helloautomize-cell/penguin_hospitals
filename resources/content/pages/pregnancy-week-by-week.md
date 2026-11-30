@@ -1,6 +1,7 @@
 ---
 title: Pregnancy week by week | Penguin Hospital
 url: /pregnancy-week-by-week/
+lastReviewed: 2026-11-20
 description: Find your due date and see what happens in each week of pregnancy: your baby's size, the scans and tests due, and what you might feel. Reviewed by Dr.
 reviewer: Dr. Lakshmi Vijay Kalbande
 ---

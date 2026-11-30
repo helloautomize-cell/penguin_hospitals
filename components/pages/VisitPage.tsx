@@ -7,7 +7,6 @@ import { PackingList } from "@/components/pages/PackingList";
 import { HoursWeek } from "@/components/pages/HoursWeek";
 import { MapSection } from "@/components/pages/MapSection";
 import { InsuranceCard } from "@/components/pages/InsuranceCard";
-import { ConfirmChip } from "@/components/Tag";
 
 const ADM = [
   {
@@ -17,8 +16,8 @@ const ADM = [
     b: "Before admission",
     p: (
       <>
-        The desk explains the room options and gives an estimate of costs before you are admitted.{" "}
-        <ConfirmChip note="room types" />
+        The desk explains the general ward and private room options, and gives an estimate of
+        costs before you are admitted.
       </>
     ),
   },
@@ -29,8 +28,8 @@ const ADM = [
     b: "One family member stays",
     p: (
       <>
-        One companion can usually stay with you. In the labour room and theatre, the team tells you
-        when. <ConfirmChip />
+        One attendant can usually stay with you. Other visitors are limited to two at a time. In
+        the labour room and theatre, the team tells you when a companion can be present.
       </>
     ),
   },
@@ -150,14 +149,10 @@ export function VisitPage() {
         <div className="wrap hours">
           <div style={{ display: "grid", gap: 18 }}>
             <p className="kicker">When to come</p>
-            <h2 className="h-l">The lights are on more often than not.</h2>
+            <h2 className="h-l">The lights are on day and night.</h2>
             <p className="lead">
-              OPD Monday to Saturday, and a short Sunday evening session. Emergency is open every
-              hour of every day, including for women in labour.
-            </p>
-            <p style={{ color: "#9DB0CC", fontSize: "14.5px" }}>
-              Hours below follow the Google profile.{" "}
-              <ConfirmChip note="OPD hours and per-doctor timings" />
+              OPD and emergency care are open every hour of every day, including for women in
+              labour.
             </p>
           </div>
           <div>
@@ -249,7 +244,9 @@ export function VisitPage() {
               </div>
             </div>
             <p style={{ fontSize: 14, marginTop: 14 }}>
-              <ConfirmChip note="TPA and insurer panel, payment modes" />
+              We do not publish a fixed insurer or TPA panel because coverage can change. The desk
+              confirms cashless or reimbursement for your policy before admission. Cash and digital
+              payment options are available.
             </p>
           </div>
         </div>
@@ -295,8 +292,8 @@ export function VisitPage() {
                 Is there a pharmacy?<i />
               </summary>
               <p>
-                Yes. Penguin Pharmacy is part of the hospital, so you can collect your medicines
-                before you leave. <ConfirmChip note="pharmacy hours" />
+                Yes. Penguin Pharmacy is part of the hospital and is open 24 hours every day, so
+                you can collect your medicines before you leave.
               </p>
             </details>
             <details>
@@ -304,8 +301,9 @@ export function VisitPage() {
                 Can children visit an admitted patient?<i />
               </summary>
               <p>
-                <ConfirmChip note="visiting rules" /> To protect newborns and patients after
-                surgery, we may limit visitors at times.
+                Yes, when the treating team feels it is safe, and with an adult supervising. To
+                protect newborns and patients after surgery, we may limit the number and duration of
+                visits. Children or adults with a fever, cough or infection should not visit.
               </p>
             </details>
           </div>

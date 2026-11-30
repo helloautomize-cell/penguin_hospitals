@@ -1,6 +1,7 @@
 ---
 title: Ovarian cyst treatment in Chinchwad | Penguin Hospital
 url: /ovarian-cysts/
+lastReviewed: 2026-11-20
 description: Found a cyst on your ovary? Which cysts are harmless, which need follow-up, and when keyhole surgery helps. Ovarian cyst care with Dr.
 badge: ovary
 related: [endometriosis, laparoscopic-surgery, pcos]

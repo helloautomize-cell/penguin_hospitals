@@ -1,6 +1,7 @@
 ---
 title: AV fistula surgery in Chinchwad | Penguin Hospital
 url: /av-fistula-for-dialysis/
+lastReviewed: 2026-11-20
 description: An AV fistula gives lasting, safe access for haemodialysis. When to plan it, the operation, and caring for your fistula. Vascular surgeon Dr.
 badge: fistula
 related: [peripheral-artery-disease, varicose-veins]

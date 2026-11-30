@@ -30,11 +30,12 @@ export const doctors: Doctor[] = [
     portrait: "/images/clinic/dr-lakshmi-portrait.jpg",
     sees: "Pregnancy and delivery, high-risk pregnancy, PCOS, period problems, fibroids, cysts, menopause, keyhole surgery.",
     facts: [
-      { label: "Qualifications", value: "MBBS, DNB (Obstetrics and Gynaecology)" },
+      { label: "Qualifications", value: "MBBS, DGO, DNB (Obstetrics and Gynaecology), MRCOG" },
       { label: "Fellowship", value: "Gynaecological and Obstetric Ultrasound, FOGSI recognised" },
-      { label: "Registration", value: "2013/04/1086", confirm: "council" },
+      { label: "Registration", value: "Maharashtra Medical Council · MMC-2013/04/1086 · registered 2013" },
+      { label: "Experience", value: "Practising since 2015" },
       { label: "Memberships", value: "Indian Menopause Society · IOTA group" },
-      { label: "Languages", value: "English, Hindi, Marathi" },
+      { label: "Languages", value: "English, Hindi, Telugu, Marathi" },
     ],
     principles: [
       "Every high-risk pregnancy gets its own plan",
@@ -54,9 +55,9 @@ export const doctors: Doctor[] = [
     portrait: "/images/clinic/dr-ashish-portrait.jpg",
     sees: "Heart bypass and valves, keyhole heart surgery, lung and chest surgery, varicose veins, leg arteries, AV fistula.",
     facts: [
-      { label: "Qualifications", value: "MBBS, MS (General Surgery), MCh (CTVS)" },
-      { label: "Experience", value: "More than 15 years, in hospitals across India" },
-      { label: "Registration", value: "Maharashtra Medical Council · 2007/05/1665" },
+      { label: "Qualifications", value: "MBBS, MS (General Surgery), MCh (CTVS), DNB (CTh), MNAMS (CTh)" },
+      { label: "Experience", value: "18 years of practice, in hospitals across India" },
+      { label: "Registration", value: "Maharashtra Medical Council · 2007/05/1665 · registered 2007" },
       { label: "Languages", value: "English, Hindi, Marathi" },
     ],
     principles: [

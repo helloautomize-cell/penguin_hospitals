@@ -1,6 +1,7 @@
 ---
 title: Patient rights and responsibilities | Penguin Hospital
 url: /patient-rights/
+lastReviewed: 2026-11-20
 ---
 
 <!-- Patient rights and responsibilities -->

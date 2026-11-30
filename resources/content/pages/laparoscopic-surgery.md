@@ -1,6 +1,7 @@
 ---
 title: Laparoscopic surgery, Chinchwad | Penguin Hospital
 url: /laparoscopic-surgery/
+lastReviewed: 2026-11-20
 description: Keyhole surgery for fibroids, cysts, endometriosis, hysterectomy and more, and hysteroscopy inside the womb, with Dr.
 badge: laparoscopy
 related: [uterine-fibroids, ovarian-cysts, endometriosis, heavy-periods]

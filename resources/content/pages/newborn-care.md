@@ -1,6 +1,7 @@
 ---
 title: Newborn care at birth | Penguin Hospital, Chinchwad
 url: /newborn-care/
+lastReviewed: 2026-11-20
 description: How your baby is cared for in the first hours and days at Penguin Hospital: the newborn warming station, first checks, feeding support, vaccines and when
 reviewer: or Dr. Lakshmi Vijay Kalbande
 hidden: true

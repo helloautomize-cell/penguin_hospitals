@@ -80,8 +80,8 @@ export function DoctorsPage() {
               <span>Specialists, both seeing patients themselves</span>
             </div>
             <div>
-              <b>15+</b>
-              <span>Years of heart surgery, Dr. Ashish</span>
+              <b>18</b>
+              <span>Years of practice, Dr. Ashish</span>
             </div>
             <div>
               <b>24h</b>
@@ -249,10 +249,10 @@ export function DoctorsPage() {
               </p>
               <div className="nums prv">
                 <div>
-                  <div className="n" data-count="3">
+                  <div className="n" data-count="5">
                     0
                   </div>
-                  <div className="l">Qualifications, including an ultrasound fellowship</div>
+                  <div className="l">Listed qualifications, including an ultrasound fellowship</div>
                 </div>
                 <div>
                   <div className="n" data-count="2">
@@ -262,11 +262,9 @@ export function DoctorsPage() {
                 </div>
                 <div>
                   <div className="n" style={{ fontSize: 30, paddingTop: 10 }}>
-                    <ConfirmChip />
+                    2015
                   </div>
-                  <div className="l">
-                    Years in practice. Old site says &ldquo;since 2017&rdquo; and &ldquo;12+&rdquo;
-                  </div>
+                  <div className="l">Year Dr. Lakshmi began practice</div>
                 </div>
               </div>
               <div className="prv">
@@ -319,45 +317,33 @@ export function DoctorsPage() {
                 <ol className="tsteps prv">
                   <li>
                     <b>MBBS</b>
-                    <span>
-                      <ConfirmChip />
-                    </span>
+                    <span>Maharashtra University of Health Sciences, Nashik · 2013</span>
+                  </li>
+                  <li>
+                    <b>DGO</b>
+                    <span>Netaji Subhash Chandra Bose Medical College, Jabalpur · 2017</span>
                   </li>
                   <li>
                     <b>DNB, Obstetrics and Gynaecology</b>
-                    <span>
-                      <ConfirmChip />
-                    </span>
+                    <span>National Board of Examinations, New Delhi · 2019</span>
                   </li>
                   <li>
-                    <b>Ultrasound fellowship</b>
-                    <span>FOGSI recognised, Bangalore</span>
-                  </li>
-                  <li>
-                    <b>Consultant</b>
-                    <span>Amrutha Multi-specialty Hospital, Telangana</span>
+                    <b>MRCOG and ultrasound fellowship</b>
+                    <span>Royal College of Obstetricians and Gynaecologists · FOGSI recognised, Bangalore</span>
                   </li>
                   <li>
                     <b>Founder</b>
-                    <span>
-                      Penguin Hospital <ConfirmChip note="year" />
-                    </span>
+                    <span>Penguin Hospital, 2024</span>
                   </li>
                 </ol>
               </div>
               <dl className="kv prv">
                 <dt>Registration</dt>
-                <dd>
-                  2013/04/1086 <ConfirmChip note="council" />
-                </dd>
+                <dd>Maharashtra Medical Council · MMC-2013/04/1086 · registered 2013</dd>
                 <dt>Languages</dt>
-                <dd>
-                  <ConfirmChip />
-                </dd>
+                <dd>English, Hindi, Telugu, Marathi</dd>
                 <dt>OPD</dt>
-                <dd>
-                  <ConfirmChip note="days and times" />
-                </dd>
+                <dd>Open 24 hours, every day</dd>
               </dl>
               <div className="prv">
                 <p className="sub">She treats</p>
@@ -436,7 +422,7 @@ export function DoctorsPage() {
               <div className="nums prv">
                 <div>
                   <div className="n">
-                    <span data-count="15">0</span>+
+                    <span data-count="18">0</span>
                   </div>
                   <div className="l">Years of practice in hospitals across India</div>
                 </div>
@@ -497,25 +483,19 @@ export function DoctorsPage() {
                 <ol className="tsteps prv">
                   <li>
                     <b>MBBS</b>
-                    <span>
-                      <ConfirmChip />
-                    </span>
+                    <span>Maharashtra University of Health Sciences, Nashik · 2005</span>
                   </li>
                   <li>
                     <b>MS, General Surgery</b>
-                    <span>
-                      <ConfirmChip />
-                    </span>
+                    <span>Maharashtra University of Health Sciences, Nashik · 2011</span>
                   </li>
                   <li>
                     <b>MCh, CTVS</b>
-                    <span>
-                      <ConfirmChip />
-                    </span>
+                    <span>Maharashtra University of Health Sciences, Nashik · 2016</span>
                   </li>
                   <li>
-                    <b>15+ years</b>
-                    <span>Hospitals in several Indian cities</span>
+                    <b>DNB (CTh) and MNAMS (CTh)</b>
+                    <span>National Board of Examinations, New Delhi · National Academy of Medical Sciences</span>
                   </li>
                   <li>
                     <b>Penguin Hospital</b>
@@ -525,17 +505,11 @@ export function DoctorsPage() {
               </div>
               <dl className="kv prv">
                 <dt>Registration</dt>
-                <dd>
-                  <ConfirmChip note="number and council" />
-                </dd>
+                <dd>Maharashtra Medical Council · 2007/05/1665 · registered 2007</dd>
                 <dt>Languages</dt>
-                <dd>
-                  <ConfirmChip />
-                </dd>
+                <dd>English, Hindi, Marathi</dd>
                 <dt>OPD</dt>
-                <dd>
-                  <ConfirmChip note="days and times" />
-                </dd>
+                <dd>Open 24 hours, every day</dd>
               </dl>
               <div className="prv">
                 <p className="sub">He treats</p>

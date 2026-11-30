@@ -1,6 +1,7 @@
 ---
 title: Contact Penguin Hospital, Chinchwad Gaon
 url: /contact/
+lastReviewed: 2026-11-20
 description: Address, phone, WhatsApp, email and hours for Dr. Lakshmi's Penguin Hospital, Bijli Nagar Road, Chinchwad Gaon, Pimpri-Chinchwad 411033.
 ---
 
@@ -10,7 +11,7 @@ description: Address, phone, WhatsApp, email and hours for Dr. Lakshmi's Penguin
 
 We are on Bijli Nagar Road in Chinchwad Gaon, opposite Laxmi Medico. Call or WhatsApp us on +91 95189 04156 for appointments and questions. The emergency team is here day and night.
 
-Rows: Address · Phone and WhatsApp · Landline 020 2735 1100 · Email · Hours (Emergency: day and night. OPD: Monday to Saturday, Sunday 4 pm to 6 pm) · Emergency line (Call 108 or 112 first in a medical emergency).
+Rows: Address · Phone and WhatsApp · Landline 020 2735 1100 · Email · Hours (Emergency and OPD: open 24 hours, every day) · Emergency line (Call 108 or 112 first in a medical emergency).
 
 Map card: [Show map] (click-to-load) · [Get directions]
 

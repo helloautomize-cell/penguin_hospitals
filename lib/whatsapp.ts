@@ -34,7 +34,7 @@ const TIME_OPTIONS: Record<string, string> = {
   "": "Any time",
   morning: "Morning",
   afternoon: "Afternoon",
-  evening: "Evening, Sunday 4 pm to 6 pm",
+  evening: "Evening",
 };
 
 /** Free-text safety: collapse whitespace and strip WhatsApp formatting marks. */

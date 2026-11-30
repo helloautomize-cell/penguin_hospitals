@@ -1,6 +1,7 @@
 ---
 title: Emergency care, day and night | Penguin Hospital, Chinchwad
 url: /emergency/
+lastReviewed: 2026-11-20
 description: Penguin Hospital's emergency team in Chinchwad Gaon is here day and night, for labour, pregnancy emergencies and heart symptoms.
 ---
 

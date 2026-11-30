@@ -1,6 +1,7 @@
 ---
 title: Irregular periods treatment in Chinchwad | Penguin Hospital
 url: /irregular-menstruation/
+lastReviewed: 2026-11-20
 description: Periods too early, too late, or missing? Common causes of irregular periods, when to see a gynaecologist, and how Dr.
 badge: cycle
 related: [pcos, heavy-periods, menopause-care]

@@ -1,6 +1,7 @@
 ---
 title: Fertility check-up in Chinchwad | Penguin Hospital
 url: /fertility-evaluation/
+lastReviewed: 2026-11-20
 description: Trying for a baby for a while? The first fertility tests for both partners, ovulation tracking and IUI consultation with Dr.
 badge: fertility
 related: [pcos, endometriosis, uterine-fibroids, laparoscopic-surgery]

@@ -12,12 +12,10 @@ import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { DoctorCard } from "@/components/DoctorCard";
 import { DoctorFigure } from "@/components/DoctorImage";
 import { ChatFaq } from "@/components/ChatFaq";
-import { ConfirmChip } from "@/components/Tag";
 import { doctors } from "@/lib/doctors";
 import { doctorImage, doctorImageSrcFor } from "@/lib/doctor-images.server";
 import { pageGraph } from "@/lib/schema";
 import { DOCTOR_IMAGE_SLOTS } from "@/lib/doctor-images";
-import { site } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "@/components/icons";
 
@@ -31,13 +29,8 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "Is the hospital open on Sundays?",
-    aText: "Yes. The OPD runs on Sundays from 4 to 6 pm, and the emergency team is here all day and night.",
-    a: (
-      <>
-        Yes. The OPD runs on Sundays from 4 to 6 pm <ConfirmChip />, and the emergency team is here
-        all day and night.
-      </>
-    ),
+    aText: "Yes. The OPD is open 24 hours every day, including Sundays, and the emergency team is here all day and night.",
+    a: "Yes. The OPD is open 24 hours every day, including Sundays, and the emergency team is here all day and night.",
   },
   {
     q: "Labour has started at 2 am. Can I come?",
@@ -54,7 +47,7 @@ const FAQS = [
 ];
 
 const homeLd = pageGraph(
-  { url: "/", title: "Penguin Hospital, Chinchwad" },
+  { url: "/", title: "Penguin Hospital, Chinchwad", lastReviewed: "2026-11-20" },
   { faq: FAQS.map((f) => ({ q: f.q, a: ("aText" in f ? f.aText : f.a) as string })) },
 );
 

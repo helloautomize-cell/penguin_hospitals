@@ -1,6 +1,7 @@
 ---
 title: Heart and vascular surgeon in Chinchwad | Penguin Hospital
 url: /heart-and-vascular-surgery/
+lastReviewed: 2026-11-20
 description: Heart check-ups, keyhole heart surgery, bypass and valve surgery, lung surgery, varicose veins and leg arteries with Dr.
 badge: heart
 ---
@@ -9,7 +10,7 @@ badge: heart
 
 **H1: Heart, lung and vascular surgery in Chinchwad**
 
-Cardiothoracic and vascular surgery treats the heart, the lungs and the blood vessels. At Penguin Hospital it is led by Dr. Ashish Baviskar, a CTVS surgeon with more than 15 years of practice, who also performs keyhole heart surgery (MICS). Many patients who come worried about an operation leave with a clear plan, and often that plan does not involve surgery.
+Cardiothoracic and vascular surgery treats the heart, the lungs and the blood vessels. At Penguin Hospital it is led by Dr. Ashish Baviskar, a CTVS surgeon with 18 years of practice, who also performs keyhole heart surgery (MICS). Many patients who come worried about an operation leave with a clear plan, and often that plan does not involve surgery.
 
 ### Heart (glass cards)
 - **Heart check-up.** ECG, echo and stress test, with a specialist's review.

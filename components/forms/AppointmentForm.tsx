@@ -349,7 +349,7 @@ export function AppointmentForm({
                 <option value="">Any time</option>
                 <option value="morning">Morning</option>
                 <option value="afternoon">Afternoon</option>
-                <option value="evening">Evening, Sunday 4 pm to 6 pm</option>
+                <option value="evening">Evening</option>
               </select>
             </label>
           </div>

@@ -1,6 +1,7 @@
 ---
 title: Dr. Ashish Baviskar, heart surgeon | Penguin Hospital
 url: /doctors/dr-ashish-baviskar/
+lastReviewed: 2026-11-20
 description: Dr. Ashish A. Baviskar, cardiothoracic and vascular surgeon at Penguin Hospital, Chinchwad.
 reviewer: Dr. Ashish A. Baviskar
 ---
@@ -11,12 +12,13 @@ reviewer: Dr. Ashish A. Baviskar
 Cardiothoracic and vascular surgeon (CTVS)
 
 **Key facts (glass card)**
-- Qualifications: MBBS; MS (General Surgery); MCh (Cardiothoracic and Vascular Surgery)
-- Registration: ★
-- Experience: more than 15 years
+- Qualifications: MBBS; MS (General Surgery); MCh (Cardiothoracic and Vascular Surgery); DNB (CTh); MNAMS (CTh)
+- Registration: Maharashtra Medical Council · 2007/05/1665 · registered 2007
+- Experience: 18 years
+- Languages: English, Hindi, Marathi
 
 ### About Dr. Ashish
-I am Dr. Ashish A. Baviskar, a cardiothoracic and vascular surgeon: a surgeon for the heart, the lungs and the blood vessels. I have worked for more than 15 years in hospitals in several Indian cities before joining Penguin Hospital.
+I am Dr. Ashish A. Baviskar, a cardiothoracic and vascular surgeon: a surgeon for the heart, the lungs and the blood vessels. I have worked for 18 years in hospitals in several Indian cities before joining Penguin Hospital.
 
 My work covers coronary artery bypass surgery (CABG), heart valve repair and replacement, surgery of the aorta, lung and chest surgery, and vascular surgery for the legs and for dialysis access. I perform minimally invasive cardiac surgery (MICS) for suitable patients, reaching the heart through a small cut between the ribs.
 
@@ -29,9 +31,11 @@ Many patients come to me worried that they will need an operation. Often the fir
 - **Recovery is planned too.** You leave with a clear plan for medicines, wound care, walking and follow-up visits.
 
 ### Education and training (timeline)
-- MBBS
-- MS, General Surgery
-- MCh, Cardiothoracic and Vascular Surgery
+- MBBS, Maharashtra University of Health Sciences, Nashik, 2005
+- MS, General Surgery, Maharashtra University of Health Sciences, Nashik, 2011
+- MCh, Cardiothoracic and Vascular Surgery, Maharashtra University of Health Sciences, Nashik, 2016
+- DNB (CTh) and MNAMS (CTh), National Board of Examinations, New Delhi; National Academy of Medical Sciences
+- Penguin Hospital, Heart, lung and vascular surgery
 
 ### Conditions and services (non-clickable chips)
 **Heart:** coronary artery disease · bypass surgery (CABG, on-pump and beating heart) · valve repair · valve replacement · aortic surgery · keyhole heart surgery (MICS) · holes in the heart in adults

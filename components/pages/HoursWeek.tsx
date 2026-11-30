@@ -2,9 +2,9 @@
 
 import { useEffect, useRef } from "react";
 
-/* OPD hours per Google profile: index = JS getDay() (0 = Sunday). */
+/* OPD hours: index = JS getDay() (0 = Sunday). Open 24 hours every day. */
 const HOURS: [number, number][] = [
-  [16, 18],
+  [0, 24],
   [0, 24],
   [0, 24],
   [0, 24],

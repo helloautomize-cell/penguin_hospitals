@@ -1,6 +1,7 @@
 ---
 title: Pap smear and colposcopy in Chinchwad | Penguin Hospital
 url: /pap-smear-colposcopy/
+lastReviewed: 2026-11-20
 description: Cervical cancer screening with a Pap smear or HPV test, and colposcopy if a result is abnormal. HPV vaccine advice. Penguin Hospital, Chinchwad.
 badge: screening
 hidden: true

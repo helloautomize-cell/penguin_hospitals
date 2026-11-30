@@ -1,6 +1,7 @@
 ---
 title: Medical termination of pregnancy (MTP) | Penguin Hospital, Chinchwad
 url: /medical-termination-of-pregnancy/
+lastReviewed: 2026-11-20
 description: Safe, legal and confidential medical termination of pregnancy under the MTP Act, with counselling and follow-up. Penguin Hospital, Chinchwad.
 badge: mtp
 hidden: true

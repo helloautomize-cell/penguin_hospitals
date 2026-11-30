@@ -1,6 +1,7 @@
 ---
 title: Heart valve surgery in Chinchwad | Penguin Hospital
 url: /heart-valve-surgery/
+lastReviewed: 2026-11-20
 description: Repair or replacement of narrowed or leaking heart valves, including mitral and aortic valves, tissue or mechanical. Dr.
 badge: valve
 related: [keyhole-heart-surgery, heart-check-up, bypass-surgery]

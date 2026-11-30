@@ -1,6 +1,7 @@
 ---
 title: Privacy policy | Penguin Hospital
 url: /privacy-policy/
+lastReviewed: 2026-11-20
 description: How Dr. Lakshmi's Penguin Hospital collects, uses, stores and protects your personal data under India's Digital Personal Data Protection Act, 2023.
 ---
 

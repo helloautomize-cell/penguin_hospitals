@@ -1,6 +1,7 @@
 ---
 title: Postnatal care after delivery | Penguin Hospital, Chinchwad
 url: /postnatal-care/
+lastReviewed: 2026-11-20
 description: Recovery after a normal or caesarean birth, breastfeeding help, the six-week check, low mood after birth, and contraception.
 badge: postnatal
 related: [normal-delivery, caesarean-delivery, newborn-care]

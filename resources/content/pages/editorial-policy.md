@@ -1,6 +1,7 @@
 ---
 title: Editorial and medical review policy | Penguin Hospital
 url: /editorial-policy/
+lastReviewed: 2026-11-20
 ---
 
 <!-- Editorial and medical review policy -->
@@ -10,8 +11,8 @@ url: /editorial-policy/
 Every medical page on this website is written in plain language and reviewed by the doctor responsible for that service before it is published.
 
 ### Who reviews
-- Women's health and pregnancy pages: Dr. Lakshmi Vijay Kalbande, MBBS, DNB (Obstetrics and Gynaecology)
-- Heart, lung and vascular pages: Dr. Ashish A. Baviskar, MBBS, MS, MCh (CTVS)
+- Women's health and pregnancy pages: Dr. Lakshmi Vijay Kalbande, MBBS, DGO, DNB (Obstetrics and Gynaecology), MRCOG
+- Heart, lung and vascular pages: Dr. Ashish A. Baviskar, MBBS, MS, MCh (CTVS), DNB (CTh), MNAMS (CTh)
 Each page shows the reviewer and the date it was last reviewed.
 
 ### Our standards

@@ -26,17 +26,10 @@ const TILES: { key: string; label: string; img: string; links: { label: string; 
   { key: "heart", label: "Heart and vessels", img: "/images/services/heart-grandfather.jpg", links: heartLinks },
 ];
 
-function opdNow() {
-  const ist = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
-  const d = ist.getDay(), h = ist.getHours() + ist.getMinutes() / 60;
-  return d === 0 ? h >= 16 && h < 18 : true; // Sun 4 to 6 pm; Mon to Sat all day
-}
-
 /** Full-screen navy sheet menu (.msheet), opened by the header burger. */
 export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
   const closeRef = useRef<HTMLButtonElement>(null);
   const [exp, setExp] = useState<string | null>(null);
-  const [opd, setOpd] = useState(true);
 
   /* close via UI: also pop the pushed history entry so back-swipe stays clean */
   const onCloseRef = useRef(onClose);
@@ -51,8 +44,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
   const [prevOpen, setPrevOpen] = useState(open);
   if (open !== prevOpen) {
     setPrevOpen(open);
-    if (open) setOpd(opdNow());
-    else setExp(null);
+    if (!open) setExp(null);
   }
 
   useEffect(() => {
@@ -159,7 +151,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
         <div className="contactc">
           <span className="l">
             <i aria-hidden="true" />
-            {opd ? "OPD open now" : "OPD closed now"}
+            OPD open now
           </span>
           <span className="r">Emergency open day and night</span>
         </div>

@@ -1,6 +1,7 @@
 ---
 title: Preeclampsia care in pregnancy | Penguin Hospital
 url: /preeclampsia-treatment/
+lastReviewed: 2026-11-20
 description: Signs of preeclampsia, who is at risk, how it is watched and treated, and when to come straight in. Care with Dr.
 badge: blood-pressure
 related: [high-risk-pregnancy, pregnancy-care, caesarean-delivery]

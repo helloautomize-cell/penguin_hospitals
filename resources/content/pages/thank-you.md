@@ -1,6 +1,7 @@
 ---
 title: Thank you | Penguin Hospital
 url: /thank-you/
+lastReviewed: 2026-11-20
 noindex: true
 ---
 

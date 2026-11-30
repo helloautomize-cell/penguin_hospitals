@@ -1,6 +1,7 @@
 ---
 title: Fibroid treatment in Chinchwad | Penguin Hospital
 url: /uterine-fibroids/
+lastReviewed: 2026-11-20
 description: What fibroids are, symptoms, when they need treatment, and options from medicines to laparoscopic removal. Fibroid care with Dr.
 badge: fibroid
 related: [heavy-periods, laparoscopic-surgery, fertility-evaluation]

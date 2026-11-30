@@ -1,6 +1,7 @@
 ---
 title: Accessibility | Penguin Hospital
 url: /accessibility/
+lastReviewed: 2026-11-20
 ---
 
 <!-- Accessibility statement -->

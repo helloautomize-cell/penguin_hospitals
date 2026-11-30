@@ -1,6 +1,7 @@
 ---
 title: High-risk pregnancy care in Chinchwad | Penguin Hospital
 url: /high-risk-pregnancy/
+lastReviewed: 2026-11-20
 description: Closer care for twins, diabetes, high blood pressure, thyroid problems, placenta previa or a past pregnancy loss, with Dr.
 badge: high-risk
 related: [preeclampsia-treatment, pregnancy-care, caesarean-delivery, emergency]

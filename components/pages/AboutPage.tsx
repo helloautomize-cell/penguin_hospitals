@@ -10,31 +10,31 @@ const H1 = "A family hospital, named after the most devoted parents we know";
 
 const STORY = [
   {
-    yr: "20__",
+    yr: "2013",
     img: "/images/doctors/dr-lakshmi-review.jpg",
     alt: "Dr. Lakshmi reviewing reports",
-    b: "Training in obstetrics",
-    t: "MBBS, then a DNB in obstetrics and gynaecology.",
+    b: "MBBS completed",
+    t: "Maharashtra University of Health Sciences, Nashik.",
     now: false,
   },
   {
-    yr: "20__",
+    yr: "2015",
     img: "/images/pages/ultrasound-room.jpg",
     alt: "The ultrasound room",
-    b: "A fellowship in scans",
-    t: "Gynaecological and obstetric ultrasound, Bangalore.",
+    b: "Practice begins",
+    t: "Dr. Lakshmi starts practising obstetrics and gynaecology.",
     now: false,
   },
   {
-    yr: "20__",
+    yr: "2019",
     img: "/images/doctors/dr-lakshmi-corridor.jpg",
     alt: "Dr. Lakshmi in a hospital corridor",
-    b: "Consultant in Telangana",
-    t: "Amrutha Multi-specialty Hospital.",
+    b: "DNB completed",
+    t: "Obstetrics and gynaecology, National Board of Examinations.",
     now: false,
   },
   {
-    yr: "20__",
+    yr: "2024",
     img: "/images/real/real-facade.jpg",
     alt: "The Penguin Hospital entrance",
     b: "Penguin Hospital opens",
@@ -248,14 +248,14 @@ export function AboutPage() {
             <div className="gl">
               <Ico n="heart" />
               <div className="n">
-                <span data-count="15">0</span>+
+                <span data-count="18">0</span>
               </div>
-              <div className="l">Years of heart surgery practice, Dr. Ashish</div>
+              <div className="l">Years of practice, Dr. Ashish</div>
             </div>
             <div className="gl">
               <Ico n="flag" />
               <div className="n" style={{ fontSize: 30, paddingTop: 12 }}>
-                <ConfirmChip />
+                2024
               </div>
               <div className="l">
                 Year founded. Registration under the Maharashtra Nursing Homes Act{" "}
@@ -268,22 +268,13 @@ export function AboutPage() {
             Our story
           </h2>
           <p className="lead" style={{ marginTop: 12 }}>
-            Swipe the timeline. Years and wording come from the founders.{" "}
-            <ConfirmChip note="all milestones" />
+            Swipe the timeline.
           </p>
           <div className="pstory" tabIndex={0} aria-label="Our story timeline">
             <ol>
               {STORY.map((s) => (
                 <li key={s.b} className={s.now ? "now" : ""}>
-                  <div className={`yr${s.yr === "20__" ? " tbc" : ""}`} aria-hidden={s.yr === "20__"}>
-                    {s.yr === "20__" ? (
-                      <>
-                        20<span style={{ opacity: 0.35 }}>__</span>
-                      </>
-                    ) : (
-                      s.yr
-                    )}
-                  </div>
+                  <div className="yr">{s.yr}</div>
                   <div className="scard">
                     <Image
                       src={s.img}
@@ -326,9 +317,9 @@ export function AboutPage() {
                 Who owns and runs Penguin Hospital?<i />
               </summary>
               <p>
-                The hospital is led by Dr. Lakshmi Vijay Kalbande, obstetrician and gynaecologist,
-                together with Dr. Ashish A. Baviskar, cardiothoracic and vascular surgeon.{" "}
-                <ConfirmChip note="ownership wording" /> Both see patients themselves.
+                The hospital is owned by its doctors. It was founded by Dr. Lakshmi Vijay Kalbande
+                in 2024 and is led by her together with Dr. Ashish A. Baviskar, cardiothoracic and
+                vascular surgeon. Both see patients themselves.
               </p>
             </details>
             <details>
@@ -346,9 +337,9 @@ export function AboutPage() {
                 Can my family stay with me?<i />
               </summary>
               <p>
-                One family member can usually stay with an admitted patient. In the labour room and
-                theatre, the team will tell you when a companion can be present.{" "}
-                <ConfirmChip note="visitor rules" />
+                One attendant can usually stay with an admitted patient. Other visitors are limited
+                to two at a time. Please do not visit if you have a fever, cough or infection. In the
+                labour room and theatre, the team will tell you when a companion can be present.
               </p>
             </details>
             <details>
@@ -356,8 +347,8 @@ export function AboutPage() {
                 Is the hospital open at night?<i />
               </summary>
               <p>
-                Yes. Emergency care is available day and night, including for women in labour. OPD
-                consultations run at set hours, shown on the visit page.
+                Yes. Emergency care and OPD consultations are available 24 hours every day,
+                including for women in labour.
               </p>
             </details>
             <div className="reviewer">
@@ -369,8 +360,8 @@ export function AboutPage() {
                 style={{ objectPosition: "50% 20%" }}
               />
               <span>
-                Medically reviewed by <b>Dr. Lakshmi Vijay Kalbande</b>.{" "}
-                <ConfirmChip note="date" />
+                Medically reviewed by <b>Dr. Lakshmi Vijay Kalbande</b>. Last reviewed 20
+                November 2026.
               </span>
             </div>
           </div>

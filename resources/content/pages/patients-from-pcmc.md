@@ -1,6 +1,7 @@
 ---
 title: Patients from across PCMC | Penguin Hospital
 url: /patients-from-pcmc/
+lastReviewed: 2026-11-20
 description: Coming to Penguin Hospital from Pimpri, Nigdi, Akurdi, Ravet, Moshi, Wakad, Hinjawadi, Punawale or Tathawade?
 ---
 

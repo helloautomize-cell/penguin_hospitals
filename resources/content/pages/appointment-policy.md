@@ -1,6 +1,7 @@
 ---
 title: Appointment and refund policy | Penguin Hospital
 url: /appointment-policy/
+lastReviewed: 2026-11-20
 ---
 
 <!-- Appointment, cancellation and refund policy -->
