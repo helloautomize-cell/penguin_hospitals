@@ -13,6 +13,8 @@ import { BigDocCard, DoctorCard } from "@/components/DoctorCard";
 import { StepTracker } from "@/components/StepTracker";
 import { doctors } from "@/lib/doctors";
 import { DoctorReviews } from "@/components/reviews/DoctorReviews";
+import { DoctorProfileBody } from "@/components/pages/DoctorProfileBody";
+import { parseDoctorProfile } from "@/lib/doctor-profile";
 import { DoctorImg, DoctorFigure, FallbackFlag } from "@/components/DoctorImage";
 import { site } from "@/lib/site-config";
 import { doctorFor } from "@/lib/booking-context";
@@ -554,7 +556,7 @@ export function DoctorsHubTemplate({ doc }: { doc: PageDoc }) {
 
 /** Doctor profile (.dhero/.kf + .two/.prin + .tl + .cg + .faqg). */
 export function DoctorTemplate({ doc }: { doc: PageDoc }) {
-  const { blocks, faqs, h1, intro } = renderBlocks(doc.body);
+  const { faqs } = renderBlocks(doc.body);
   const d = doctors.find((x) => doc.url.includes(x.slug)) ?? doctors[0];
   return (
     <article>
@@ -595,16 +597,7 @@ export function DoctorTemplate({ doc }: { doc: PageDoc }) {
           </div>
         </div>
       </section>
-      <section className="sec">
-        <div className="wrap">
-          <div className="prose" style={{ maxWidth: "72ch" }}>
-            <Prose blocks={blocks} />
-            <DoctorFigure slot={doctorSlot(d.slug, "Cutout")} sizes="(max-width: 900px) 60vw, 480px" />
-            <DoctorFigure slot={doctorSlot(d.slug, "Consult")} />
-            <DoctorFigure slot={doctorSlot(d.slug, "Note")} sizes="(max-width: 900px) 60vw, 480px" />
-          </div>
-        </div>
-      </section>
+      <DoctorProfileBody d={d} p={parseDoctorProfile(doc.body)} />
       <DoctorReviews who={d.slug} />
       <FaqSection faqs={faqs} />
       <CtaBand title={`Book with ${d.name} ${d.nameSoft}.`} />
