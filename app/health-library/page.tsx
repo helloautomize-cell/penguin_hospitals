@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { allPosts, allPages } from "@/lib/content";
+import { allPosts } from "@/lib/content";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConfirmChip } from "@/components/Tag";
 import { CtaBand } from "@/components/Callouts";
@@ -8,12 +8,13 @@ import { ServiceBadge } from "@/components/badges/ServiceBadge";
 import { slugFor } from "@/lib/service-badges";
 import { doctors } from "@/lib/doctors";
 import { DoctorImg } from "@/components/DoctorImage";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Health library | Penguin Hospital, Chinchwad",
   description:
     "Articles on pregnancy, women's health and heart health, written and reviewed by the doctors at Penguin Hospital, Chinchwad.",
-  alternates: { canonical: "https://penguinhospitals.com/health-library/" },
+  alternates: { canonical: `${SITE_ORIGIN}/health-library/` },
 };
 
 const CATS = ["All", "Pregnancy", "Women's health", "Heart health"];

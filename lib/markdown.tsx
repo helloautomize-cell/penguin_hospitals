@@ -333,7 +333,6 @@ export function renderBlocks(body: string): {
       if (/^###/.test(line)) continue;
     }
 
-    const tri = line.match(/^\*\*(.+?)\*\s*(.+)$/);
     const triExact = line.match(/^\*\*(.+?)\.\*\*\s*(.+)$/);
     if (triExact && !line.startsWith("**H1")) {
       if (PCPNDT.test(line)) {

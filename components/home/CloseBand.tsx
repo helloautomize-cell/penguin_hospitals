@@ -51,7 +51,8 @@ export function CloseBand() {
         ctx.beginPath();
         for (let x = -20; x <= w + 20; x += 16) {
           const y = base + Math.sin((x * b.f * 6.28) / w + t * b.s + i) * amp + Math.sin((x * b.f2 * 6.28) / w - t * b.s * 0.7) * amp * 0.5;
-          x === -20 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+          if (x === -20) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
         }
         for (let x = w + 20; x >= -20; x -= 16) {
           const y2 = base + h * b.t + Math.sin((x * b.f * 6.28) / w + t * b.s * 0.8 + i) * amp * 0.6;

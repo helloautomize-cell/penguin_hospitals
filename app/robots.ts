@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
-
-const INDEXABLE = process.env.SITE_INDEXABLE === "true";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
 // Search engines, AI assistants and link-preview crawlers are all welcome.
 const ALLOWED_BOTS = [
@@ -39,14 +38,11 @@ const ALLOWED_BOTS = [
 ];
 
 export default function robots(): MetadataRoute.Robots {
-  if (!INDEXABLE) {
-    return { rules: { userAgent: "*", disallow: "/" } };
-  }
   return {
     rules: [
       { userAgent: ALLOWED_BOTS, allow: "/", disallow: ["/thank-you", "/api/"] },
       { userAgent: "*", allow: "/", disallow: ["/thank-you", "/api/"] },
     ],
-    sitemap: "https://penguinhospitals.com/sitemap.xml",
+    sitemap: `${SITE_ORIGIN}/sitemap.xml`,
   };
 }

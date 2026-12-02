@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { badgeInitial, slugFor } from "@/lib/service-badges";
 import { ServiceBadge } from "@/components/badges/ServiceBadge";
@@ -53,7 +54,6 @@ export function BadgeCard({
   href,
   title,
   text,
-  initial,
 }: {
   href: string;
   title: string;
@@ -69,7 +69,7 @@ export function BadgeCard({
 export function PhotoCard({ href, kicker, title, src, alt }: { href: string; kicker: string; title: string; src: string; alt: string; className?: string }) {
   return (
     <a className="pcard" href={href} style={{ display: "block", aspectRatio: "3/4.2" }}>
-      <img src={src} alt={alt} />
+      <Image src={src} alt={alt} fill sizes="(max-width: 760px) 80vw, 33vw" />
       <span className="cap">
         <small>{kicker}</small>
         <b>{title}</b>

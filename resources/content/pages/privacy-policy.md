@@ -11,7 +11,7 @@ description: How Dr. Lakshmi's Penguin Hospital collects, uses, stores and prote
 
 Last updated: [date]
 
-This policy explains how ("Penguin Hospital", "we") handles personal data collected through penguinhospitals.com, WhatsApp, phone and our forms, under the Digital Personal Data Protection Act, 2023 (DPDP Act). It does not cover your medical records at the hospital, which are governed by medical record rules and kept confidential under professional regulations.
+This policy explains how ("Penguin Hospital", "we") handles personal data collected through penguinhospital.in, WhatsApp, phone and our forms, under the Digital Personal Data Protection Act, 2023 (DPDP Act). It does not cover your medical records at the hospital, which are governed by medical record rules and kept confidential under professional regulations.
 
 ### 1. Who we are
 [Legal entity name], Plot No. 59, New Pawana Nagar Society, Bijli Nagar Road, Chinchwad Gaon, Pimpri-Chinchwad, Maharashtra 411033. Contact for privacy: (Grievance Officer).

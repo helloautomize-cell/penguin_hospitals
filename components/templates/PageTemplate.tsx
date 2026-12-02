@@ -1,15 +1,15 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, CalendarDays, Phone, Plus, TriangleAlert } from "lucide-react";
 import type { PageDoc } from "@/lib/content";
-import { renderBlocks, renderMarkdown, inline, type Block } from "@/lib/markdown";
+import { renderBlocks, renderMarkdown, type Block } from "@/lib/markdown";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConfirmChip, Tag } from "@/components/Tag";
 import { ServiceCard } from "@/components/Cards";
 import { Icon } from "@/components/icons/Icons";
 import { Accordion } from "@/components/Accordion";
-import { ChatFaq } from "@/components/ChatFaq";
-import { EmergencyCallout, ReviewerBox, CtaBand, PcpndtLine, DocBand } from "@/components/Callouts";
-import { BigDocCard, DoctorCard } from "@/components/DoctorCard";
+import { ReviewerBox, CtaBand, PcpndtLine, DocBand } from "@/components/Callouts";
+import { BigDocCard } from "@/components/DoctorCard";
 import { StepTracker } from "@/components/StepTracker";
 import { doctors } from "@/lib/doctors";
 import { DoctorReviews } from "@/components/reviews/DoctorReviews";
@@ -123,7 +123,7 @@ function FaqSection({ faqs, id = "faq-h" }: { faqs: { q: string; a: string }[]; 
   );
 }
 
-function RelatedCards({ related, doc }: { related: string[]; doc: PageDoc }) {
+function RelatedCards({ related }: { related: string[] }) {
   const pages = allPages();
   const items = related
     .map((r) => {
@@ -193,6 +193,18 @@ function Reviewer({ doc }: { doc: PageDoc }) {
     </section>
   );
 }
+
+const ROOM_IMAGE_SIZE: Record<string, { width: number; height: number }> = {
+  "operation-theatre": { width: 1884, height: 1365 },
+  "ultrasound-room": { width: 922, height: 683 },
+  "labour-room": { width: 1024, height: 683 },
+  "general-ward": { width: 1024, height: 683 },
+};
+
+const SERVICE_HERO_IMAGE_SIZE: Record<string, { width: number; height: number }> = {
+  "/images/services/pregnant-window.jpg": { width: 1086, height: 1448 },
+  "/images/services/heart-grandfather.jpg": { width: 1122, height: 1402 },
+};
 
 /** Render parsed blocks into preview markup (.prose sections and block components). */
 function Prose({ blocks }: { blocks: Block[] }) {
@@ -373,7 +385,12 @@ function Prose({ blocks }: { blocks: Block[] }) {
           <div className="rooms" key={i}>
             {["operation-theatre", "ultrasound-room", "labour-room", "general-ward"].map((r) => (
               <figure key={r}>
-                <img src={`/images/clinic/${r}.jpg`} alt={r.replace(/-/g, " ") + " at Penguin Hospital"} loading="lazy" />
+                <Image
+                  src={`/images/clinic/${r}.jpg`}
+                  alt={r.replace(/-/g, " ") + " at Penguin Hospital"}
+                  width={ROOM_IMAGE_SIZE[r].width}
+                  height={ROOM_IMAGE_SIZE[r].height}
+                />
                 <figcaption>{r.replace(/-/g, " ")}</figcaption>
               </figure>
             ))}
@@ -444,7 +461,7 @@ export function PageTemplate({ doc }: { doc: PageDoc }) {
       </section>
       <FaqSection faqs={faqs} />
       {isPreg ? null : null}
-      {doc.related ? <RelatedCards related={doc.related} doc={doc} /> : null}
+      {doc.related ? <RelatedCards related={doc.related} /> : null}
       <Reviewer doc={doc} />
       {FAMILIES_LINK.has(doc.url) ? (
         <div className="wrap">
@@ -476,7 +493,14 @@ export function HubTemplate({ doc }: { doc: PageDoc }) {
       <section className="phero">
         <div className="wrap">
           <div className="win" style={{ "--mp": "50% 18%" } as React.CSSProperties}>
-            <img src={heroImg} alt="" fetchPriority="high" style={{ objectPosition: "50% 18%" }} />
+            <Image
+              src={heroImg}
+              alt=""
+              width={SERVICE_HERO_IMAGE_SIZE[heroImg].width}
+              height={SERVICE_HERO_IMAGE_SIZE[heroImg].height}
+              priority
+              style={{ objectPosition: "50% 18%" }}
+            />
             <div className="in">
               <div className="copy">
                 <Breadcrumbs items={crumbsFor(doc.url)} dark />
@@ -704,7 +728,7 @@ export function FormTemplate({
 
 /** Emergency page (.phero/.win + .signs + .way + .two + .faqg). */
 export function EmergencyTemplate({ doc }: { doc: PageDoc }) {
-  const { intro, blocks, faqs, h1 } = renderBlocks(doc.body);
+  const { intro, faqs, h1 } = renderBlocks(doc.body);
   const signs = [
     {
       t: "In pregnancy", icon: "bump" as const,
@@ -751,7 +775,7 @@ export function EmergencyTemplate({ doc }: { doc: PageDoc }) {
       <section className="phero">
         <div className="wrap">
           <div className="win" style={{ "--mp": "55% 40%" } as React.CSSProperties}>
-            <img src="/images/hero/night-corridor.jpg" alt="" fetchPriority="high" />
+            <Image src="/images/hero/night-corridor.jpg" alt="" width={1672} height={941} priority />
             <div className="in">
               <div className="copy">
                 <Breadcrumbs items={crumbsFor(doc.url)} dark />

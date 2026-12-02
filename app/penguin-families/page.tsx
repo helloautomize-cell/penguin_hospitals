@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { families, waitingSpots, type Family, type FamilyCategory } from "@/lib/families";
 import { doctors } from "@/lib/doctors";
-import { site } from "@/lib/site-config";
+import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { WhatsAppIcon } from "@/components/icons";
 import { FamiliesFx } from "@/components/pages/FamiliesFx";
 
@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   title: { absolute: "Penguin Families | Dr. Lakshmi's Penguin Hospital" },
   description:
     "Real families who welcomed their babies at Penguin Hospital, Chinchwad. Shared with their permission.",
-  alternates: { canonical: "https://penguinhospitals.com/penguin-families/" },
+  alternates: { canonical: `${SITE_ORIGIN}/penguin-families/` },
   openGraph: {
     title: "Penguin Families | Dr. Lakshmi's Penguin Hospital",
     description:
       "Real families who welcomed their babies at Penguin Hospital, Chinchwad. Shared with their permission.",
-    url: "https://penguinhospitals.com/penguin-families/",
+    url: `${SITE_ORIGIN}/penguin-families/`,
     locale: "en_IN",
   },
 };
@@ -198,12 +198,12 @@ const breadcrumbLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://penguinhospitals.com/" },
+    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_ORIGIN}/` },
     {
       "@type": "ListItem",
       position: 2,
       name: "Penguin Families",
-      item: "https://penguinhospitals.com/penguin-families/",
+      item: `${SITE_ORIGIN}/penguin-families/`,
     },
   ],
 };

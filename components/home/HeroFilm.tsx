@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { AlertTriangle, CalendarDays, Pause, Phone, Play } from "lucide-react";
 import { site } from "@/lib/site-config";
 import { Button } from "@/components/Button";
@@ -150,7 +151,7 @@ export function HeroFilm({ whoImgs }: { whoImgs?: [string, string] }) {
             key={f.cls}
             style={{ "--mf": f.mf } as React.CSSProperties}
           >
-            <img src={f.src} alt={f.alt} loading={i === 0 ? undefined : "lazy"} fetchPriority={i === 0 ? "high" : undefined} />
+            <Image src={f.src} alt={f.alt} fill priority={i === 0} sizes="100vw" />
             <div className="grade"></div>
           </div>
         ))}
@@ -179,7 +180,7 @@ export function HeroFilm({ whoImgs }: { whoImgs?: [string, string] }) {
                 <span className="pwho">
                   {f.who ? (
                     <>
-                      <img src={whoImgs?.[i] ?? f.who.img} alt="" />
+                      <Image src={whoImgs?.[i] ?? f.who.img} alt="" width={34} height={34} />
                       <span dangerouslySetInnerHTML={{ __html: f.who.text.replace(/Dr\. (Lakshmi Kalbande|Ashish Baviskar)/, "<b>Dr. $1</b>") }} />
                     </>
                   ) : (
@@ -227,7 +228,7 @@ export function HeroFilm({ whoImgs }: { whoImgs?: [string, string] }) {
               aria-selected={i === cur}
               onClick={() => show(i)}
             >
-              <img src={f.src} alt="" />
+              <Image src={f.src} alt="" width={56} height={40} />
               <span>
                 {f.tag}
                 <b>{f.title}</b>

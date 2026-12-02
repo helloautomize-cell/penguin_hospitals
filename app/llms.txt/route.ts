@@ -1,5 +1,5 @@
 import { allPages } from "@/lib/content";
-import { site } from "@/lib/site-config";
+import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { doctors } from "@/lib/doctors";
 
 export const dynamic = "force-static";
@@ -43,7 +43,7 @@ export function GET() {
     if (p.hidden || p.url === "/thank-you/") continue;
     const title = p.title.replace(/\s*\|\s*Penguin Hospital\s*$/, "");
     const desc = p.description ? `: ${p.description}` : "";
-    lines.push(`- [${title}](https://penguinhospitals.com${p.url})${desc}`);
+    lines.push(`- [${title}](${SITE_ORIGIN}${p.url})${desc}`);
   }
   lines.push("", "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)");
   return new Response(lines.join("\n") + "\n", {

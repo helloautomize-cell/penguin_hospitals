@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
 /** "Under one roof" staggered photo cards (.under/.pstrip/.pcard). */
@@ -46,7 +47,7 @@ export function ChapterCards() {
           <div className="pstrip">
             {cards.map((c) => (
               <Link className="pcard" href={c.href} key={c.t}>
-                <img src={c.src} alt={c.alt} loading="lazy" />
+                <Image src={c.src} alt={c.alt} fill sizes="(max-width: 760px) 80vw, 33vw" />
                 <span className="go">
                   <ArrowRight className="ico" aria-hidden="true" />
                 </span>

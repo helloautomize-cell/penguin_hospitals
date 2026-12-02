@@ -10,7 +10,7 @@ lastReviewed: 2026-11-20
 
 Last updated: [date]
 
-By using penguinhospitals.com you agree to these terms.
+By using penguinhospital.in you agree to these terms.
 
 1. **Information only.** The website gives general health information. It is not medical advice and does not create a doctor-patient relationship. See our medical disclaimer.
 2. **Appointments.** A booking request is confirmed only when we call or message you. Times may change because of emergencies; we will tell you as early as we can.

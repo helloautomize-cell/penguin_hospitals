@@ -14,11 +14,13 @@ export type DayHours = {
   label: string;
 };
 
+export const SITE_ORIGIN = "https://www.penguinhospital.in";
+
 export const site = {
   name: "Dr. Lakshmi's Penguin Hospital",
   shortName: "Penguin Hospital",
   tagline: "Together through life.",
-  domain: "penguinhospitals.com",
+  domain: "www.penguinhospital.in",
   area: "Chinchwad Gaon",
   city: "Pimpri-Chinchwad",
   state: "Maharashtra",

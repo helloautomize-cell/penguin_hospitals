@@ -7,12 +7,13 @@ import { ServiceBadge } from "@/components/badges/ServiceBadge";
 import { slugFor } from "@/lib/service-badges";
 import { doctors } from "@/lib/doctors";
 import { DoctorImg } from "@/components/DoctorImage";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Patient answers | Penguin Hospital, Chinchwad",
   description:
     "Straight answers to the questions women ask most about pregnancy, delivery, periods, PCOS, menopause and gynaecology surgery, reviewed by Dr. Lakshmi Kalbande.",
-  alternates: { canonical: "https://penguinhospitals.com/answers/" },
+  alternates: { canonical: `${SITE_ORIGIN}/answers/` },
 };
 
 const CATS = [

@@ -70,10 +70,6 @@ export const badges = {
 
 export type BadgeSlug = keyof typeof badges;
 
-export function badgeArt(slug: string) {
-  return (badges as Record<string, { title: string; Art: ComponentType<{ size?: number }> }>)[slug]?.Art;
-}
-
 export function badgeInitial(s: string) {
   return (s || "?").trim()[0]?.toUpperCase() ?? "?";
 }

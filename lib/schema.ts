@@ -2,10 +2,10 @@
   Schema.org builders. One @graph per page, stable @ids on the origin.
   Every fact comes from lib/site-config.ts; [CONFIRM] fields are omitted.
 */
-import { site } from "@/lib/site-config";
+import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { doctors, type Doctor } from "@/lib/doctors";
 
-export const ORIGIN = "https://penguinhospitals.com";
+export const ORIGIN = SITE_ORIGIN;
 
 export const IDS = {
   website: `${ORIGIN}/#website`,

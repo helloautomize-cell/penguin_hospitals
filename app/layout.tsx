@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Instrument_Serif } from "next/font/google";
+import { SITE_ORIGIN } from "@/lib/site-config";
 import "./globals.css";
 
 const figtree = Figtree({
@@ -17,10 +18,8 @@ const instrument = Instrument_Serif({
   preload: false,
 });
 
-const INDEXABLE = process.env.SITE_INDEXABLE === "true" && process.env.VERCEL_ENV !== "preview";
-
 export const metadata: Metadata = {
-  metadataBase: new URL("https://penguinhospitals.com"),
+  metadataBase: new URL(SITE_ORIGIN),
   title: {
     default: "Penguin Hospital, Chinchwad",
     template: "%s | Penguin Hospital",
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: { card: "summary_large_image" },
-  robots: INDEXABLE ? undefined : { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const viewport: Viewport = {

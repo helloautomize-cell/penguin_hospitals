@@ -7,6 +7,7 @@ import { Chorus } from "@/components/reviews/Chorus";
 import { DoctorVoices } from "@/components/reviews/DoctorVoices";
 import { ChorusHead, CloseBand, HospitalTalk, Meters } from "@/components/reviews/Sections";
 import { Confirm } from "@/components/reviews/ui";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
 const TITLE = "Patient reviews and videos | Dr. Lakshmi's Penguin Hospital";
 const DESC =
@@ -15,8 +16,8 @@ const DESC =
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESC,
-  alternates: { canonical: "https://penguinhospitals.com/reviews/" },
-  openGraph: { title: TITLE, description: DESC, url: "https://penguinhospitals.com/reviews/", locale: "en_IN" },
+  alternates: { canonical: `${SITE_ORIGIN}/reviews/` },
+  openGraph: { title: TITLE, description: DESC, url: `${SITE_ORIGIN}/reviews/`, locale: "en_IN" },
   /* Preview builds are reviewed by the doctors; keep them out of search. */
   robots: allowed("publishReviews") && !needsConfirm("publishReviews") ? undefined : { index: false, follow: false },
 };

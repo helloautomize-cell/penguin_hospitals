@@ -16,6 +16,7 @@ import {
 } from "@/components/templates/PageTemplate";
 import { doctors } from "@/lib/doctors";
 import { pageGraph } from "@/lib/schema";
+import { SITE_ORIGIN } from "@/lib/site-config";
 import { DoctorsPage } from "@/components/pages/DoctorsPage";
 import { AboutPage } from "@/components/pages/AboutPage";
 import { VisitPage } from "@/components/pages/VisitPage";
@@ -39,11 +40,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title,
     description: doc.description,
     robots: doc.url === "/thank-you/" ? { index: false } : undefined,
-    alternates: { canonical: `https://penguinhospitals.com${doc.url}` },
+    alternates: { canonical: `${SITE_ORIGIN}${doc.url}` },
     openGraph: {
       title,
       description: doc.description,
-      url: `https://penguinhospitals.com${doc.url}`,
+      url: `${SITE_ORIGIN}${doc.url}`,
       locale: "en_IN",
       images: [{ url: `/og${doc.url === "/" ? "/" : doc.url}`, width: 1200, height: 630 }],
     },

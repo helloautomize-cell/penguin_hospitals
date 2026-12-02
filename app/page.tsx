@@ -17,13 +17,14 @@ import { doctorImage, doctorImageSrcFor } from "@/lib/doctor-images.server";
 import { pageGraph } from "@/lib/schema";
 import { DOCTOR_IMAGE_SLOTS } from "@/lib/doctor-images";
 import { whatsappLink } from "@/lib/whatsapp";
+import { SITE_ORIGIN } from "@/lib/site-config";
 import { WhatsAppIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: { absolute: "Penguin Hospital in Chinchwad | Together through life" },
   description:
     "Dr. Lakshmi's Penguin Hospital in Chinchwad Gaon, PCMC. Pregnancy and delivery, gynaecology and laparoscopy, and heart and vascular surgery. Emergency open day and night.",
-  alternates: { canonical: "https://penguinhospitals.com/" },
+  alternates: { canonical: `${SITE_ORIGIN}/` },
 };
 
 const FAQS = [

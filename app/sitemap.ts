@@ -2,8 +2,9 @@ import type { MetadataRoute } from "next";
 import { allPages, allPosts } from "@/lib/content";
 import { allPageSlugs } from "@/lib/nav";
 import { SIGNOFF } from "@/lib/reviews/signoff";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
-const ORIGIN = "https://penguinhospitals.com";
+const ORIGIN = SITE_ORIGIN;
 const SKIP = new Set(["/blog-post-title", "/thank-you/"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -1,4 +1,4 @@
-import { badgeArt, badges, type BadgeSlug } from "@/lib/service-badges";
+import { badges, type BadgeSlug } from "@/lib/service-badges";
 
 export type BadgeSize = "sm" | "md" | "lg" | "xl";
 
@@ -37,7 +37,7 @@ export function ServiceBadge({
   size?: BadgeSize;
   className?: string;
 }) {
-  const Art = badgeArt(slug);
+  const Art = slug in badges ? badges[slug as BadgeSlug].Art : undefined;
   if (!Art) return null;
   return (
     <BadgeFrame size={size} className={className}>
@@ -54,7 +54,7 @@ export function DoctorBadge({
   variant: "female" | "male";
   className?: string;
 }) {
-  const Art = badgeArt(variant === "female" ? "doctor-female" : "doctor-male");
+  const Art = variant === "female" ? badges["doctor-female"].Art : badges["doctor-male"].Art;
   return (
     <span className={`bdoc ${className}`} aria-hidden="true">
       {Art ? <Art size={40} /> : null}

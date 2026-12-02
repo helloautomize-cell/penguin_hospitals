@@ -3,17 +3,17 @@ import { getPage } from "@/lib/content";
 import { renderMarkdown } from "@/lib/markdown";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Accordion } from "@/components/Accordion";
-import { PcpndtLine, ReviewerBox, CtaBand } from "@/components/Callouts";
+import { PcpndtLine, CtaBand } from "@/components/Callouts";
 import { WeekTool } from "@/components/home/WeekTool";
-import { ConfirmChip } from "@/components/Tag";
 import { doctors } from "@/lib/doctors";
 import { DoctorImg } from "@/components/DoctorImage";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Pregnancy week by week and due date calculator | Penguin Hospital",
   description:
     "Find your due date and see what happens in each week of pregnancy: your baby's size, the scans and tests due, and what you might feel. Reviewed by Dr. Lakshmi Kalbande.",
-  alternates: { canonical: "https://penguinhospitals.com/pregnancy-week-by-week/" },
+  alternates: { canonical: `${SITE_ORIGIN}/pregnancy-week-by-week/` },
 };
 
 export default async function WeekByWeek({

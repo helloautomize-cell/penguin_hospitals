@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE_ORIGIN } from "@/lib/site-config";
 
 export type Crumb = { label: string; href: string };
 
@@ -12,7 +13,7 @@ export function Breadcrumbs({ items, dark = false }: { items: Crumb[]; dark?: bo
       "@type": "ListItem",
       position: i + 1,
       name: c.label,
-      item: `https://penguinhospitals.com${c.href}`,
+      item: `${SITE_ORIGIN}${c.href}`,
     })),
   };
   return (

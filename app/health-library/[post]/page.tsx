@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Phone } from "lucide-react";
 import { allPosts, allPages } from "@/lib/content";
-import { renderMarkdown, renderBlocks, inline } from "@/lib/markdown";
+import { renderMarkdown } from "@/lib/markdown";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ConfirmChip, Tag } from "@/components/Tag";
 import { Accordion } from "@/components/Accordion";
-import { PcpndtLine, ReviewerBox, CtaBand } from "@/components/Callouts";
+import { ReviewerBox, CtaBand } from "@/components/Callouts";
 import { ServiceCard } from "@/components/Cards";
 import { whatsappLink } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "@/components/icons";
 import { doctors } from "@/lib/doctors";
-import { site } from "@/lib/site-config";
+import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { DoctorImg } from "@/components/DoctorImage";
 import { postGraph } from "@/lib/schema";
 
@@ -27,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ post: str
   return {
     title: doc.title,
     description: doc.description,
-    alternates: { canonical: `https://penguinhospitals.com${doc.url}` },
+    alternates: { canonical: `${SITE_ORIGIN}${doc.url}` },
     openGraph: { images: [{ url: `/og${doc.url}`, width: 1200, height: 630 }] },
   };
 }

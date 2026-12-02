@@ -1,7 +1,5 @@
 import type { NextConfig } from "next";
 
-const INDEXABLE = process.env.SITE_INDEXABLE === "true";
-
 const CSP = [
   "default-src 'self'",
   // Next inline hydration + GA4 + Vercel Speed Insights, all consent-gated in code
@@ -43,7 +41,6 @@ const nextConfig: NextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Content-Security-Policy", value: CSP },
-          ...(INDEXABLE ? [] : [{ key: "X-Robots-Tag", value: "noindex, nofollow" }]),
         ],
       },
     ];

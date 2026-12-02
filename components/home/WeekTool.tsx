@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { weekInfo, weekFromLmp, dueDateFromLmp, MIN_WEEK, MAX_WEEK } from "@/lib/pregnancy-weeks";
+import { weekInfo, dueDateFromLmp, MIN_WEEK, MAX_WEEK } from "@/lib/pregnancy-weeks";
 
 /** Week-by-week tool page block (.tool/.lmp/.wkbig/.range/.now/.stgs). */
 export function WeekTool({ initial }: { initial?: number }) {
@@ -14,10 +14,10 @@ export function WeekTool({ initial }: { initial?: number }) {
   const info = weekInfo(week);
   const tri = week < 14 ? "first" : week < 28 ? "second" : "third";
 
-  const calc = (v: string) => {
+  const calc = (v: string, now: number) => {
     if (!v) return setLmpOut("Choose a date first.");
     const d = new Date(v + "T00:00:00");
-    const days = Math.floor((Date.now() - d.getTime()) / 864e5);
+    const days = Math.floor((now - d.getTime()) / 864e5);
     if (days < 0 || days > 300) return setLmpOut("That date looks outside a pregnancy. Please check it.");
     const wk = Math.floor(days / 7);
     setLmpOut(
@@ -29,11 +29,11 @@ export function WeekTool({ initial }: { initial?: number }) {
     setWeek(Math.max(MIN_WEEK, Math.min(MAX_WEEK, wk)));
   };
 
-  const ago = (wks: number) => {
-    const d = new Date(Date.now() - wks * 7 * 864e5);
+  const ago = (wks: number, now: number) => {
+    const d = new Date(now - wks * 7 * 864e5);
     const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
     setLmp(iso);
-    calc(iso);
+    calc(iso, now);
   };
 
   const stageWeeks = [[4, 7], [8, 11], [12, 14], [15, 19], [20, 23], [24, 28], [29, 34], [35, 40]];
@@ -45,7 +45,7 @@ export function WeekTool({ initial }: { initial?: number }) {
         <p className="lmphint">How many weeks ago was it?</p>
         <div className="lmpchips" role="group" aria-label="Weeks since your last period">
           {[4, 6, 8, 10, 12, 16, 20, 24, 28, 32, 36, 40].map((w) => (
-            <button type="button" className="lmpchip" key={w} onClick={() => ago(w)}>
+            <button type="button" className="lmpchip" key={w} onClick={() => ago(w, Date.now())}>
               {w}
               <small>wks ago</small>
             </button>
@@ -67,7 +67,7 @@ export function WeekTool({ initial }: { initial?: number }) {
             className="btn btn-navy"
             type="button"
             style={{ minHeight: 54 }}
-            onClick={() => calc(lmp)}
+            onClick={() => calc(lmp, Date.now())}
           >
             Work it out
           </button>
@@ -113,7 +113,6 @@ export function WeekTool({ initial }: { initial?: number }) {
       </div>
       <div className="stgs">
         {stageWeeks.map(([a, b]) => {
-          const i = weekInfo(b === 40 ? MAX_WEEK : b);
           const cur = week >= a && week <= b;
           return (
             <div className={`stg${cur ? " cur" : ""}`} key={a}>
