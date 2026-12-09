@@ -130,6 +130,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Patient answers", href: "/answers/" },
       { label: "Questions and answers", href: "/faqs/" },
       { label: "Health library", href: "/health-library/" },
+      { label: "Hospital bag checklist", href: "/hospital-bag-checklist/" },
       { label: "Privacy policy", href: "/privacy-policy/" },
     ],
   },
@@ -157,6 +158,7 @@ export const allPageSlugs: string[] = [
   "/book/",
   "/contact/",
   "/plan-your-visit/",
+  "/hospital-bag-checklist/",
   "/emergency/",
   "/patients-from-pcmc/",
   "/pregnancy-week-by-week/",
@@ -200,4 +202,4 @@ export const allPageSlugs: string[] = [
 ];
 
 /** Routes whose hero sits on --night: header starts glass-on-dark there. */
-export const darkHeroRoutes = new Set(["/", "/obstetrics-gynaecology/", "/heart-and-vascular-surgery/", "/penguin-families/", "/reviews/"]);
+export const darkHeroRoutes = new Set(["/", "/obstetrics-gynaecology/", "/heart-and-vascular-surgery/", "/penguin-families/", "/reviews/", "/hospital-bag-checklist/"]);

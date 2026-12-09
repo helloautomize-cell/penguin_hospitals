@@ -14,6 +14,7 @@ import { StepTracker } from "@/components/StepTracker";
 import { doctors } from "@/lib/doctors";
 import { DoctorReviews } from "@/components/reviews/DoctorReviews";
 import { DoctorProfileBody } from "@/components/pages/DoctorProfileBody";
+import { HospitalBagCard } from "@/components/pages/HospitalBagCard";
 import { parseDoctorProfile } from "@/lib/doctor-profile";
 import { DoctorImg, DoctorFigure, FallbackFlag } from "@/components/DoctorImage";
 import { site } from "@/lib/site-config";
@@ -472,6 +473,13 @@ export function PageTemplate({ doc }: { doc: PageDoc }) {
           </p>
         </div>
       ) : null}
+      {doc.url === "/pregnancy-care/" ? (
+        <section className="hb-teaser-section" aria-label="Hospital bag checklist">
+          <div className="wrap">
+            <HospitalBagCard />
+          </div>
+        </section>
+      ) : null}
       <CtaBand />
     </article>
   );
@@ -643,6 +651,13 @@ export function DoctorTemplate({ doc }: { doc: PageDoc }) {
         </div>
       </section>
       <DoctorProfileBody d={d} p={parseDoctorProfile(doc.body)} />
+      {d.slug.includes("lakshmi") ? (
+        <section className="hb-teaser-section" aria-label="Hospital bag checklist">
+          <div className="wrap">
+            <HospitalBagCard />
+          </div>
+        </section>
+      ) : null}
       <DoctorReviews who={d.slug} />
       <FaqSection faqs={faqs} />
       <CtaBand title={`Book with ${d.name} ${d.nameSoft}.`} />

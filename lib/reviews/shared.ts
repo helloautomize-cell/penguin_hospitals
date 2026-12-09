@@ -51,7 +51,8 @@ export type SignoffKey =
   | "lakshmiProfileRating"
   | "otherHospitalReviews"
   | "namedStaff"
-  | "videoSpeaker";
+  | "videoSpeaker"
+  | "hospitalBagWording";
 
 /** Serializable flags passed to client components. */
 export type Flags = {

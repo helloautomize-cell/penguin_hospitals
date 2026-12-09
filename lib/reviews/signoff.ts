@@ -2,7 +2,8 @@ import type { SignoffKey } from "./shared";
 
 /* ------------------------------------------------------------------------
  * DOCTOR SIGN-OFF GATES (see resources/data/REVIEWS-CHANGES-AND-SIGNOFF.md)
- * All items confirmed by the doctors on 29 Nov 2026.
+ * Review items were confirmed by the doctors on 29 Nov 2026; newer content
+ * gates stay false until the relevant doctor approves that wording.
  * Preview and local builds (VERCEL_ENV !== "production") show everything,
  * with a yellow "Confirm" note beside each item. Production hides each
  * item until its flag is set to true here.
@@ -22,4 +23,6 @@ export const SIGNOFF = {
   namedStaff: true,
   /** Paired videos say "Dr Lakshmi explains"; the speaker was inferred from the topic. */
   videoSpeaker: true,
+  /** Dr Lakshmi has approved the note and tips written for the hospital-bag checklist. */
+  hospitalBagWording: true,
 } satisfies Record<SignoffKey, boolean>;

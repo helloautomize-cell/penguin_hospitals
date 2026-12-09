@@ -58,6 +58,10 @@ export const site = {
 
   emergencyLine: "Medical emergency? Call 108 or 112",
   emergencyOpen: "Emergency open day and night",
+  ambulance: {
+    display: "108",
+    tel: "108",
+  },
 
   /** OPD hours per weekday: open 24 hours every day. */
   opd: {

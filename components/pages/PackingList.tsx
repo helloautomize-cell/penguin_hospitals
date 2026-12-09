@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Ico } from "@/components/icons/PgIcons";
+import { HospitalBagCard } from "@/components/pages/HospitalBagCard";
 
 type PackItem = [icon: string, title: string, sub: string];
 const PACKS: Record<string, { n: string; items: PackItem[] }> = {
@@ -37,19 +38,6 @@ const PACKS: Record<string, { n: string; items: PackItem[] }> = {
       ["plug", "Phone charger", ""],
       ["card", "Insurance card and ID", "Plus pre-authorisation forms"],
       ["file", "All reports", "Including old discharge summaries"],
-    ],
-  },
-  baby: {
-    n: "Delivery bag",
-    items: [
-      ["shirt", "Clothes for you", "Front-opening for feeding"],
-      ["pad", "Maternity pads", ""],
-      ["cap", "Caps for the baby", "Newborns lose heat fast"],
-      ["sock", "Socks and mittens", ""],
-      ["baby", "Baby clothes and wraps", "Soft cotton"],
-      ["brush", "Toiletries", ""],
-      ["plug", "Phone charger", ""],
-      ["file", "Pregnancy file", "Every scan and report"],
     ],
   },
 };
@@ -203,6 +191,7 @@ export function PackingList() {
         <p style={{ fontSize: "14.5px", color: "var(--ink-2)", marginTop: 16 }}>
           Some blood tests need you to fast. If you are not sure, ask us on WhatsApp the day before.
         </p>
+        <HospitalBagCard />
       </div>
     </div>
   );
