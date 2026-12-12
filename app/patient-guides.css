@@ -1,0 +1,7 @@
+/* Patient guides: room in the desktop nav pill for the extra "Patient guides" link. */
+@media (min-width: 1381px) {
+  .pillnav { gap: 12px; }
+  .pillnav .mainnav { gap: 2px; }
+  .mainnav > .mi > a { padding: 0 7px; }
+  .pillnav .btn { padding: 0 18px; }
+}

@@ -1,4 +1,5 @@
 import { allPages, allPosts } from "@/lib/content";
+import { allGuides, guideShortTitle } from "@/lib/guides";
 import { site, SITE_ORIGIN } from "@/lib/site-config";
 
 export const dynamic = "force-static";
@@ -18,6 +19,9 @@ export function GET() {
       .replace(/\r/g, "")
       .trim();
     parts.push(`## ${title}\nURL: ${SITE_ORIGIN}${p.url}\n`, body, "");
+  }
+  for (const g of allGuides()) {
+    parts.push(`## ${guideShortTitle(g)}\nURL: ${SITE_ORIGIN}${g.url}\n`, g.body.replace(/\r/g, "").trim(), "");
   }
   return new Response(parts.join("\n"), {
     headers: { "Content-Type": "text/plain; charset=utf-8" },

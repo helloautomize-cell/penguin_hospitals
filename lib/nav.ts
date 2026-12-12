@@ -75,6 +75,7 @@ export const headerMenu: (NavLink & { mega?: "women" | "heart" })[] = [
   { label: "Heart and vessels", href: "/heart-and-vascular-surgery/", mega: "heart" },
   { label: "Doctors", href: "/doctors/" },
   { label: "Answers", href: "/answers/" },
+  { label: "Patient guides", href: "/patient-guides/" },
   { label: "About", href: "/about/" },
   { label: "Penguin Families", href: "/penguin-families/" },
   { label: "Plan your visit", href: "/plan-your-visit/" },
@@ -84,6 +85,7 @@ export const headerMenu: (NavLink & { mega?: "women" | "heart" })[] = [
 export const sheetSoloLinks: NavLink[] = [
   { label: "Doctors", href: "/doctors/" },
   { label: "Patient answers", href: "/answers/" },
+  { label: "Patient guides", href: "/patient-guides/" },
   { label: "Health library", href: "/health-library/" },
   { label: "About", href: "/about/" },
   { label: "Penguin families", href: "/penguin-families/" },
@@ -128,6 +130,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Penguin families", href: "/penguin-families/" },
       ...reviewsLink,
       { label: "Patient answers", href: "/answers/" },
+      { label: "Patient guides", href: "/patient-guides/" },
       { label: "Questions and answers", href: "/faqs/" },
       { label: "Health library", href: "/health-library/" },
       { label: "Hospital bag checklist", href: "/hospital-bag-checklist/" },

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Instrument_Serif } from "next/font/google";
 import { SITE_ORIGIN } from "@/lib/site-config";
 import "./globals.css";
+import "./patient-guides.css";
 
 const figtree = Figtree({
   subsets: ["latin"],

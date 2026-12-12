@@ -1,4 +1,5 @@
 import { allPages } from "@/lib/content";
+import { allGuides, guideShortTitle } from "@/lib/guides";
 import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { doctors } from "@/lib/doctors";
 
@@ -44,6 +45,10 @@ export function GET() {
     const title = p.title.replace(/\s*\|\s*Penguin Hospital\s*$/, "");
     const desc = p.description ? `: ${p.description}` : "";
     lines.push(`- [${title}](${SITE_ORIGIN}${p.url})${desc}`);
+  }
+  lines.push("", "## Patient guides", "");
+  for (const g of allGuides()) {
+    lines.push(`- [${guideShortTitle(g)}](${SITE_ORIGIN}${g.url}): ${g.description}`);
   }
   lines.push("", "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)");
   return new Response(lines.join("\n") + "\n", {
