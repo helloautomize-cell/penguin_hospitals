@@ -609,6 +609,11 @@ button,input,select,textarea{font-family:inherit}
 .brief p{margin-top:8px;font-size:18px;line-height:1.6;color:var(--ink)}
 .post-body h2{font:700 clamp(24px,2.2vw,32px)/1.15 var(--sans);letter-spacing:-.03em;color:var(--navy);margin:34px 0 14px;scroll-margin-top:110px}
 .post-body h2:first-of-type{margin-top:12px}
+.post-body .table-wrap{margin:18px 0 24px;overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fff}
+.post-body table{width:100%;min-width:520px;border-collapse:collapse}
+.post-body th,.post-body td{padding:14px 16px;text-align:left;vertical-align:top;font-size:17px;line-height:1.45;color:var(--ink-2)}
+.post-body th{background:var(--frost);color:var(--navy);font-weight:650}
+.post-body tbody tr+tr td{border-top:1px solid var(--line)}
 /* faqs */
 .fnav nav{border-left:0;gap:4px}
 .fnav nav a{display:flex;align-items:center;gap:10px;padding:12px 14px;border:0;border-radius:14px;margin:0}

@@ -10,7 +10,7 @@ import { CtaBand, EmergencyCallout, ReviewerBox } from "@/components/Callouts";
 import { GuideIcon } from "@/components/guides/GuideIcon";
 import { DoctorImg } from "@/components/DoctorImage";
 import { WhatsAppIcon } from "@/components/icons";
-import { renderMarkdown } from "@/lib/markdown";
+import { inline, renderMarkdown } from "@/lib/markdown";
 import { doctors } from "@/lib/doctors";
 import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
@@ -38,6 +38,8 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
   if (!g) notFound();
   const d = doctors[0];
   const parsed = splitGuide(g);
+  const topic =
+    g.group === "newborn-postnatal" ? "newborn care" : g.group === "birth-preparation" ? "delivery preparation" : "your pregnancy";
   const lead = renderMarkdown(parsed.intro).nodes;
   const { nodes, sections } = renderMarkdown(parsed.body);
   const toc = sections.filter((s) => s.level === 2);
@@ -76,7 +78,7 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
                   <CalendarDays className="ico" aria-hidden="true" />
                   {d.bookingLabel}
                 </Button>
-                <Button variant="glass" href={whatsappLink("a pregnancy question")}>
+                <Button variant="glass" href={whatsappLink(`a question about ${topic}`)}>
                   <WhatsAppIcon className="ico" />
                   WhatsApp
                 </Button>
@@ -107,7 +109,7 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
                 ))}
               </nav>
               <div className="bk">
-                <b>Have a question about your pregnancy?</b>
+                <b>Have a question about {topic}?</b>
                 <small>Call us on {site.phone.display} or book a visit with Dr. Lakshmi.</small>
                 <a className="btn btn-coral" href={`tel:${site.phone.tel}`}>
                   <Phone className="ico" aria-hidden="true" />
@@ -120,7 +122,7 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
               {parsed.quick && (
                 <div className="brief">
                   <b>Quick answer</b>
-                  <p>{parsed.quick}</p>
+                  <p>{inline(parsed.quick)}</p>
                 </div>
               )}
               {nodes}
@@ -151,7 +153,7 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
                   </a>
                 </div>
               </div>
-              <Accordion items={parsed.faqs} />
+              <Accordion items={parsed.faqs.map((f) => ({ ...f, a: inline(f.a) }))} />
             </div>
           </div>
         </section>

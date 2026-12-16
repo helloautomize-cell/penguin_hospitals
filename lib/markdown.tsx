@@ -56,6 +56,7 @@ export function renderMarkdown(body: string): { nodes: React.ReactNode[]; sectio
   let para: string[] = [];
   let list: string[] | null = null;
   let listOrdered = false;
+  let table: string[] | null = null;
 
   const flushPara = () => {
     if (!para.length) return;
@@ -96,9 +97,55 @@ export function renderMarkdown(body: string): { nodes: React.ReactNode[]; sectio
     );
     list = null;
   };
+  const flushTable = () => {
+    if (!table?.length) {
+      table = null;
+      return;
+    }
+    const rows = table.map((row) =>
+      row
+        .trim()
+        .replace(/^\|/, "")
+        .replace(/\|$/, "")
+        .split("|")
+        .map((cell) => cell.trim()),
+    );
+    const head = rows[0] ?? [];
+    const bodyRows = rows.slice(1).filter((cells) => !cells.every((cell) => /^:?-{3,}:?$/.test(cell)));
+    nodes.push(
+      <div key={key++} className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              {head.map((cell, i) => (
+                <th key={i} scope="col">{inline(cell, i)}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {bodyRows.map((cells, rowIndex) => (
+              <tr key={rowIndex}>
+                {cells.map((cell, cellIndex) => (
+                  <td key={cellIndex}>{inline(cell, rowIndex * 10 + cellIndex)}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>,
+    );
+    table = null;
+  };
 
   for (const raw of lines) {
     const line = raw.trimEnd();
+    if (/^\s*\|.*\|\s*$/.test(line)) {
+      flushPara();
+      flushList();
+      (table ??= []).push(line.trim());
+      continue;
+    }
+    flushTable();
     const h = line.match(/^(#{2,4})\s+(.+)/);
     if (h) {
       flushPara();
@@ -148,6 +195,7 @@ export function renderMarkdown(body: string): { nodes: React.ReactNode[]; sectio
   }
   flushPara();
   flushList();
+  flushTable();
   return { nodes, sections };
 }
 

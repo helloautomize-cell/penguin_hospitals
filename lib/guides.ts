@@ -17,7 +17,7 @@ import {
 
 const GUIDES_DIR = path.join(process.cwd(), "resources", "content", "guides");
 
-export type GuideGroupId = "diet-lifestyle" | "common-problems";
+export type GuideGroupId = "diet-lifestyle" | "common-problems" | "birth-preparation" | "newborn-postnatal";
 
 export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] = [
   {
@@ -29,6 +29,16 @@ export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] 
     id: "common-problems",
     label: "Common pregnancy problems",
     blurb: "Everyday discomforts, what is normal and when to call your doctor.",
+  },
+  {
+    id: "birth-preparation",
+    label: "Preparing for delivery",
+    blurb: "Birth planning, hospital bag essentials and common delivery situations.",
+  },
+  {
+    id: "newborn-postnatal",
+    label: "Newborn and postnatal care",
+    blurb: "Feeding, sleep, vaccines, recovery and emotional health after birth.",
   },
 ];
 

@@ -11,7 +11,7 @@ import { GUIDE_GROUPS, allGuides, fmtDate, guideShortTitle } from "@/lib/guides"
 export const metadata: Metadata = {
   title: { absolute: "Patient guides | Penguin Hospital, Chinchwad" },
   description:
-    "In-depth pregnancy guides on diet, exercise, supplements, weight gain and common problems, reviewed by Dr. Lakshmi Kalbande at Penguin Hospital, Chinchwad.",
+    "In-depth guides on pregnancy, delivery, newborn care and recovery after birth, reviewed by Dr. Lakshmi Kalbande at Penguin Hospital, Chinchwad.",
   alternates: { canonical: `${SITE_ORIGIN}/patient-guides/` },
 };
 
@@ -30,11 +30,11 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
           <span className="tag"><i></i>Patient guides</span>
           <div className="ahead">
             <h1>
-              Pregnancy guides, <span className="soft">written by your doctor.</span>
+              Patient guides, <span className="soft">written by your doctor.</span>
             </h1>
             <p className="intro">
-              Detailed, easy-to-follow guides from Dr. Lakshmi Kalbande on eating well, staying active
-              and handling the everyday problems of pregnancy.
+              Detailed, easy-to-follow guides from Dr. Lakshmi Kalbande on pregnancy, delivery,
+              newborn care and recovery after birth.
             </p>
           </div>
           <div className="filt">
@@ -98,7 +98,7 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
           </section>
         );
       })}
-      <CtaBand title="Have a question about your pregnancy?" />
+      <CtaBand title="Have a question for Dr. Lakshmi?" />
     </article>
   );
 }
