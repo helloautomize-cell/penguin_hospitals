@@ -8,9 +8,11 @@ import {
   Bone,
   Brain,
   CalendarDays,
+  Clock3,
   ClipboardList,
   Droplet,
   FlaskConical,
+  HeartPulse,
   Milk,
   Moon,
   Pill,
@@ -44,6 +46,7 @@ const ICONS: Record<string, LucideIcon> = {
   backpack: Backpack,
   timer: Timer,
   calendar: CalendarDays,
+  clock: Clock3,
   rotate: RotateCcw,
   bandage: Bandage,
   milk: Milk,
@@ -51,6 +54,7 @@ const ICONS: Record<string, LucideIcon> = {
   syringe: Syringe,
   moon: Moon,
   brain: Brain,
+  "heart-pulse": HeartPulse,
 };
 
 const GLYPH: Record<BadgeSize, number> = { sm: 24, md: 28, lg: 44, xl: 72 };

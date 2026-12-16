@@ -86,7 +86,6 @@ export const sheetSoloLinks: NavLink[] = [
   { label: "Doctors", href: "/doctors/" },
   { label: "Patient answers", href: "/answers/" },
   { label: "Patient guides", href: "/patient-guides/" },
-  { label: "Health library", href: "/health-library/" },
   { label: "About", href: "/about/" },
   { label: "Penguin families", href: "/penguin-families/" },
   ...reviewsLink,
@@ -95,7 +94,7 @@ export const sheetSoloLinks: NavLink[] = [
 
 export const utilityBarLinks: NavLink[] = [
   { label: "Plan your visit", href: "/plan-your-visit/" },
-  { label: "Health library", href: "/health-library/" },
+  { label: "Patient guides", href: "/patient-guides/" },
 ];
 
 /** Footer columns as in the approved preview. */
@@ -132,7 +131,6 @@ export const footerColumns: NavGroup[] = [
       { label: "Patient answers", href: "/answers/" },
       { label: "Patient guides", href: "/patient-guides/" },
       { label: "Questions and answers", href: "/faqs/" },
-      { label: "Health library", href: "/health-library/" },
       { label: "Hospital bag checklist", href: "/hospital-bag-checklist/" },
       { label: "Privacy policy", href: "/privacy-policy/" },
     ],
@@ -200,7 +198,6 @@ export const allPageSlugs: string[] = [
   "/patient-rights/",
   "/appointment-policy/",
   "/accessibility/",
-  "/health-library/",
   "/thank-you/",
 ];
 

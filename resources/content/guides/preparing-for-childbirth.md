@@ -21,7 +21,7 @@ Every birth is different. Preparation does not guarantee a particular kind of de
 
 ## Quick Answer
 
-To prepare for childbirth, attend your third-trimester check-ups, discuss your delivery and pain relief preferences with your obstetrician, learn the [signs of labour](/health-library/signs-of-labour/), and pack your hospital bag by about 36 weeks. Plan transport and who will stay with you, keep your reports in one file, and save the hospital's phone number. Understand that induction, an epidural or a caesarean may be suggested if your health or your baby's needs change, and that these decisions are made together with your care team.
+To prepare for childbirth, attend your third-trimester check-ups, discuss your delivery and pain relief preferences with your obstetrician, learn the [signs of labour](/patient-guides/signs-of-labour/), and pack your hospital bag by about 36 weeks. Plan transport and who will stay with you, keep your reports in one file, and save the hospital's phone number. Understand that induction, an epidural or a caesarean may be suggested if your health or your baby's needs change, and that these decisions are made together with your care team.
 
 ## When Should You Start Preparing?
 

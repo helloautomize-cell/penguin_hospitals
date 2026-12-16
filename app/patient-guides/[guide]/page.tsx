@@ -11,10 +11,9 @@ import { GuideIcon } from "@/components/guides/GuideIcon";
 import { DoctorImg } from "@/components/DoctorImage";
 import { WhatsAppIcon } from "@/components/icons";
 import { inline, renderMarkdown } from "@/lib/markdown";
-import { doctors } from "@/lib/doctors";
 import { site, SITE_ORIGIN } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
-import { allGuides, fmtDate, getGuide, guideGraph, guideShortTitle, splitGuide } from "@/lib/guides";
+import { allGuides, fmtDate, getGuide, guideDoctor, guideGraph, guideShortTitle, splitGuide } from "@/lib/guides";
 
 export function generateStaticParams() {
   return allGuides().map((g) => ({ guide: g.slug }));
@@ -36,10 +35,16 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
   const { guide } = await params;
   const g = getGuide(guide);
   if (!g) notFound();
-  const d = doctors[0];
+  const d = guideDoctor(g);
   const parsed = splitGuide(g);
   const topic =
-    g.group === "newborn-postnatal" ? "newborn care" : g.group === "birth-preparation" ? "delivery preparation" : "your pregnancy";
+    g.group === "newborn-postnatal"
+      ? "newborn care"
+      : g.group === "birth-preparation"
+        ? "delivery preparation"
+        : g.group === "heart-health"
+          ? "chest pain or heart health"
+          : "your pregnancy";
   const lead = renderMarkdown(parsed.intro).nodes;
   const { nodes, sections } = renderMarkdown(parsed.body);
   const toc = sections.filter((s) => s.level === 2);
@@ -110,7 +115,7 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
               </nav>
               <div className="bk">
                 <b>Have a question about {topic}?</b>
-                <small>Call us on {site.phone.display} or book a visit with Dr. Lakshmi.</small>
+                <small>Call us on {site.phone.display} or book a visit with {d.name}.</small>
                 <a className="btn btn-coral" href={`tel:${site.phone.tel}`}>
                   <Phone className="ico" aria-hidden="true" />
                   Call us

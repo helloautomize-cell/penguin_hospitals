@@ -63,7 +63,7 @@ If an epidural is not suitable or you prefer to avoid it, other options exist. T
 
 ### What should I do to prepare?
 
-Discuss painless delivery at your third-trimester visits so your history and blood tests are reviewed in advance. Ask your doctor whether a platelet test is needed near term. Learn the [early signs that labour has started](/health-library/signs-of-labour/) so you arrive in good time. Choosing a hospital with an anaesthetist available day and night matters, which our guide to [choosing a hospital for delivery](/answers/choosing-hospital-for-delivery-pimpri-chinchwad/) explains.
+Discuss painless delivery at your third-trimester visits so your history and blood tests are reviewed in advance. Ask your doctor whether a platelet test is needed near term. Learn the [early signs that labour has started](/patient-guides/signs-of-labour/) so you arrive in good time. Choosing a hospital with an anaesthetist available day and night matters, which our guide to [choosing a hospital for delivery](/answers/choosing-hospital-for-delivery-pimpri-chinchwad/) explains.
 
 ### A case from our OPD
 

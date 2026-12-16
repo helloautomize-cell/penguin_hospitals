@@ -47,6 +47,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/health-library", destination: "/patient-guides/", statusCode: 301 },
+      { source: "/health-library/signs-of-labour", destination: "/patient-guides/signs-of-labour/", statusCode: 301 },
+      { source: "/health-library/chest-pain-heart", destination: "/patient-guides/chest-pain-heart/", statusCode: 301 },
       { source: "/about-us", destination: "/about/", statusCode: 301 },
       { source: "/contact-us", destination: "/contact/", statusCode: 301 },
       { source: "/obstetrics-care", destination: "/pregnancy-care/", statusCode: 301 },

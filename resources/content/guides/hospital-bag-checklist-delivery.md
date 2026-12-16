@@ -125,7 +125,7 @@ Packing in a sensible order saves time when labour starts:
 - Save the hospital's phone number and emergency numbers 108 and 112
 - Keep your bag, file and ID in one place
 - Make arrangements for other children and elderly family members in advance
-- Know the [signs of labour](/health-library/signs-of-labour/) and when to call the hospital. [Our guide to preparing for childbirth](/patient-guides/preparing-for-childbirth/) explains the signs of labour and what happens on delivery day
+- Know the [signs of labour](/patient-guides/signs-of-labour/) and when to call the hospital. [Our guide to preparing for childbirth](/patient-guides/preparing-for-childbirth/) explains the signs of labour and what happens on delivery day
 
 ## When Should You Go to Hospital Without Waiting?
 

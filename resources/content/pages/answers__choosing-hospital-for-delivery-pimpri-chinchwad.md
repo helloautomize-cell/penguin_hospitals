@@ -76,7 +76,7 @@ Leave for your delivery hospital when you have:
 - Reduced baby movements
 - Severe headache or abdominal pain
 
-Our article on [when labour signs mean it is time to come in](/health-library/signs-of-labour/) explains these in detail. Call the hospital on the way.
+Our article on [when labour signs mean it is time to come in](/patient-guides/signs-of-labour/) explains these in detail. Call the hospital on the way.
 
 If you think it is an emergency, call 108 or 112 first.
 ### Doctor's note

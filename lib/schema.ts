@@ -231,29 +231,3 @@ export function pageGraph(doc: DocLike, opts: { faq?: { q: string; a: string }[]
   return { "@context": "https://schema.org", "@graph": graph };
 }
 
-export function postGraph(doc: DocLike & { author?: string }, author: Doctor) {
-  const graph = [
-    websiteNode(),
-    clinicNode(),
-    physicianNode(author),
-    breadcrumbNode([
-      { name: "Home", url: "/" },
-      { name: "Health library", url: "/health-library/" },
-      { name: doc.title.replace(/\s*\|\s*Penguin Hospital\s*$/, ""), url: doc.url },
-    ]),
-    {
-      "@type": "BlogPosting",
-      "@id": `${ORIGIN}${doc.url}#post`,
-      headline: doc.title,
-      url: `${ORIGIN}${doc.url}`,
-      author: { "@id": author.slug.includes("lakshmi") ? IDS.lakshmi : IDS.ashish },
-      reviewedBy: doc.reviewer ? { "@type": "Physician", name: doc.reviewer, worksFor: { "@id": IDS.clinic } } : undefined,
-      datePublished: doc.lastReviewed,
-      dateModified: doc.lastReviewed,
-      publisher: { "@id": IDS.clinic },
-      inLanguage: "en-IN",
-      isPartOf: { "@id": IDS.website },
-    },
-  ];
-  return { "@context": "https://schema.org", "@graph": graph };
-}

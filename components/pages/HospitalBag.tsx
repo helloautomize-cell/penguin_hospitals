@@ -533,7 +533,7 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
                 WhatsApp us. We would rather you ask.
               </p>
               <div className="hb-next">
-                <Link href="/health-library/signs-of-labour/">
+                <Link href="/patient-guides/signs-of-labour/">
                   <span className="hb-ic">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
                       <path d="M3 12h4l2-5 4 10 2-5h6" />

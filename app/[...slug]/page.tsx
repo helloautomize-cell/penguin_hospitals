@@ -25,7 +25,7 @@ const PROD = process.env.VERCEL_ENV === "production" || process.env.NODE_ENV ===
 
 export function generateStaticParams() {
   const answers = allPages().filter((p) => p.url.startsWith("/answers/") && p.url !== "/answers/").map((p) => p.url);
-  return [...allPageSlugs.filter((p) => !["/", "/health-library/", "/pregnancy-week-by-week/", "/hospital-bag-checklist/"].includes(p)), ...answers].map((p) => ({ slug: p.split("/").filter(Boolean) }));
+  return [...allPageSlugs.filter((p) => !["/", "/pregnancy-week-by-week/", "/hospital-bag-checklist/"].includes(p)), ...answers].map((p) => ({ slug: p.split("/").filter(Boolean) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {

@@ -17,7 +17,7 @@ import {
 
 const GUIDES_DIR = path.join(process.cwd(), "resources", "content", "guides");
 
-export type GuideGroupId = "diet-lifestyle" | "common-problems" | "birth-preparation" | "newborn-postnatal";
+export type GuideGroupId = "diet-lifestyle" | "common-problems" | "birth-preparation" | "newborn-postnatal" | "heart-health";
 
 export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] = [
   {
@@ -39,6 +39,11 @@ export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] 
     id: "newborn-postnatal",
     label: "Newborn and postnatal care",
     blurb: "Feeding, sleep, vaccines, recovery and emotional health after birth.",
+  },
+  {
+    id: "heart-health",
+    label: "Heart health",
+    blurb: "Warning signs, emergencies and heart care explained in plain language.",
   },
 ];
 
@@ -123,6 +128,11 @@ export function guideShortTitle(g: Guide) {
   return g.title.replace(/\s*\|\s*Penguin Hospital\s*$/, "");
 }
 
+/** The doctor whose name is on the guide. Defaults to Dr. Lakshmi for maternity guides. */
+export function guideDoctor(g: Guide) {
+  return doctors.find((d) => g.author.includes(d.name.replace("Dr. ", ""))) ?? doctors[0];
+}
+
 export type ParsedGuide = {
   h1: string;
   intro: string;
@@ -194,7 +204,8 @@ function plain(s: string) {
 }
 
 export function guideGraph(g: Guide, parsed: ParsedGuide) {
-  const author = doctors[0];
+  const author = guideDoctor(g);
+  const authorId = author.slug.includes("lakshmi") ? IDS.lakshmi : IDS.ashish;
   const graph: Record<string, unknown>[] = [
     websiteNode(),
     clinicNode(),
@@ -211,8 +222,8 @@ export function guideGraph(g: Guide, parsed: ParsedGuide) {
       headline: parsed.h1,
       name: guideShortTitle(g),
       description: g.description,
-      author: { "@id": IDS.lakshmi },
-      reviewedBy: { "@id": IDS.lakshmi },
+      author: { "@id": authorId },
+      reviewedBy: { "@id": authorId },
       datePublished: g.published,
       dateModified: g.lastReviewed,
       lastReviewed: g.lastReviewed,

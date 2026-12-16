@@ -42,7 +42,7 @@ Iron and calcium tablets start now. Sleeping on your side becomes more comfortab
 
 The third trimester is the period of fastest baby growth and preparation for birth. The baby gains from about 1 kg to around 3 kg, the lungs mature and the head usually turns down by 36 weeks.
 
-Mothers often feel breathless, have back ache, swollen feet and disturbed sleep. Visits become every two weeks, then weekly from 36 weeks. Count baby movements daily: you should feel at least 10 movements within a few hours. Pack your hospital bag by 36 weeks. Our article on the [signs of labour and when to come in](/health-library/signs-of-labour/) helps you know when to leave for hospital.
+Mothers often feel breathless, have back ache, swollen feet and disturbed sleep. Visits become every two weeks, then weekly from 36 weeks. Count baby movements daily: you should feel at least 10 movements within a few hours. Pack your hospital bag by 36 weeks. Our article on the [signs of labour and when to come in](/patient-guides/signs-of-labour/) helps you know when to leave for hospital.
 
 ### How can I manage anxiety in a first pregnancy?
 

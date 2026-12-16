@@ -4,14 +4,13 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaBand } from "@/components/Callouts";
 import { GuideIcon } from "@/components/guides/GuideIcon";
 import { DoctorImg } from "@/components/DoctorImage";
-import { doctors } from "@/lib/doctors";
 import { SITE_ORIGIN } from "@/lib/site-config";
-import { GUIDE_GROUPS, allGuides, fmtDate, guideShortTitle } from "@/lib/guides";
+import { GUIDE_GROUPS, allGuides, fmtDate, guideDoctor, guideShortTitle } from "@/lib/guides";
 
 export const metadata: Metadata = {
   title: { absolute: "Patient guides | Penguin Hospital, Chinchwad" },
   description:
-    "In-depth guides on pregnancy, delivery, newborn care and recovery after birth, reviewed by Dr. Lakshmi Kalbande at Penguin Hospital, Chinchwad.",
+    "In-depth guides on pregnancy, delivery, newborn care, recovery after birth and heart health, written and reviewed by the doctors at Penguin Hospital, Chinchwad.",
   alternates: { canonical: `${SITE_ORIGIN}/patient-guides/` },
 };
 
@@ -20,7 +19,6 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
   const guides = allGuides();
   const active = GUIDE_GROUPS.find((g) => g.id === cat)?.id ?? "all";
   const groups = GUIDE_GROUPS.filter((g) => active === "all" || g.id === active);
-  const d = doctors[0];
 
   return (
     <article>
@@ -30,11 +28,11 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
           <span className="tag"><i></i>Patient guides</span>
           <div className="ahead">
             <h1>
-              Patient guides, <span className="soft">written by your doctor.</span>
+              Patient guides, <span className="soft">written by your doctors.</span>
             </h1>
             <p className="intro">
-              Detailed, easy-to-follow guides from Dr. Lakshmi Kalbande on pregnancy, delivery,
-              newborn care and recovery after birth.
+              Detailed, easy-to-follow guides from our doctors on pregnancy, delivery,
+              newborn care, recovery after birth and heart health.
             </p>
           </div>
           <div className="filt">
@@ -54,6 +52,7 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
       {groups.map((grp) => {
         const items = guides.filter((g) => g.group === grp.id);
         const pillar = items.find((g) => g.role === "pillar");
+        const pillarDoctor = pillar ? guideDoctor(pillar) : undefined;
         const rest = items.filter((g) => g !== pillar);
         return (
           <section className="sec" key={grp.id} style={{ paddingTop: "clamp(28px,3vw,40px)" }}>
@@ -64,7 +63,7 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
                   <p>{grp.blurb}</p>
                 </div>
               </div>
-              {pillar && (
+              {pillar && pillarDoctor && (
                 <Link className="feat" href={pillar.url}>
                   <div className="cover big c-womens">
                     <GuideIcon name={pillar.icon} size="xl" />
@@ -74,8 +73,8 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
                     <h2>{guideShortTitle(pillar)}</h2>
                     <p>{pillar.excerpt}</p>
                     <span className="by">
-                      <DoctorImg who={d.slug} kind="Headshot" />
-                      {d.name} {d.nameSoft} · {fmtDate(pillar.published)} · {pillar.readingTime} read
+                      <DoctorImg who={pillarDoctor.slug} kind="Headshot" />
+                      {pillarDoctor.name} {pillarDoctor.nameSoft} · {fmtDate(pillar.published)} · {pillar.readingTime} read
                     </span>
                   </div>
                 </Link>
@@ -98,7 +97,7 @@ export default async function PatientGuides({ searchParams }: { searchParams: Pr
           </section>
         );
       })}
-      <CtaBand title="Have a question for Dr. Lakshmi?" />
+      <CtaBand title="Have a question for our doctors?" />
     </article>
   );
 }

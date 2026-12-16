@@ -3,7 +3,6 @@ import path from "node:path";
 import { z } from "zod";
 
 const PAGES_DIR = path.join(process.cwd(), "resources", "content", "pages");
-const POSTS_DIR = path.join(process.cwd(), "resources", "content", "posts");
 
 export const frontmatterSchema = z.object({
   title: z.string(),
@@ -60,12 +59,6 @@ export function getPage(url: string): PageDoc | undefined {
   return allPages().find((p) => p.url === norm);
 }
 
-export function allPosts(): PageDoc[] {
-  return readdirSync(POSTS_DIR)
-    .filter((f) => f.endsWith(".md"))
-    .map((f) => parse(f, POSTS_DIR));
-}
-
 /** Template dispatch by URL (plan section 4). */
 export function templateFor(url: string): string {
   const u = url.replace(/\/+$/, "");
@@ -79,7 +72,7 @@ export function templateFor(url: string): string {
   )
     return "legal";
   if (u === "/thank-you") return "thankyou";
-  if (u === "/health-library" || u === "/services") return "hub";
+  if (u === "/services") return "hub";
   if (u === "/faqs") return "faqs";
   if (u === "/about") return "about-v2";
   if (u === "/plan-your-visit") return "visit-v2";

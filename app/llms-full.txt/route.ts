@@ -1,4 +1,4 @@
-import { allPages, allPosts } from "@/lib/content";
+import { allPages } from "@/lib/content";
 import { allGuides, guideShortTitle } from "@/lib/guides";
 import { site, SITE_ORIGIN } from "@/lib/site-config";
 
@@ -10,7 +10,7 @@ export function GET() {
     `Generated at build time from the site's published content. Base URL: ${SITE_ORIGIN}`,
     "",
   ];
-  for (const p of [...allPages(), ...allPosts()]) {
+  for (const p of allPages()) {
     if (p.hidden || p.url === "/thank-you/") continue;
     const title = p.title.replace(/\s*\|\s*Penguin Hospital\s*$/, "");
     const body = p.body
