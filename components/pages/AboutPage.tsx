@@ -5,6 +5,7 @@ import { PagesFx } from "@/components/pages/PagesFx";
 import { PenguinScene } from "@/components/pages/PenguinScene";
 import { BuildingTour } from "@/components/pages/BuildingTour";
 import { ConfirmChip } from "@/components/Tag";
+import { whatsappLink } from "@/lib/whatsapp";
 
 const H1 = "A family hospital, named after the most devoted parents we know";
 
@@ -364,6 +365,21 @@ export function AboutPage() {
                 November 2026.
               </span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="band night">
+        <div className="wrap" style={{ display: "grid", gap: 18, justifyItems: "start" }}>
+          <p className="kicker">Come and see for yourself</p>
+          <h2 className="h-l" style={{ maxWidth: "20ch" }}>Meet the doctors, then decide.</h2>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+            <Link className="btn btn-coral" href="/book/">
+              Book a visit
+            </Link>
+            <a className="btn btn-glass" href={whatsappLink("a visit to the hospital")} target="_blank" rel="noopener">
+              Ask on WhatsApp
+            </a>
           </div>
         </div>
       </section>
