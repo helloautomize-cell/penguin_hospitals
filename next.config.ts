@@ -10,7 +10,7 @@ const CSP = [
   "media-src 'self'",
   // Google Maps (click-to-load embed), YouTube-nocookie
   "frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com",
-  "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://va.vercel-scripts.com https://vitals.vercel-insights.com",
+  "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://va.vercel-scripts.com https://vitals.vercel-insights.com",
   "object-src 'none'",
   "base-uri 'self'",
   // wa.me: no-JS booking submit lands on the prefilled WhatsApp link

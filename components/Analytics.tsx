@@ -21,9 +21,11 @@ declare global {
   }
 }
 
-function gtag(...args: unknown[]) {
+function gtag(..._args: unknown[]) {
   window.dataLayer = window.dataLayer ?? [];
-  window.dataLayer.push(args);
+  // gtag.js only reads Arguments objects, not arrays.
+  // eslint-disable-next-line prefer-rest-params
+  window.dataLayer.push(arguments);
 }
 
 /** GA4 + Consent Mode v2. Loads gtag only after an Accept decision. */
