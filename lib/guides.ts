@@ -17,7 +17,14 @@ import {
 
 const GUIDES_DIR = path.join(process.cwd(), "resources", "content", "guides");
 
-export type GuideGroupId = "diet-lifestyle" | "common-problems" | "birth-preparation" | "newborn-postnatal" | "heart-health";
+export type GuideGroupId =
+  | "diet-lifestyle"
+  | "common-problems"
+  | "birth-preparation"
+  | "newborn-postnatal"
+  | "early-pregnancy-loss"
+  | "womens-health"
+  | "heart-health";
 
 export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] = [
   {
@@ -39,6 +46,16 @@ export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] 
     id: "newborn-postnatal",
     label: "Newborn and postnatal care",
     blurb: "Feeding, sleep, vaccines, recovery and emotional health after birth.",
+  },
+  {
+    id: "early-pregnancy-loss",
+    label: "Miscarriage and early pregnancy",
+    blurb: "Understanding early pregnancy bleeding, miscarriage, ectopic pregnancy and trying again.",
+  },
+  {
+    id: "womens-health",
+    label: "Women's health and screening",
+    blurb: "Age-wise check-ups, cervical and breast screening, vaginal infections and UTIs.",
   },
   {
     id: "heart-health",
