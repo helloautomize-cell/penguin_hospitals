@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { footerColumns } from "@/lib/nav";
-import { site } from "@/lib/site-config";
+import { opdHoursLabel, site } from "@/lib/site-config";
 import { whatsappLink } from "@/lib/whatsapp";
 import { MapPin, Phone, ChevronDown } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons";
@@ -48,7 +48,7 @@ export function SiteFooter() {
                 <b>Emergency</b> open day and night
               </span>
               <span>
-                <b>OPD</b> Open 24 hours, every day
+                <b>OPD</b> {opdHoursLabel()}
               </span>
               <span>
                 <b>Call or WhatsApp</b>{" "}

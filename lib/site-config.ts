@@ -117,5 +117,15 @@ export const site = {
     "Information on this site is for education. It does not replace a visit to a doctor.",
 } as const;
 
+/** OPD hours in words, built from site.opd so every page says the same thing.
+ *  "Open 24 hours, every day" when all seven days are allDay; otherwise the
+ *  label shared by every day, or "See OPD hours" if the days differ. */
+export function opdHoursLabel(): string {
+  const days = site.opd.days;
+  if (days.length === 7 && days.every((d) => d.allDay)) return "Open 24 hours, every day";
+  const labels = new Set(days.map((d) => d.label));
+  return labels.size === 1 ? `${days[0].label}, every day` : "See OPD hours";
+}
+
 
 export type Site = typeof site;

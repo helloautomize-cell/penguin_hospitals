@@ -4,13 +4,21 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { Accordion } from "@/components/Accordion";
+import { Tag } from "@/components/Tag";
+import { WhatsAppIcon } from "@/components/icons";
 import {
   hospitalBagDoctorNote,
+  hospitalBagExtras,
+  hospitalBagFaqs,
   hospitalBagGroups,
+  hospitalBagReviewed,
+  hospitalBagReviewedText,
   hospitalBagTotal,
   type HospitalBagGroup,
 } from "@/lib/hospital-bag";
-import { site, SITE_ORIGIN } from "@/lib/site-config";
+import { opdHoursLabel, site, SITE_ORIGIN } from "@/lib/site-config";
+import { whatsappLink } from "@/lib/whatsapp";
 
 const PAGE_URL = `${SITE_ORIGIN}/hospital-bag-checklist/`;
 const TICKS_KEY = "ph-hospital-bag";
@@ -147,7 +155,9 @@ function PrintSheet() {
         <span>
           Dr Lakshmi Kalbande, Penguin Hospital, {address} · {site.phone.display}
         </span>
-        <span>penguinhospital.in/hospital-bag-checklist</span>
+        <span>
+          Reviewed {hospitalBagReviewedText} · penguinhospital.in/hospital-bag-checklist
+        </span>
       </div>
     </div>
   );
@@ -297,8 +307,8 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
               <p className="hb-small">For mothers-to-be at Penguin Hospital, Chinchwad</p>
               <h1>Your hospital bag, the way Dr Lakshmi packs it.</h1>
               <p className="hb-lead">
-                Everything you, your baby and your family need for the big day. Tick as you pack. Your ticks stay
-                on this phone, so you can come back any time.
+                Dr Lakshmi&apos;s list for you, your baby and the person staying with you. Tick items as you pack.
+                Your ticks are saved on this phone, so you can come back to the list any time.
               </p>
               <div className="hb-due">
                 <label htmlFor="hb-due-date">When is your baby due?</label>
@@ -342,7 +352,8 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
                   <div className="hb-sign">
                     Dr Lakshmi
                     <small>
-                      Checklist reviewed by Dr Lakshmi Kalbande{" "}
+                      Checklist reviewed by Dr Lakshmi Kalbande on{" "}
+                      <time dateTime={hospitalBagReviewed}>{hospitalBagReviewedText}</time>{" "}
                       {showDraft ? <span className="hb-draft">Draft wording, for her approval</span> : null}
                     </small>
                   </div>
@@ -486,11 +497,41 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
           </div>
         </div>
 
+        <div className="hb-wrap">
+          <div className="hb-grid hb-extras" aria-label="More packing advice">
+            {hospitalBagExtras.map((extra) => (
+              <section className="hb-pouch" id={extra.id} key={extra.id}>
+                <div className="hb-pouch-head">
+                  <span className="hb-ic">
+                    <HBIcon name={extra.icon} />
+                  </span>
+                  <div>
+                    <h2>{extra.title}</h2>
+                    <div className="hb-meta">{extra.meta}</div>
+                  </div>
+                </div>
+                <ul className={`hb-plain${extra.id === "leave" ? " hb-plain-no" : ""}`}>
+                  {extra.items.map((item) => (
+                    <li key={item.title}>
+                      <b>{item.title}</b>
+                      {item.sub ? <span>{item.sub}</span> : null}
+                    </li>
+                  ))}
+                </ul>
+                <div className="hb-tip">
+                  <Image src={doctorImage} alt="" width={30} height={30} sizes="30px" />
+                  <span>{extra.tip}</span>
+                </div>
+              </section>
+            ))}
+          </div>
+        </div>
+
         <section className="hb-share">
           <div className="hb-wrap">
             <div>
               <h2>Send it to whoever is packing with you</h2>
-              <p className="hb-small">Your husband, your mother, your sister. One link, the same list.</p>
+              <p className="hb-small">Send the link to your husband, mother or sister, so everyone packs from the same list.</p>
             </div>
             <div className="hb-acts">
               <a
@@ -514,6 +555,46 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
           </div>
         </section>
 
+        <section className="sec white hb-faq" aria-labelledby="hb-faq-h">
+          <div className="wrap">
+            <div className="faqg">
+              <div className="l">
+                <Tag>Quick answers</Tag>
+                <h2 className="h2" id="hb-faq-h">
+                  Hospital bag questions
+                </h2>
+                <div className="askcard">
+                  <p>
+                    Not sure what to bring? Ask us on WhatsApp. Please do not send detailed medical information in a
+                    message.
+                  </p>
+                  <a className="btn btn-wa" href={whatsappLink("what to pack for delivery")}>
+                    <WhatsAppIcon className="ico" />
+                    Ask on WhatsApp
+                  </a>
+                </div>
+              </div>
+              <Accordion
+                name="hb-faq"
+                items={hospitalBagFaqs.map((faq) => ({
+                  q: faq.q,
+                  a: (
+                    <>
+                      {faq.a}
+                      {faq.link ? (
+                        <>
+                          {" "}
+                          <Link href={faq.link.href}>{faq.link.label}</Link>.
+                        </>
+                      ) : null}
+                    </>
+                  ),
+                }))}
+              />
+            </div>
+          </div>
+        </section>
+
         <section className="hb-close">
           <div className="hb-wrap">
             <div className="hb-photo">
@@ -529,8 +610,8 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
             <div>
               <h2>Bag packed. Now rest, and call us when it starts.</h2>
               <p>
-                Our labour room and emergency are open day and night. If you are unsure whether it is time, call or
-                WhatsApp us. We would rather you ask.
+                Our labour room and emergency are open day and night. OPD: {opdHoursLabel().toLowerCase()}. If you
+                are unsure whether it is time, call or WhatsApp us. We would rather you ask.
               </p>
               <div className="hb-next">
                 <Link href="/patient-guides/signs-of-labour/">

@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronDown, CalendarDays, Phone } from "lucide-react";
 import { womenGroups, heartGroups, sheetSoloLinks } from "@/lib/nav";
-import { site } from "@/lib/site-config";
+import { opdHoursLabel, site } from "@/lib/site-config";
 import { Button } from "@/components/Button";
 
 const womenLinks = [
@@ -151,7 +151,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
         <div className="contactc">
           <span className="l">
             <i aria-hidden="true" />
-            OPD open now
+            OPD {opdHoursLabel().replace(/^Open/, "open").replace(/, every day$/, "")}
           </span>
           <span className="r">Emergency open day and night</span>
         </div>
