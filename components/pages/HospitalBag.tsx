@@ -610,8 +610,9 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
             <div>
               <h2>Bag packed. Now rest, and call us when it starts.</h2>
               <p>
-                Our labour room and emergency are open day and night. OPD: {opdHoursLabel().toLowerCase()}. If you
-                are unsure whether it is time, call or WhatsApp us. We would rather you ask.
+                Our labour room and emergency are open day and night, and the OPD is{" "}
+                {opdHoursLabel().toLowerCase()}. If you are unsure whether it is time, call or WhatsApp us. We would
+                rather you ask.
               </p>
               <div className="hb-next">
                 <Link href="/patient-guides/signs-of-labour/">

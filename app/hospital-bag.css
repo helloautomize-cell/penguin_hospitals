@@ -1112,3 +1112,8 @@ body.hb-print-previewing main#top > *:not(.hb-page) {
 .hb-faq .faqg .l {
   top: 170px;
 }
+
+/* .hb-page a sets color: inherit; keep the site's white WhatsApp button text. */
+.hb-page .hb-faq .btn-wa {
+  color: #fff;
+}
