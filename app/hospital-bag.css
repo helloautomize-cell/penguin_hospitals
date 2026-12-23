@@ -1103,3 +1103,12 @@ body.hb-print-previewing main#top > *:not(.hb-page) {
   color: var(--blue);
   font-weight: 600;
 }
+
+.hb-sign time {
+  white-space: nowrap;
+}
+
+/* Keep the sticky FAQ intro clear of the sticky pouch bar. */
+.hb-faq .faqg .l {
+  top: 170px;
+}

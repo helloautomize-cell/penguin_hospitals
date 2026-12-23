@@ -132,7 +132,7 @@ export const hospitalBagExtras: HospitalBagExtra[] = [
     icon: "mom",
     title: "Having a caesarean? Add these",
     meta: "For a planned or possible C-section",
-    tip: "After a caesarean you may stay a little longer, so pack one or two extra changes of clothes.",
+    tip: "Bring the abdominal binder only if Dr Lakshmi has advised one after your caesarean.",
     items: [
       { title: "High-waisted cotton underwear", sub: "Sits above the stitches" },
       { title: "Very loose clothes", sub: "Nothing that presses on your tummy" },

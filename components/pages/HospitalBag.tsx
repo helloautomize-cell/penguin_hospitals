@@ -556,7 +556,7 @@ export function HospitalBag({ doctorImage, showDraft }: { doctorImage: string; s
         </section>
 
         <section className="sec white hb-faq" aria-labelledby="hb-faq-h">
-          <div className="wrap">
+          <div className="hb-wrap">
             <div className="faqg">
               <div className="l">
                 <Tag>Quick answers</Tag>
