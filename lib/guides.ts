@@ -24,7 +24,9 @@ export type GuideGroupId =
   | "newborn-postnatal"
   | "early-pregnancy-loss"
   | "womens-health"
-  | "heart-health";
+  | "heart-health"
+  | "coronary-heart-care"
+  | "womens-heart-health";
 
 export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] = [
   {
@@ -61,6 +63,16 @@ export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] 
     id: "heart-health",
     label: "Heart health",
     blurb: "Warning signs, emergencies and heart care explained in plain language.",
+  },
+  {
+    id: "coronary-heart-care",
+    label: "Coronary artery disease and heart blockage",
+    blurb: "Causes, tests and treatment of heart blockage, from medicines to bypass.",
+  },
+  {
+    id: "womens-heart-health",
+    label: "Heart health for women",
+    blurb: "How heart disease affects women across life stages, pregnancy and menopause.",
   },
 ];
 

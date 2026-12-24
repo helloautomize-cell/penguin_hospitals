@@ -48,7 +48,11 @@ export default async function GuidePage({ params }: { params: Promise<{ guide: s
             ? "women's health"
             : g.group === "heart-health"
               ? "chest pain or heart health"
-              : "your pregnancy";
+              : g.group === "coronary-heart-care"
+                ? "heart disease"
+                : g.group === "womens-heart-health"
+                  ? "women's heart health"
+                  : "your pregnancy";
   const lead = renderMarkdown(parsed.intro).nodes;
   const { nodes, sections } = renderMarkdown(parsed.body);
   const toc = sections.filter((s) => s.level === 2);
