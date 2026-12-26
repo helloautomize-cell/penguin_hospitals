@@ -26,7 +26,9 @@ export type GuideGroupId =
   | "womens-health"
   | "heart-health"
   | "coronary-heart-care"
-  | "womens-heart-health";
+  | "womens-heart-health"
+  | "hysterectomy-care"
+  | "leg-circulation";
 
 export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] = [
   {
@@ -73,6 +75,16 @@ export const GUIDE_GROUPS: { id: GuideGroupId; label: string; blurb: string }[] 
     id: "womens-heart-health",
     label: "Heart health for women",
     blurb: "How heart disease affects women across life stages, pregnancy and menopause.",
+  },
+  {
+    id: "hysterectomy-care",
+    label: "Hysterectomy and uterine health",
+    blurb: "When a hysterectomy is needed, the alternatives, the types of surgery and life afterwards.",
+  },
+  {
+    id: "leg-circulation",
+    label: "Leg circulation and vein health",
+    blurb: "Varicose veins, clots, swelling and leg artery problems explained, with advice on when to see a doctor.",
   },
 ];
 
