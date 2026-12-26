@@ -40,8 +40,8 @@ const ALLOWED_BOTS = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: ALLOWED_BOTS, allow: "/", disallow: ["/thank-you", "/api/"] },
-      { userAgent: "*", allow: "/", disallow: ["/thank-you", "/api/"] },
+      { userAgent: ALLOWED_BOTS, allow: "/", disallow: ["/thank-you", "/api/", "/*?_rsc="] },
+      { userAgent: "*", allow: "/", disallow: ["/thank-you", "/api/", "/*?_rsc="] },
     ],
     sitemap: `${SITE_ORIGIN}/sitemap.xml`,
   };
